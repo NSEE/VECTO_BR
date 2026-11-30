@@ -115,5 +115,12 @@
 	<EmbeddedResource Update="Resources\Undef.png" />
 	</ItemGroup>
 
+	<!-- Embeds VectoBrVersion (from Directory.Build.props) into the assembly; read at runtime by VECTO_Global.VECTOBRvers -->
+	<ItemGroup>
+		<AssemblyAttribute Include="System.Reflection.AssemblyMetadataAttribute">
+			<_Parameter1>VectoBrVersion</_Parameter1>
+			<_Parameter2>$(VectoBrVersion)</_Parameter2>
+		</AssemblyAttribute>
+	</ItemGroup>
 
 </Project>

@@ -17,6 +17,8 @@
     <!-- Set to true for VectoCore to fix Ninject version conflicts-->
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <Version>5.1.3</Version>
+    <!-- VECTO_BR version: change ONLY here. Used for the window title and the Deploy/Release folder and zip names -->
+    <VectoBrVersion>1.06</VectoBrVersion>
 	  <DefineTrace>false</DefineTrace>
     <DisableDiagnosticTracing>true</DisableDiagnosticTracing>
     <RemoveIntegerChecks>true</RemoveIntegerChecks>

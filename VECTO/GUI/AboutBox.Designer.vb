@@ -44,6 +44,10 @@ Partial Class AboutBox
         Me.LinkLabel2 = New System.Windows.Forms.LinkLabel()
         Me.Label3 = New System.Windows.Forms.Label()
         Me.PictureBoxJRC = New System.Windows.Forms.PictureBox()
+        Me.LabelBRAdapted = New System.Windows.Forms.Label()
+        Me.LabelBRBase = New System.Windows.Forms.Label()
+        Me.LabelBRSupport = New System.Windows.Forms.Label()
+        Me.LinkLabelBR = New System.Windows.Forms.LinkLabel()
         CType(Me.PictureBox1,System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.PictureBoxJRC,System.ComponentModel.ISupportInitialize).BeginInit
         Me.SuspendLayout
@@ -83,16 +87,16 @@ Partial Class AboutBox
         '
         Me.Label1.AutoSize = true
         Me.Label1.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0,Byte))
-        Me.Label1.Location = New System.Drawing.Point(12, 331)
+        Me.Label1.Location = New System.Drawing.Point(12, 362)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(105, 13)
+        Me.Label1.Size = New System.Drawing.Size(138, 13)
         Me.Label1.TabIndex = 7
-        Me.Label1.Text = "Support Contact:"
+        Me.Label1.Text = "Support Contact (EU):"
         '
         'LinkLabel1
         '
         Me.LinkLabel1.AutoSize = true
-        Me.LinkLabel1.Location = New System.Drawing.Point(123, 331)
+        Me.LinkLabel1.Location = New System.Drawing.Point(180, 362)
         Me.LinkLabel1.Name = "LinkLabel1"
         Me.LinkLabel1.Size = New System.Drawing.Size(122, 13)
         Me.LinkLabel1.TabIndex = 17
@@ -131,10 +135,50 @@ Partial Class AboutBox
         Me.PictureBoxJRC.TabIndex = 15
         Me.PictureBoxJRC.TabStop = false
         '
+        'LabelBRAdapted
+        '
+        Me.LabelBRAdapted.AutoSize = true
+        Me.LabelBRAdapted.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0,Byte))
+        Me.LabelBRAdapted.Location = New System.Drawing.Point(12, 312)
+        Me.LabelBRAdapted.Name = "LabelBRAdapted"
+        Me.LabelBRAdapted.TabIndex = 20
+        Me.LabelBRAdapted.Text = "Adapted for Brazil by Instituto Mauá de Tecnologia"
+        '
+        'LabelBRBase
+        '
+        Me.LabelBRBase.AutoSize = true
+        Me.LabelBRBase.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0,Byte))
+        Me.LabelBRBase.Location = New System.Drawing.Point(12, 330)
+        Me.LabelBRBase.Name = "LabelBRBase"
+        Me.LabelBRBase.TabIndex = 21
+        Me.LabelBRBase.Text = "Based on the European VECTO version"
+        '
+        'LabelBRSupport
+        '
+        Me.LabelBRSupport.AutoSize = true
+        Me.LabelBRSupport.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0,Byte))
+        Me.LabelBRSupport.Location = New System.Drawing.Point(12, 380)
+        Me.LabelBRSupport.Name = "LabelBRSupport"
+        Me.LabelBRSupport.TabIndex = 22
+        Me.LabelBRSupport.Text = "Support Contact (Brazil):"
+        '
+        'LinkLabelBR
+        '
+        Me.LinkLabelBR.AutoSize = true
+        Me.LinkLabelBR.Location = New System.Drawing.Point(180, 380)
+        Me.LinkLabelBR.Name = "LinkLabelBR"
+        Me.LinkLabelBR.TabIndex = 23
+        Me.LinkLabelBR.TabStop = true
+        Me.LinkLabelBR.Text = "clayton@maua.br"
+        '
         'AboutBox
         '
         Me.BackColor = System.Drawing.Color.White
-        Me.ClientSize = New System.Drawing.Size(491, 356)
+        Me.ClientSize = New System.Drawing.Size(491, 406)
+        Me.Controls.Add(Me.LinkLabelBR)
+        Me.Controls.Add(Me.LabelBRSupport)
+        Me.Controls.Add(Me.LabelBRBase)
+        Me.Controls.Add(Me.LabelBRAdapted)
         Me.Controls.Add(Me.Label3)
         Me.Controls.Add(Me.LinkLabel2)
         Me.Controls.Add(Me.LinkLabel1)
@@ -161,4 +205,8 @@ End Sub
 	Friend WithEvents LinkLabel2 As LinkLabel
 	Friend WithEvents Label3 As Label
 	Friend WithEvents PictureBoxJRC As PictureBox
+	Friend WithEvents LabelBRAdapted As Label
+	Friend WithEvents LabelBRBase As Label
+	Friend WithEvents LabelBRSupport As Label
+	Friend WithEvents LinkLabelBR As LinkLabel
 End Class

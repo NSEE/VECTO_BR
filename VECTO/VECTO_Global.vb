@@ -16,6 +16,8 @@ Imports System.Text
 Public Module VECTO_Global
     Public VECTOvers As String = FileVersionInfo.GetVersionInfo([Assembly].GetExecutingAssembly().Location).FileMajorPart.ToString()
     Public COREvers As String = "NOT FOUND"
+    ' VECTO_BR version, defined in Directory.Build.props (VectoBrVersion)
+    Public VECTOBRvers As String = If([Assembly].GetExecutingAssembly().GetCustomAttributes(Of AssemblyMetadataAttribute)().FirstOrDefault(Function(a) a.Key = "VectoBrVersion")?.Value, "?")
 
     Public Const LicSigAppCode As String = "VECTO-Release-0093C61E0A2E4BFA9A7ED7E729C56AE4"
     Public InstallModeInstalled As Boolean = False
