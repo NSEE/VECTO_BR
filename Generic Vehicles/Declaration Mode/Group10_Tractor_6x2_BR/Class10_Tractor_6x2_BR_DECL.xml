@@ -1,18 +1,18 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<!--Created by the VECTO XML Converter tool-->
+<!--VECTO_BR - Generic Group 10 Tractor 6x2 (Brazil). Built from Class10_Tractor_DECL.vecto component files, following the Class5 schema 2.7 example-->
 <tns:VectoInputDeclaration schemaVersion="2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:tns="urn:tugraz:ivt:VectoAPI:DeclarationInput:v3.0" xmlns:v1.0="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0" xmlns:v2.0="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.0" xmlns:v2.1="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.1" xmlns:v2.3="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.3" xmlns:di="http://www.w3.org/2000/09/xmldsig#" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.7" xmlns:v2.4="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.4">
-  <Vehicle id="VEH-NA" xsi:type="Vehicle_Conventional_HeavyLorryDeclarationType">
-    <Manufacturer>TU Graz, IVT</Manufacturer>
+  <Vehicle id="VEH-Group10_6x2_BR" xsi:type="Vehicle_Conventional_HeavyLorryDeclarationType">
+    <Manufacturer>VECTO_BR</Manufacturer>
     <ManufacturerAddress>N/A</ManufacturerAddress>
-    <Model>N/A</Model>
+    <Model>Generic Tractor 6x2 BR</Model>
     <VIN>N/A</VIN>
-    <Date>2019-12-03T08:33:49.5321872Z</Date>
+    <Date>2026-12-04T12:00:00.0000000Z</Date>
     <SimulationToolLicenseNumber>x</SimulationToolLicenseNumber>
     <LegislativeCategory>N3</LegislativeCategory>
     <ChassisConfiguration>Tractor</ChassisConfiguration>
-    <AxleConfiguration>4x2</AxleConfiguration>
-    <CorrectedActualMass>8229</CorrectedActualMass>
-    <TechnicalPermissibleMaximumLadenMass>18000</TechnicalPermissibleMaximumLadenMass>
+    <AxleConfiguration>6x2</AxleConfiguration>
+    <CorrectedActualMass>9500</CorrectedActualMass>
+    <TechnicalPermissibleMaximumLadenMass>48500</TechnicalPermissibleMaximumLadenMass>
     <IdlingSpeed>600</IdlingSpeed>
     <RetarderType>Transmission Output Retarder</RetarderType>
     <RetarderRatio>1.000</RetarderRatio>
@@ -26,231 +26,182 @@
     <SleeperCab>true</SleeperCab>
     <ADAS>
       <EngineStopStart>false</EngineStopStart>
-      <EcoRollWithoutEngineStop>false</EcoRollWithoutEngineStop>
+      <EcoRollWithoutEngineStop>true</EcoRollWithoutEngineStop>
       <EcoRollWithEngineStop>false</EcoRollWithEngineStop>
       <PredictiveCruiseControl>1,2,3</PredictiveCruiseControl>
     </ADAS>
     <Components>
       <Engine>
-        <v2.0:Data id="ENG-gooZah3D" xsi:type="v2.3:EngineDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.3" xmlns:v2.3="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.3">
-          <v2.3:Manufacturer>TU Graz, IVT</v2.3:Manufacturer>
-          <v2.3:Model>325kW 12.7l Engine</v2.3:Model>
-          <v2.3:CertificationNumber>ENG-325kW 12.7l Engine</v2.3:CertificationNumber>
-          <v2.3:Date>2019-12-03T08:33:49.5491703Z</v2.3:Date>
+        <v2.0:Data id="ENG-336kW13.0lEngine" xsi:type="v2.3:EngineDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.3" xmlns:v2.3="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.3">
+          <v2.3:Manufacturer>VECTO_BR</v2.3:Manufacturer>
+          <v2.3:Model>336kW 13.0l Engine</v2.3:Model>
+          <v2.3:CertificationNumber>ENG-336kW 13.0l Engine</v2.3:CertificationNumber>
+          <v2.3:Date>2026-12-04T12:00:00.0000000Z</v2.3:Date>
           <v2.3:AppVersion>VectoCore</v2.3:AppVersion>
-          <v2.3:Displacement>12740</v2.3:Displacement>
-          <v2.3:RatedSpeed>1736</v2.3:RatedSpeed>
-          <v2.3:RatedPower>325032</v2.3:RatedPower>
-          <v2.3:MaxEngineTorque>2134</v2.3:MaxEngineTorque>
+          <v2.3:Displacement>13000</v2.3:Displacement>
+          <v2.3:RatedSpeed>1408</v2.3:RatedSpeed>
+          <v2.3:RatedPower>336000</v2.3:RatedPower>
+          <v2.3:MaxEngineTorque>2302</v2.3:MaxEngineTorque>
           <v2.3:WHRType>
             <v2.3:MechanicalOutputICE>false</v2.3:MechanicalOutputICE>
             <v2.3:MechanicalOutputDrivetrain>false</v2.3:MechanicalOutputDrivetrain>
             <v2.3:ElectricalOutput>false</v2.3:ElectricalOutput>
           </v2.3:WHRType>
           <v2.3:Mode>
-            <v2.3:IdlingSpeed>600</v2.3:IdlingSpeed>
+            <v2.3:IdlingSpeed>800</v2.3:IdlingSpeed>
             <v2.3:FullLoadAndDragCurve>
-              <v2.3:Entry engineSpeed="600.00" maxTorque="1188.00" dragTorque="-138.00" />
-              <v2.3:Entry engineSpeed="608.00" maxTorque="1206.92" dragTorque="-138.20" />
-              <v2.3:Entry engineSpeed="616.00" maxTorque="1225.84" dragTorque="-138.40" />
-              <v2.3:Entry engineSpeed="624.00" maxTorque="1244.76" dragTorque="-138.60" />
-              <v2.3:Entry engineSpeed="632.00" maxTorque="1263.68" dragTorque="-138.80" />
-              <v2.3:Entry engineSpeed="640.00" maxTorque="1282.60" dragTorque="-139.00" />
-              <v2.3:Entry engineSpeed="648.00" maxTorque="1301.52" dragTorque="-139.20" />
-              <v2.3:Entry engineSpeed="656.00" maxTorque="1320.44" dragTorque="-139.40" />
-              <v2.3:Entry engineSpeed="664.00" maxTorque="1339.36" dragTorque="-139.60" />
-              <v2.3:Entry engineSpeed="672.00" maxTorque="1358.28" dragTorque="-139.80" />
-              <v2.3:Entry engineSpeed="680.00" maxTorque="1377.20" dragTorque="-140.00" />
-              <v2.3:Entry engineSpeed="688.00" maxTorque="1396.12" dragTorque="-140.20" />
-              <v2.3:Entry engineSpeed="696.00" maxTorque="1415.04" dragTorque="-140.40" />
-              <v2.3:Entry engineSpeed="704.00" maxTorque="1433.96" dragTorque="-140.60" />
-              <v2.3:Entry engineSpeed="712.00" maxTorque="1452.88" dragTorque="-140.80" />
-              <v2.3:Entry engineSpeed="720.00" maxTorque="1471.80" dragTorque="-141.00" />
-              <v2.3:Entry engineSpeed="728.00" maxTorque="1490.72" dragTorque="-141.20" />
-              <v2.3:Entry engineSpeed="736.00" maxTorque="1509.64" dragTorque="-141.40" />
-              <v2.3:Entry engineSpeed="744.00" maxTorque="1528.56" dragTorque="-141.60" />
-              <v2.3:Entry engineSpeed="752.00" maxTorque="1547.48" dragTorque="-141.80" />
-              <v2.3:Entry engineSpeed="760.00" maxTorque="1566.40" dragTorque="-142.00" />
-              <v2.3:Entry engineSpeed="768.00" maxTorque="1585.32" dragTorque="-142.20" />
-              <v2.3:Entry engineSpeed="776.00" maxTorque="1604.24" dragTorque="-142.40" />
-              <v2.3:Entry engineSpeed="784.00" maxTorque="1623.16" dragTorque="-142.60" />
-              <v2.3:Entry engineSpeed="792.00" maxTorque="1642.08" dragTorque="-142.80" />
-              <v2.3:Entry engineSpeed="800.00" maxTorque="1661.00" dragTorque="-143.00" />
-              <v2.3:Entry engineSpeed="808.00" maxTorque="1679.92" dragTorque="-143.36" />
-              <v2.3:Entry engineSpeed="816.00" maxTorque="1698.84" dragTorque="-143.72" />
-              <v2.3:Entry engineSpeed="824.00" maxTorque="1717.76" dragTorque="-144.08" />
-              <v2.3:Entry engineSpeed="832.00" maxTorque="1736.68" dragTorque="-144.44" />
-              <v2.3:Entry engineSpeed="840.00" maxTorque="1755.60" dragTorque="-144.80" />
-              <v2.3:Entry engineSpeed="848.00" maxTorque="1774.52" dragTorque="-145.16" />
-              <v2.3:Entry engineSpeed="856.00" maxTorque="1793.44" dragTorque="-145.52" />
-              <v2.3:Entry engineSpeed="864.00" maxTorque="1812.36" dragTorque="-145.88" />
-              <v2.3:Entry engineSpeed="872.00" maxTorque="1831.28" dragTorque="-146.24" />
-              <v2.3:Entry engineSpeed="880.00" maxTorque="1850.20" dragTorque="-146.60" />
-              <v2.3:Entry engineSpeed="888.00" maxTorque="1869.12" dragTorque="-146.96" />
-              <v2.3:Entry engineSpeed="896.00" maxTorque="1888.04" dragTorque="-147.32" />
-              <v2.3:Entry engineSpeed="904.00" maxTorque="1906.96" dragTorque="-147.68" />
-              <v2.3:Entry engineSpeed="912.00" maxTorque="1925.88" dragTorque="-148.04" />
-              <v2.3:Entry engineSpeed="920.00" maxTorque="1944.80" dragTorque="-148.40" />
-              <v2.3:Entry engineSpeed="928.00" maxTorque="1963.72" dragTorque="-148.76" />
-              <v2.3:Entry engineSpeed="936.00" maxTorque="1982.64" dragTorque="-149.12" />
-              <v2.3:Entry engineSpeed="944.00" maxTorque="2001.56" dragTorque="-149.48" />
-              <v2.3:Entry engineSpeed="952.00" maxTorque="2020.48" dragTorque="-149.84" />
-              <v2.3:Entry engineSpeed="960.00" maxTorque="2039.40" dragTorque="-150.20" />
-              <v2.3:Entry engineSpeed="968.00" maxTorque="2058.32" dragTorque="-150.56" />
-              <v2.3:Entry engineSpeed="976.00" maxTorque="2077.24" dragTorque="-150.92" />
-              <v2.3:Entry engineSpeed="984.00" maxTorque="2096.16" dragTorque="-151.28" />
-              <v2.3:Entry engineSpeed="992.00" maxTorque="2115.08" dragTorque="-151.64" />
-              <v2.3:Entry engineSpeed="1000.00" maxTorque="2134.00" dragTorque="-152.00" />
-              <v2.3:Entry engineSpeed="1008.00" maxTorque="2134.00" dragTorque="-152.52" />
-              <v2.3:Entry engineSpeed="1016.00" maxTorque="2134.00" dragTorque="-153.04" />
-              <v2.3:Entry engineSpeed="1024.00" maxTorque="2134.00" dragTorque="-153.56" />
-              <v2.3:Entry engineSpeed="1032.00" maxTorque="2134.00" dragTorque="-154.08" />
-              <v2.3:Entry engineSpeed="1040.00" maxTorque="2134.00" dragTorque="-154.60" />
-              <v2.3:Entry engineSpeed="1048.00" maxTorque="2134.00" dragTorque="-155.12" />
-              <v2.3:Entry engineSpeed="1056.00" maxTorque="2134.00" dragTorque="-155.64" />
-              <v2.3:Entry engineSpeed="1064.00" maxTorque="2134.00" dragTorque="-156.16" />
-              <v2.3:Entry engineSpeed="1072.00" maxTorque="2134.00" dragTorque="-156.68" />
-              <v2.3:Entry engineSpeed="1080.00" maxTorque="2134.00" dragTorque="-157.20" />
-              <v2.3:Entry engineSpeed="1088.00" maxTorque="2134.00" dragTorque="-157.72" />
-              <v2.3:Entry engineSpeed="1096.00" maxTorque="2134.00" dragTorque="-158.24" />
-              <v2.3:Entry engineSpeed="1104.00" maxTorque="2134.00" dragTorque="-158.76" />
-              <v2.3:Entry engineSpeed="1112.00" maxTorque="2134.00" dragTorque="-159.28" />
-              <v2.3:Entry engineSpeed="1120.00" maxTorque="2134.00" dragTorque="-159.80" />
-              <v2.3:Entry engineSpeed="1128.00" maxTorque="2134.00" dragTorque="-160.32" />
-              <v2.3:Entry engineSpeed="1136.00" maxTorque="2134.00" dragTorque="-160.84" />
-              <v2.3:Entry engineSpeed="1144.00" maxTorque="2134.00" dragTorque="-161.36" />
-              <v2.3:Entry engineSpeed="1152.00" maxTorque="2134.00" dragTorque="-161.88" />
-              <v2.3:Entry engineSpeed="1160.00" maxTorque="2134.00" dragTorque="-162.40" />
-              <v2.3:Entry engineSpeed="1168.00" maxTorque="2134.00" dragTorque="-162.92" />
-              <v2.3:Entry engineSpeed="1176.00" maxTorque="2134.00" dragTorque="-163.44" />
-              <v2.3:Entry engineSpeed="1184.00" maxTorque="2134.00" dragTorque="-163.96" />
-              <v2.3:Entry engineSpeed="1192.00" maxTorque="2134.00" dragTorque="-164.48" />
-              <v2.3:Entry engineSpeed="1200.00" maxTorque="2134.00" dragTorque="-165.00" />
-              <v2.3:Entry engineSpeed="1208.00" maxTorque="2134.00" dragTorque="-165.88" />
-              <v2.3:Entry engineSpeed="1216.00" maxTorque="2134.00" dragTorque="-166.76" />
-              <v2.3:Entry engineSpeed="1224.00" maxTorque="2134.00" dragTorque="-167.64" />
-              <v2.3:Entry engineSpeed="1232.00" maxTorque="2134.00" dragTorque="-168.52" />
-              <v2.3:Entry engineSpeed="1240.00" maxTorque="2134.00" dragTorque="-169.40" />
-              <v2.3:Entry engineSpeed="1248.00" maxTorque="2134.00" dragTorque="-170.28" />
-              <v2.3:Entry engineSpeed="1256.00" maxTorque="2134.00" dragTorque="-171.16" />
-              <v2.3:Entry engineSpeed="1264.00" maxTorque="2134.00" dragTorque="-172.04" />
-              <v2.3:Entry engineSpeed="1272.00" maxTorque="2134.00" dragTorque="-172.92" />
-              <v2.3:Entry engineSpeed="1280.00" maxTorque="2134.00" dragTorque="-173.80" />
-              <v2.3:Entry engineSpeed="1288.00" maxTorque="2134.00" dragTorque="-174.68" />
-              <v2.3:Entry engineSpeed="1296.00" maxTorque="2134.00" dragTorque="-175.56" />
-              <v2.3:Entry engineSpeed="1304.00" maxTorque="2134.00" dragTorque="-176.44" />
-              <v2.3:Entry engineSpeed="1312.00" maxTorque="2134.00" dragTorque="-177.32" />
-              <v2.3:Entry engineSpeed="1320.00" maxTorque="2134.00" dragTorque="-178.20" />
-              <v2.3:Entry engineSpeed="1328.00" maxTorque="2134.00" dragTorque="-179.08" />
-              <v2.3:Entry engineSpeed="1336.00" maxTorque="2134.00" dragTorque="-179.96" />
-              <v2.3:Entry engineSpeed="1344.00" maxTorque="2134.00" dragTorque="-180.84" />
-              <v2.3:Entry engineSpeed="1352.00" maxTorque="2134.00" dragTorque="-181.72" />
-              <v2.3:Entry engineSpeed="1360.00" maxTorque="2134.00" dragTorque="-182.60" />
-              <v2.3:Entry engineSpeed="1368.00" maxTorque="2134.00" dragTorque="-183.48" />
-              <v2.3:Entry engineSpeed="1376.00" maxTorque="2134.00" dragTorque="-184.36" />
-              <v2.3:Entry engineSpeed="1384.00" maxTorque="2134.00" dragTorque="-185.24" />
-              <v2.3:Entry engineSpeed="1392.00" maxTorque="2134.00" dragTorque="-186.12" />
-              <v2.3:Entry engineSpeed="1400.00" maxTorque="2134.00" dragTorque="-187.00" />
-              <v2.3:Entry engineSpeed="1408.00" maxTorque="2125.76" dragTorque="-188.20" />
-              <v2.3:Entry engineSpeed="1416.00" maxTorque="2117.52" dragTorque="-189.40" />
-              <v2.3:Entry engineSpeed="1424.00" maxTorque="2109.28" dragTorque="-190.60" />
-              <v2.3:Entry engineSpeed="1432.00" maxTorque="2101.04" dragTorque="-191.80" />
-              <v2.3:Entry engineSpeed="1440.00" maxTorque="2092.80" dragTorque="-193.00" />
-              <v2.3:Entry engineSpeed="1448.00" maxTorque="2084.56" dragTorque="-194.20" />
-              <v2.3:Entry engineSpeed="1456.00" maxTorque="2076.32" dragTorque="-195.40" />
-              <v2.3:Entry engineSpeed="1464.00" maxTorque="2068.08" dragTorque="-196.60" />
-              <v2.3:Entry engineSpeed="1472.00" maxTorque="2059.84" dragTorque="-197.80" />
-              <v2.3:Entry engineSpeed="1480.00" maxTorque="2051.60" dragTorque="-199.00" />
-              <v2.3:Entry engineSpeed="1488.00" maxTorque="2043.36" dragTorque="-200.20" />
-              <v2.3:Entry engineSpeed="1496.00" maxTorque="2035.12" dragTorque="-201.39" />
-              <v2.3:Entry engineSpeed="1504.00" maxTorque="2026.88" dragTorque="-202.58" />
-              <v2.3:Entry engineSpeed="1512.00" maxTorque="2018.64" dragTorque="-203.77" />
-              <v2.3:Entry engineSpeed="1520.00" maxTorque="2010.40" dragTorque="-204.96" />
-              <v2.3:Entry engineSpeed="1528.00" maxTorque="2002.16" dragTorque="-206.14" />
-              <v2.3:Entry engineSpeed="1536.00" maxTorque="1993.92" dragTorque="-207.33" />
-              <v2.3:Entry engineSpeed="1544.00" maxTorque="1985.68" dragTorque="-208.52" />
-              <v2.3:Entry engineSpeed="1552.00" maxTorque="1977.44" dragTorque="-209.71" />
-              <v2.3:Entry engineSpeed="1560.00" maxTorque="1969.20" dragTorque="-210.90" />
-              <v2.3:Entry engineSpeed="1568.00" maxTorque="1960.96" dragTorque="-212.08" />
-              <v2.3:Entry engineSpeed="1576.00" maxTorque="1952.72" dragTorque="-213.27" />
-              <v2.3:Entry engineSpeed="1584.00" maxTorque="1944.48" dragTorque="-214.46" />
-              <v2.3:Entry engineSpeed="1592.00" maxTorque="1936.24" dragTorque="-215.65" />
-              <v2.3:Entry engineSpeed="1600.00" maxTorque="1928.00" dragTorque="-216.84" />
-              <v2.3:Entry engineSpeed="1608.00" maxTorque="1919.76" dragTorque="-218.03" />
-              <v2.3:Entry engineSpeed="1616.00" maxTorque="1911.52" dragTorque="-219.16" />
-              <v2.3:Entry engineSpeed="1624.00" maxTorque="1903.28" dragTorque="-220.24" />
-              <v2.3:Entry engineSpeed="1632.00" maxTorque="1895.04" dragTorque="-221.32" />
-              <v2.3:Entry engineSpeed="1640.00" maxTorque="1886.80" dragTorque="-222.40" />
-              <v2.3:Entry engineSpeed="1648.00" maxTorque="1878.56" dragTorque="-223.48" />
-              <v2.3:Entry engineSpeed="1656.00" maxTorque="1870.32" dragTorque="-224.56" />
-              <v2.3:Entry engineSpeed="1664.00" maxTorque="1862.08" dragTorque="-225.64" />
-              <v2.3:Entry engineSpeed="1672.00" maxTorque="1853.84" dragTorque="-226.72" />
-              <v2.3:Entry engineSpeed="1680.00" maxTorque="1845.60" dragTorque="-227.80" />
-              <v2.3:Entry engineSpeed="1688.00" maxTorque="1837.36" dragTorque="-228.88" />
-              <v2.3:Entry engineSpeed="1696.00" maxTorque="1829.12" dragTorque="-229.96" />
-              <v2.3:Entry engineSpeed="1704.00" maxTorque="1820.88" dragTorque="-231.04" />
-              <v2.3:Entry engineSpeed="1712.00" maxTorque="1812.64" dragTorque="-232.12" />
-              <v2.3:Entry engineSpeed="1720.00" maxTorque="1804.40" dragTorque="-233.20" />
-              <v2.3:Entry engineSpeed="1728.00" maxTorque="1796.16" dragTorque="-234.28" />
-              <v2.3:Entry engineSpeed="1736.00" maxTorque="1787.92" dragTorque="-235.36" />
-              <v2.3:Entry engineSpeed="1744.00" maxTorque="1779.68" dragTorque="-236.44" />
-              <v2.3:Entry engineSpeed="1752.00" maxTorque="1771.44" dragTorque="-237.52" />
-              <v2.3:Entry engineSpeed="1760.00" maxTorque="1763.20" dragTorque="-238.60" />
-              <v2.3:Entry engineSpeed="1768.00" maxTorque="1754.96" dragTorque="-239.68" />
-              <v2.3:Entry engineSpeed="1776.00" maxTorque="1746.72" dragTorque="-240.76" />
-              <v2.3:Entry engineSpeed="1784.00" maxTorque="1738.48" dragTorque="-241.84" />
-              <v2.3:Entry engineSpeed="1792.00" maxTorque="1730.24" dragTorque="-242.92" />
-              <v2.3:Entry engineSpeed="1800.00" maxTorque="1722.00" dragTorque="-244.00" />
-              <v2.3:Entry engineSpeed="1808.00" maxTorque="1703.24" dragTorque="-245.36" />
-              <v2.3:Entry engineSpeed="1816.00" maxTorque="1684.48" dragTorque="-246.72" />
-              <v2.3:Entry engineSpeed="1824.00" maxTorque="1665.72" dragTorque="-248.08" />
-              <v2.3:Entry engineSpeed="1832.00" maxTorque="1646.96" dragTorque="-249.44" />
-              <v2.3:Entry engineSpeed="1840.00" maxTorque="1628.20" dragTorque="-250.80" />
-              <v2.3:Entry engineSpeed="1848.00" maxTorque="1609.44" dragTorque="-252.16" />
-              <v2.3:Entry engineSpeed="1856.00" maxTorque="1590.68" dragTorque="-253.52" />
-              <v2.3:Entry engineSpeed="1864.00" maxTorque="1571.92" dragTorque="-254.88" />
-              <v2.3:Entry engineSpeed="1872.00" maxTorque="1553.16" dragTorque="-256.24" />
-              <v2.3:Entry engineSpeed="1880.00" maxTorque="1534.40" dragTorque="-257.60" />
-              <v2.3:Entry engineSpeed="1888.00" maxTorque="1515.64" dragTorque="-258.96" />
-              <v2.3:Entry engineSpeed="1896.00" maxTorque="1496.88" dragTorque="-260.32" />
-              <v2.3:Entry engineSpeed="1904.00" maxTorque="1478.12" dragTorque="-261.68" />
-              <v2.3:Entry engineSpeed="1912.00" maxTorque="1459.36" dragTorque="-263.04" />
-              <v2.3:Entry engineSpeed="1920.00" maxTorque="1440.60" dragTorque="-264.40" />
-              <v2.3:Entry engineSpeed="1928.00" maxTorque="1421.84" dragTorque="-265.76" />
-              <v2.3:Entry engineSpeed="1936.00" maxTorque="1403.08" dragTorque="-267.12" />
-              <v2.3:Entry engineSpeed="1944.00" maxTorque="1384.32" dragTorque="-268.48" />
-              <v2.3:Entry engineSpeed="1952.00" maxTorque="1365.56" dragTorque="-269.84" />
-              <v2.3:Entry engineSpeed="1960.00" maxTorque="1346.80" dragTorque="-271.20" />
-              <v2.3:Entry engineSpeed="1968.00" maxTorque="1328.04" dragTorque="-272.56" />
-              <v2.3:Entry engineSpeed="1976.00" maxTorque="1309.28" dragTorque="-273.92" />
-              <v2.3:Entry engineSpeed="1984.00" maxTorque="1290.52" dragTorque="-275.28" />
-              <v2.3:Entry engineSpeed="1992.00" maxTorque="1271.76" dragTorque="-276.64" />
-              <v2.3:Entry engineSpeed="2000.00" maxTorque="1253.00" dragTorque="-278.00" />
-              <v2.3:Entry engineSpeed="2008.00" maxTorque="1234.28" dragTorque="-279.36" />
-              <v2.3:Entry engineSpeed="2016.00" maxTorque="1215.56" dragTorque="-280.72" />
-              <v2.3:Entry engineSpeed="2024.00" maxTorque="1196.84" dragTorque="-282.08" />
-              <v2.3:Entry engineSpeed="2032.00" maxTorque="1178.12" dragTorque="-283.44" />
-              <v2.3:Entry engineSpeed="2040.00" maxTorque="1159.40" dragTorque="-284.80" />
-              <v2.3:Entry engineSpeed="2048.00" maxTorque="1140.68" dragTorque="-286.16" />
-              <v2.3:Entry engineSpeed="2056.00" maxTorque="1121.96" dragTorque="-287.52" />
-              <v2.3:Entry engineSpeed="2064.00" maxTorque="1103.24" dragTorque="-288.88" />
-              <v2.3:Entry engineSpeed="2072.00" maxTorque="1084.52" dragTorque="-290.24" />
-              <v2.3:Entry engineSpeed="2080.00" maxTorque="1065.80" dragTorque="-291.60" />
-              <v2.3:Entry engineSpeed="2088.00" maxTorque="1047.08" dragTorque="-292.96" />
-              <v2.3:Entry engineSpeed="2096.00" maxTorque="1028.36" dragTorque="-294.32" />
-              <v2.3:Entry engineSpeed="2104.00" maxTorque="978.24" dragTorque="-295.68" />
-              <v2.3:Entry engineSpeed="2112.00" maxTorque="896.72" dragTorque="-297.04" />
-              <v2.3:Entry engineSpeed="2120.00" maxTorque="815.20" dragTorque="-298.40" />
-              <v2.3:Entry engineSpeed="2128.00" maxTorque="733.68" dragTorque="-299.76" />
-              <v2.3:Entry engineSpeed="2136.00" maxTorque="652.16" dragTorque="-301.12" />
-              <v2.3:Entry engineSpeed="2144.00" maxTorque="570.64" dragTorque="-302.48" />
-              <v2.3:Entry engineSpeed="2152.00" maxTorque="489.12" dragTorque="-303.84" />
-              <v2.3:Entry engineSpeed="2160.00" maxTorque="407.60" dragTorque="-305.20" />
-              <v2.3:Entry engineSpeed="2168.00" maxTorque="326.08" dragTorque="-306.56" />
-              <v2.3:Entry engineSpeed="2176.00" maxTorque="244.56" dragTorque="-307.92" />
-              <v2.3:Entry engineSpeed="2184.00" maxTorque="163.04" dragTorque="-309.28" />
-              <v2.3:Entry engineSpeed="2192.00" maxTorque="81.52" dragTorque="-310.64" />
-              <v2.3:Entry engineSpeed="2200.00" maxTorque="0.00" dragTorque="-312.00" />
+              <v2.3:Entry engineSpeed="792.00" maxTorque="1980.38" dragTorque="-15.58" />
+              <v2.3:Entry engineSpeed="800.00" maxTorque="1980.38" dragTorque="-15.58" />
+              <v2.3:Entry engineSpeed="808.00" maxTorque="1988.83" dragTorque="-15.90" />
+              <v2.3:Entry engineSpeed="816.00" maxTorque="1997.28" dragTorque="-16.22" />
+              <v2.3:Entry engineSpeed="824.00" maxTorque="2005.73" dragTorque="-16.54" />
+              <v2.3:Entry engineSpeed="832.00" maxTorque="2014.18" dragTorque="-16.86" />
+              <v2.3:Entry engineSpeed="840.00" maxTorque="2022.63" dragTorque="-17.18" />
+              <v2.3:Entry engineSpeed="848.00" maxTorque="2031.08" dragTorque="-17.51" />
+              <v2.3:Entry engineSpeed="856.00" maxTorque="2039.53" dragTorque="-17.83" />
+              <v2.3:Entry engineSpeed="864.00" maxTorque="2047.98" dragTorque="-18.15" />
+              <v2.3:Entry engineSpeed="872.00" maxTorque="2056.43" dragTorque="-18.47" />
+              <v2.3:Entry engineSpeed="880.00" maxTorque="2064.88" dragTorque="-18.79" />
+              <v2.3:Entry engineSpeed="888.00" maxTorque="2073.33" dragTorque="-19.11" />
+              <v2.3:Entry engineSpeed="896.00" maxTorque="2081.78" dragTorque="-19.43" />
+              <v2.3:Entry engineSpeed="904.00" maxTorque="2090.23" dragTorque="-19.76" />
+              <v2.3:Entry engineSpeed="912.00" maxTorque="2098.68" dragTorque="-20.08" />
+              <v2.3:Entry engineSpeed="920.00" maxTorque="2107.13" dragTorque="-20.40" />
+              <v2.3:Entry engineSpeed="928.00" maxTorque="2115.58" dragTorque="-20.73" />
+              <v2.3:Entry engineSpeed="936.00" maxTorque="2124.03" dragTorque="-21.15" />
+              <v2.3:Entry engineSpeed="944.00" maxTorque="2132.48" dragTorque="-21.57" />
+              <v2.3:Entry engineSpeed="952.00" maxTorque="2140.93" dragTorque="-21.99" />
+              <v2.3:Entry engineSpeed="960.00" maxTorque="2149.38" dragTorque="-22.41" />
+              <v2.3:Entry engineSpeed="968.00" maxTorque="2157.83" dragTorque="-22.83" />
+              <v2.3:Entry engineSpeed="976.00" maxTorque="2166.28" dragTorque="-23.25" />
+              <v2.3:Entry engineSpeed="984.00" maxTorque="2174.73" dragTorque="-23.67" />
+              <v2.3:Entry engineSpeed="992.00" maxTorque="2183.18" dragTorque="-24.09" />
+              <v2.3:Entry engineSpeed="1000.00" maxTorque="2191.63" dragTorque="-24.51" />
+              <v2.3:Entry engineSpeed="1008.00" maxTorque="2200.08" dragTorque="-24.93" />
+              <v2.3:Entry engineSpeed="1016.00" maxTorque="2208.53" dragTorque="-25.35" />
+              <v2.3:Entry engineSpeed="1024.00" maxTorque="2216.98" dragTorque="-25.77" />
+              <v2.3:Entry engineSpeed="1032.00" maxTorque="2225.43" dragTorque="-26.19" />
+              <v2.3:Entry engineSpeed="1040.00" maxTorque="2233.88" dragTorque="-26.61" />
+              <v2.3:Entry engineSpeed="1048.00" maxTorque="2242.33" dragTorque="-27.02" />
+              <v2.3:Entry engineSpeed="1056.00" maxTorque="2250.78" dragTorque="-27.45" />
+              <v2.3:Entry engineSpeed="1064.00" maxTorque="2259.23" dragTorque="-27.89" />
+              <v2.3:Entry engineSpeed="1072.00" maxTorque="2267.68" dragTorque="-28.32" />
+              <v2.3:Entry engineSpeed="1080.00" maxTorque="2276.14" dragTorque="-28.76" />
+              <v2.3:Entry engineSpeed="1088.00" maxTorque="2284.59" dragTorque="-29.20" />
+              <v2.3:Entry engineSpeed="1096.00" maxTorque="2293.04" dragTorque="-29.63" />
+              <v2.3:Entry engineSpeed="1104.00" maxTorque="2296.40" dragTorque="-30.07" />
+              <v2.3:Entry engineSpeed="1112.00" maxTorque="2296.88" dragTorque="-30.51" />
+              <v2.3:Entry engineSpeed="1120.00" maxTorque="2297.36" dragTorque="-30.94" />
+              <v2.3:Entry engineSpeed="1128.00" maxTorque="2297.83" dragTorque="-31.38" />
+              <v2.3:Entry engineSpeed="1136.00" maxTorque="2298.31" dragTorque="-31.81" />
+              <v2.3:Entry engineSpeed="1144.00" maxTorque="2298.79" dragTorque="-32.25" />
+              <v2.3:Entry engineSpeed="1152.00" maxTorque="2299.26" dragTorque="-32.69" />
+              <v2.3:Entry engineSpeed="1160.00" maxTorque="2299.74" dragTorque="-33.12" />
+              <v2.3:Entry engineSpeed="1168.00" maxTorque="2300.21" dragTorque="-33.56" />
+              <v2.3:Entry engineSpeed="1176.00" maxTorque="2300.69" dragTorque="-34.00" />
+              <v2.3:Entry engineSpeed="1184.00" maxTorque="2301.17" dragTorque="-34.46" />
+              <v2.3:Entry engineSpeed="1192.00" maxTorque="2301.64" dragTorque="-34.95" />
+              <v2.3:Entry engineSpeed="1200.00" maxTorque="2301.99" dragTorque="-35.44" />
+              <v2.3:Entry engineSpeed="1208.00" maxTorque="2301.96" dragTorque="-35.93" />
+              <v2.3:Entry engineSpeed="1216.00" maxTorque="2301.93" dragTorque="-36.42" />
+              <v2.3:Entry engineSpeed="1224.00" maxTorque="2301.90" dragTorque="-36.92" />
+              <v2.3:Entry engineSpeed="1232.00" maxTorque="2301.86" dragTorque="-37.41" />
+              <v2.3:Entry engineSpeed="1240.00" maxTorque="2301.83" dragTorque="-37.90" />
+              <v2.3:Entry engineSpeed="1248.00" maxTorque="2301.80" dragTorque="-38.39" />
+              <v2.3:Entry engineSpeed="1256.00" maxTorque="2301.77" dragTorque="-38.88" />
+              <v2.3:Entry engineSpeed="1264.00" maxTorque="2301.74" dragTorque="-39.38" />
+              <v2.3:Entry engineSpeed="1272.00" maxTorque="2301.70" dragTorque="-39.87" />
+              <v2.3:Entry engineSpeed="1280.00" maxTorque="2301.67" dragTorque="-40.36" />
+              <v2.3:Entry engineSpeed="1288.00" maxTorque="2301.64" dragTorque="-40.85" />
+              <v2.3:Entry engineSpeed="1296.00" maxTorque="2301.61" dragTorque="-41.34" />
+              <v2.3:Entry engineSpeed="1304.00" maxTorque="2300.85" dragTorque="-41.84" />
+              <v2.3:Entry engineSpeed="1312.00" maxTorque="2299.87" dragTorque="-42.33" />
+              <v2.3:Entry engineSpeed="1320.00" maxTorque="2298.90" dragTorque="-42.86" />
+              <v2.3:Entry engineSpeed="1328.00" maxTorque="2297.93" dragTorque="-43.43" />
+              <v2.3:Entry engineSpeed="1336.00" maxTorque="2296.96" dragTorque="-44.00" />
+              <v2.3:Entry engineSpeed="1344.00" maxTorque="2295.99" dragTorque="-44.56" />
+              <v2.3:Entry engineSpeed="1352.00" maxTorque="2295.01" dragTorque="-45.13" />
+              <v2.3:Entry engineSpeed="1360.00" maxTorque="2294.04" dragTorque="-45.70" />
+              <v2.3:Entry engineSpeed="1368.00" maxTorque="2293.07" dragTorque="-46.26" />
+              <v2.3:Entry engineSpeed="1376.00" maxTorque="2292.10" dragTorque="-46.83" />
+              <v2.3:Entry engineSpeed="1384.00" maxTorque="2291.12" dragTorque="-47.40" />
+              <v2.3:Entry engineSpeed="1392.00" maxTorque="2290.15" dragTorque="-47.97" />
+              <v2.3:Entry engineSpeed="1400.00" maxTorque="2289.18" dragTorque="-48.53" />
+              <v2.3:Entry engineSpeed="1408.00" maxTorque="2279.66" dragTorque="-49.10" />
+              <v2.3:Entry engineSpeed="1416.00" maxTorque="2266.70" dragTorque="-49.67" />
+              <v2.3:Entry engineSpeed="1424.00" maxTorque="2253.73" dragTorque="-50.17" />
+              <v2.3:Entry engineSpeed="1432.00" maxTorque="2240.76" dragTorque="-50.60" />
+              <v2.3:Entry engineSpeed="1440.00" maxTorque="2227.80" dragTorque="-51.03" />
+              <v2.3:Entry engineSpeed="1448.00" maxTorque="2214.83" dragTorque="-51.46" />
+              <v2.3:Entry engineSpeed="1456.00" maxTorque="2201.87" dragTorque="-51.89" />
+              <v2.3:Entry engineSpeed="1464.00" maxTorque="2188.90" dragTorque="-52.32" />
+              <v2.3:Entry engineSpeed="1472.00" maxTorque="2175.94" dragTorque="-52.75" />
+              <v2.3:Entry engineSpeed="1480.00" maxTorque="2162.97" dragTorque="-53.18" />
+              <v2.3:Entry engineSpeed="1488.00" maxTorque="2150.00" dragTorque="-53.61" />
+              <v2.3:Entry engineSpeed="1496.00" maxTorque="2137.06" dragTorque="-54.03" />
+              <v2.3:Entry engineSpeed="1504.00" maxTorque="2125.71" dragTorque="-54.46" />
+              <v2.3:Entry engineSpeed="1512.00" maxTorque="2114.37" dragTorque="-54.89" />
+              <v2.3:Entry engineSpeed="1520.00" maxTorque="2103.02" dragTorque="-55.32" />
+              <v2.3:Entry engineSpeed="1528.00" maxTorque="2091.68" dragTorque="-55.75" />
+              <v2.3:Entry engineSpeed="1536.00" maxTorque="2080.33" dragTorque="-56.17" />
+              <v2.3:Entry engineSpeed="1544.00" maxTorque="2068.99" dragTorque="-56.59" />
+              <v2.3:Entry engineSpeed="1552.00" maxTorque="2057.64" dragTorque="-57.00" />
+              <v2.3:Entry engineSpeed="1560.00" maxTorque="2046.30" dragTorque="-57.42" />
+              <v2.3:Entry engineSpeed="1568.00" maxTorque="2034.96" dragTorque="-57.84" />
+              <v2.3:Entry engineSpeed="1576.00" maxTorque="2023.61" dragTorque="-58.26" />
+              <v2.3:Entry engineSpeed="1584.00" maxTorque="2012.27" dragTorque="-58.68" />
+              <v2.3:Entry engineSpeed="1592.00" maxTorque="2000.92" dragTorque="-59.10" />
+              <v2.3:Entry engineSpeed="1600.00" maxTorque="1989.58" dragTorque="-59.51" />
+              <v2.3:Entry engineSpeed="1608.00" maxTorque="1979.56" dragTorque="-59.93" />
+              <v2.3:Entry engineSpeed="1616.00" maxTorque="1969.70" dragTorque="-60.35" />
+              <v2.3:Entry engineSpeed="1624.00" maxTorque="1959.85" dragTorque="-60.77" />
+              <v2.3:Entry engineSpeed="1632.00" maxTorque="1950.00" dragTorque="-61.19" />
+              <v2.3:Entry engineSpeed="1640.00" maxTorque="1940.15" dragTorque="-61.61" />
+              <v2.3:Entry engineSpeed="1648.00" maxTorque="1930.30" dragTorque="-62.02" />
+              <v2.3:Entry engineSpeed="1656.00" maxTorque="1920.45" dragTorque="-62.44" />
+              <v2.3:Entry engineSpeed="1664.00" maxTorque="1910.59" dragTorque="-62.86" />
+              <v2.3:Entry engineSpeed="1672.00" maxTorque="1900.74" dragTorque="-63.28" />
+              <v2.3:Entry engineSpeed="1680.00" maxTorque="1890.89" dragTorque="-63.70" />
+              <v2.3:Entry engineSpeed="1688.00" maxTorque="1881.04" dragTorque="-64.12" />
+              <v2.3:Entry engineSpeed="1696.00" maxTorque="1871.19" dragTorque="-64.53" />
+              <v2.3:Entry engineSpeed="1704.00" maxTorque="1861.47" dragTorque="-64.95" />
+              <v2.3:Entry engineSpeed="1712.00" maxTorque="1851.94" dragTorque="-65.37" />
+              <v2.3:Entry engineSpeed="1720.00" maxTorque="1842.42" dragTorque="-65.79" />
+              <v2.3:Entry engineSpeed="1728.00" maxTorque="1832.89" dragTorque="-66.21" />
+              <v2.3:Entry engineSpeed="1736.00" maxTorque="1823.37" dragTorque="-66.60" />
+              <v2.3:Entry engineSpeed="1744.00" maxTorque="1813.84" dragTorque="-66.93" />
+              <v2.3:Entry engineSpeed="1752.00" maxTorque="1804.31" dragTorque="-67.26" />
+              <v2.3:Entry engineSpeed="1760.00" maxTorque="1794.79" dragTorque="-67.59" />
+              <v2.3:Entry engineSpeed="1768.00" maxTorque="1785.26" dragTorque="-67.92" />
+              <v2.3:Entry engineSpeed="1776.00" maxTorque="1775.74" dragTorque="-68.25" />
+              <v2.3:Entry engineSpeed="1784.00" maxTorque="1766.21" dragTorque="-68.58" />
+              <v2.3:Entry engineSpeed="1792.00" maxTorque="1756.68" dragTorque="-68.92" />
+              <v2.3:Entry engineSpeed="1800.00" maxTorque="1747.16" dragTorque="-69.25" />
+              <v2.3:Entry engineSpeed="1808.00" maxTorque="1728.70" dragTorque="-69.58" />
+              <v2.3:Entry engineSpeed="1816.00" maxTorque="1709.90" dragTorque="-69.91" />
+              <v2.3:Entry engineSpeed="1824.00" maxTorque="1691.10" dragTorque="-70.24" />
+              <v2.3:Entry engineSpeed="1832.00" maxTorque="1672.29" dragTorque="-70.57" />
+              <v2.3:Entry engineSpeed="1840.00" maxTorque="1653.49" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1848.00" maxTorque="1634.69" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1856.00" maxTorque="1615.89" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1864.00" maxTorque="1597.08" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1872.00" maxTorque="1578.28" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1880.00" maxTorque="1559.48" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1888.00" maxTorque="1540.67" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1896.00" maxTorque="1521.87" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1904.00" maxTorque="1503.21" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1912.00" maxTorque="1485.02" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1920.00" maxTorque="1466.83" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1928.00" maxTorque="1448.64" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1936.00" maxTorque="1430.44" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1944.00" maxTorque="1412.25" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1952.00" maxTorque="1394.06" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1960.00" maxTorque="1375.87" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1968.00" maxTorque="1357.68" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1976.00" maxTorque="1339.49" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1984.00" maxTorque="1321.30" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="1992.00" maxTorque="1244.78" dragTorque="-70.80" />
+              <v2.3:Entry engineSpeed="2000.00" maxTorque="1110.17" dragTorque="-70.80" />
             </v2.3:FullLoadAndDragCurve>
             <v2.3:Fuel type="Diesel CI">
               <v2.3:WHTCUrban>1.0400</v2.3:WHTCUrban>
@@ -260,177 +211,202 @@
               <v2.3:CFRegPer>1.0000</v2.3:CFRegPer>
               <v2.3:CFNCV>1.0000</v2.3:CFNCV>
               <v2.3:FuelConsumptionMap>
-                <v2.3:Entry engineSpeed="500.00" torque="-235.50" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="500.00" torque="-135.50" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="500.00" torque="0.00" fuelConsumption="1355.00" />
-                <v2.3:Entry engineSpeed="500.00" torque="213.40" fuelConsumption="3412.29" />
-                <v2.3:Entry engineSpeed="500.00" torque="426.80" fuelConsumption="5830.10" />
-                <v2.3:Entry engineSpeed="500.00" torque="640.20" fuelConsumption="8316.43" />
-                <v2.3:Entry engineSpeed="500.00" torque="853.60" fuelConsumption="10439.87" />
-                <v2.3:Entry engineSpeed="500.00" torque="1067.00" fuelConsumption="12823.69" />
-                <v2.3:Entry engineSpeed="500.00" torque="1188.00" fuelConsumption="14228.79" />
-                <v2.3:Entry engineSpeed="500.00" torque="1401.40" fuelConsumption="16628.66" />
-                <v2.3:Entry engineSpeed="600.00" torque="-238.00" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="600.00" torque="-138.00" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="600.00" torque="0.00" fuelConsumption="1355.00" />
-                <v2.3:Entry engineSpeed="600.00" torque="213.40" fuelConsumption="3412.29" />
-                <v2.3:Entry engineSpeed="600.00" torque="426.80" fuelConsumption="5830.10" />
-                <v2.3:Entry engineSpeed="600.00" torque="640.20" fuelConsumption="8316.43" />
-                <v2.3:Entry engineSpeed="600.00" torque="853.60" fuelConsumption="10439.87" />
-                <v2.3:Entry engineSpeed="600.00" torque="1067.00" fuelConsumption="12823.69" />
-                <v2.3:Entry engineSpeed="600.00" torque="1188.00" fuelConsumption="14228.79" />
-                <v2.3:Entry engineSpeed="600.00" torque="1401.40" fuelConsumption="16628.66" />
-                <v2.3:Entry engineSpeed="751.00" torque="-241.78" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="751.00" torque="-141.78" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="750.90" torque="0.00" fuelConsumption="1649.26" />
-                <v2.3:Entry engineSpeed="750.90" torque="213.40" fuelConsumption="4157.80" />
-                <v2.3:Entry engineSpeed="750.90" torque="426.80" fuelConsumption="7149.49" />
-                <v2.3:Entry engineSpeed="750.90" torque="640.20" fuelConsumption="10037.08" />
-                <v2.3:Entry engineSpeed="750.90" torque="853.60" fuelConsumption="12957.07" />
-                <v2.3:Entry engineSpeed="750.90" torque="1067.00" fuelConsumption="16055.22" />
-                <v2.3:Entry engineSpeed="750.90" torque="1280.40" fuelConsumption="19231.36" />
-                <v2.3:Entry engineSpeed="750.90" torque="1493.80" fuelConsumption="22400.17" />
-                <v2.3:Entry engineSpeed="750.90" torque="1544.88" fuelConsumption="23213.92" />
-                <v2.3:Entry engineSpeed="751.00" torque="1758.28" fuelConsumption="26392.93" />
-                <v2.3:Entry engineSpeed="902.00" torque="-247.59" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="902.00" torque="-147.59" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="901.80" torque="0.00" fuelConsumption="2210.74" />
-                <v2.3:Entry engineSpeed="901.80" torque="213.40" fuelConsumption="5204.87" />
-                <v2.3:Entry engineSpeed="901.80" torque="426.80" fuelConsumption="8515.46" />
-                <v2.3:Entry engineSpeed="901.80" torque="640.20" fuelConsumption="11804.75" />
-                <v2.3:Entry engineSpeed="901.80" torque="853.60" fuelConsumption="15410.55" />
-                <v2.3:Entry engineSpeed="901.80" torque="1067.00" fuelConsumption="19081.70" />
-                <v2.3:Entry engineSpeed="901.80" torque="1280.40" fuelConsumption="22742.96" />
-                <v2.3:Entry engineSpeed="901.80" torque="1493.80" fuelConsumption="26543.87" />
-                <v2.3:Entry engineSpeed="901.80" torque="1707.20" fuelConsumption="30534.68" />
-                <v2.3:Entry engineSpeed="901.80" torque="1901.76" fuelConsumption="34352.75" />
-                <v2.3:Entry engineSpeed="902.00" torque="2115.16" fuelConsumption="38403.27" />
-                <v2.3:Entry engineSpeed="1053.00" torque="-255.45" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1053.00" torque="-155.45" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1052.70" torque="0.00" fuelConsumption="2768.04" />
-                <v2.3:Entry engineSpeed="1052.70" torque="213.40" fuelConsumption="6228.41" />
-                <v2.3:Entry engineSpeed="1052.70" torque="426.80" fuelConsumption="9836.04" />
-                <v2.3:Entry engineSpeed="1052.70" torque="640.20" fuelConsumption="13624.50" />
-                <v2.3:Entry engineSpeed="1052.70" torque="853.60" fuelConsumption="17854.95" />
-                <v2.3:Entry engineSpeed="1052.70" torque="1067.00" fuelConsumption="22072.71" />
-                <v2.3:Entry engineSpeed="1052.70" torque="1280.40" fuelConsumption="26161.13" />
-                <v2.3:Entry engineSpeed="1052.70" torque="1493.80" fuelConsumption="30525.55" />
-                <v2.3:Entry engineSpeed="1052.70" torque="1707.20" fuelConsumption="35019.18" />
-                <v2.3:Entry engineSpeed="1052.70" torque="1920.60" fuelConsumption="39913.30" />
-                <v2.3:Entry engineSpeed="1052.70" torque="2134.00" fuelConsumption="45438.16" />
-                <v2.3:Entry engineSpeed="1053.00" torque="2347.40" fuelConsumption="50542.53" />
-                <v2.3:Entry engineSpeed="1204.00" torque="-265.44" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1203.60" torque="0.00" fuelConsumption="3086.70" />
-                <v2.3:Entry engineSpeed="1203.60" torque="213.40" fuelConsumption="6943.03" />
-                <v2.3:Entry engineSpeed="1203.60" torque="426.80" fuelConsumption="11040.37" />
-                <v2.3:Entry engineSpeed="1203.60" torque="640.20" fuelConsumption="15504.65" />
-                <v2.3:Entry engineSpeed="1203.60" torque="853.60" fuelConsumption="20335.89" />
-                <v2.3:Entry engineSpeed="1203.60" torque="1067.00" fuelConsumption="25176.60" />
-                <v2.3:Entry engineSpeed="1203.60" torque="1280.40" fuelConsumption="29782.22" />
-                <v2.3:Entry engineSpeed="1203.60" torque="1493.80" fuelConsumption="34642.24" />
-                <v2.3:Entry engineSpeed="1203.60" torque="1707.20" fuelConsumption="39786.14" />
-                <v2.3:Entry engineSpeed="1203.60" torque="1920.60" fuelConsumption="45254.80" />
-                <v2.3:Entry engineSpeed="1203.60" torque="2134.00" fuelConsumption="51129.03" />
-                <v2.3:Entry engineSpeed="1204.00" torque="2347.40" fuelConsumption="56732.88" />
-                <v2.3:Entry engineSpeed="1367.00" torque="-283.37" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1367.00" torque="-183.37" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1367.10" torque="0.00" fuelConsumption="3845.34" />
-                <v2.3:Entry engineSpeed="1367.10" torque="213.40" fuelConsumption="7981.74" />
-                <v2.3:Entry engineSpeed="1367.10" torque="426.80" fuelConsumption="12796.69" />
-                <v2.3:Entry engineSpeed="1367.10" torque="640.20" fuelConsumption="17789.20" />
-                <v2.3:Entry engineSpeed="1367.10" torque="853.60" fuelConsumption="22854.21" />
-                <v2.3:Entry engineSpeed="1367.10" torque="1067.00" fuelConsumption="28302.84" />
-                <v2.3:Entry engineSpeed="1367.10" torque="1280.40" fuelConsumption="33739.91" />
-                <v2.3:Entry engineSpeed="1367.10" torque="1493.80" fuelConsumption="39393.87" />
-                <v2.3:Entry engineSpeed="1367.10" torque="1707.20" fuelConsumption="45836.33" />
-                <v2.3:Entry engineSpeed="1367.10" torque="1920.60" fuelConsumption="52078.71" />
-                <v2.3:Entry engineSpeed="1367.10" torque="2134.00" fuelConsumption="58296.41" />
-                <v2.3:Entry engineSpeed="1367.00" torque="2347.40" fuelConsumption="64530.56" />
-                <v2.3:Entry engineSpeed="1490.00" torque="-300.50" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1490.00" torque="-200.50" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1489.60" torque="0.00" fuelConsumption="4373.42" />
-                <v2.3:Entry engineSpeed="1489.60" torque="213.40" fuelConsumption="8861.48" />
-                <v2.3:Entry engineSpeed="1489.60" torque="426.80" fuelConsumption="14090.86" />
-                <v2.3:Entry engineSpeed="1489.60" torque="640.20" fuelConsumption="19518.29" />
-                <v2.3:Entry engineSpeed="1489.60" torque="853.60" fuelConsumption="25092.80" />
-                <v2.3:Entry engineSpeed="1489.60" torque="1067.00" fuelConsumption="30873.69" />
-                <v2.3:Entry engineSpeed="1489.60" torque="1280.40" fuelConsumption="36865.42" />
-                <v2.3:Entry engineSpeed="1489.60" torque="1493.80" fuelConsumption="43095.57" />
-                <v2.3:Entry engineSpeed="1489.60" torque="1707.20" fuelConsumption="50249.81" />
-                <v2.3:Entry engineSpeed="1489.60" torque="1920.60" fuelConsumption="57035.25" />
-                <v2.3:Entry engineSpeed="1489.60" torque="2041.71" fuelConsumption="60609.50" />
-                <v2.3:Entry engineSpeed="1490.00" torque="2255.11" fuelConsumption="67311.83" />
-                <v2.3:Entry engineSpeed="1612.00" torque="-318.62" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1612.00" torque="-218.62" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1612.20" torque="0.00" fuelConsumption="4904.02" />
-                <v2.3:Entry engineSpeed="1612.20" torque="213.40" fuelConsumption="9810.48" />
-                <v2.3:Entry engineSpeed="1612.20" torque="426.80" fuelConsumption="15403.90" />
-                <v2.3:Entry engineSpeed="1612.20" torque="640.20" fuelConsumption="21301.35" />
-                <v2.3:Entry engineSpeed="1612.20" torque="853.60" fuelConsumption="27492.32" />
-                <v2.3:Entry engineSpeed="1612.20" torque="1067.00" fuelConsumption="33580.96" />
-                <v2.3:Entry engineSpeed="1612.20" torque="1280.40" fuelConsumption="40114.61" />
-                <v2.3:Entry engineSpeed="1612.20" torque="1493.80" fuelConsumption="46914.77" />
-                <v2.3:Entry engineSpeed="1612.20" torque="1707.20" fuelConsumption="54666.14" />
-                <v2.3:Entry engineSpeed="1612.20" torque="1915.43" fuelConsumption="61862.91" />
-                <v2.3:Entry engineSpeed="1612.00" torque="2128.83" fuelConsumption="69491.99" />
-                <v2.3:Entry engineSpeed="1735.00" torque="-335.23" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1735.00" torque="-235.23" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1734.70" torque="0.00" fuelConsumption="5586.95" />
-                <v2.3:Entry engineSpeed="1734.70" torque="213.40" fuelConsumption="11041.15" />
-                <v2.3:Entry engineSpeed="1734.70" torque="426.80" fuelConsumption="16949.24" />
-                <v2.3:Entry engineSpeed="1734.70" torque="640.20" fuelConsumption="23500.23" />
-                <v2.3:Entry engineSpeed="1734.70" torque="853.60" fuelConsumption="30159.59" />
-                <v2.3:Entry engineSpeed="1734.70" torque="1067.00" fuelConsumption="36741.18" />
-                <v2.3:Entry engineSpeed="1734.70" torque="1280.40" fuelConsumption="43923.85" />
-                <v2.3:Entry engineSpeed="1734.70" torque="1493.80" fuelConsumption="51295.21" />
-                <v2.3:Entry engineSpeed="1734.70" torque="1707.20" fuelConsumption="59469.31" />
-                <v2.3:Entry engineSpeed="1734.70" torque="1789.26" fuelConsumption="62731.31" />
-                <v2.3:Entry engineSpeed="1735.00" torque="2002.66" fuelConsumption="70935.23" />
-                <v2.3:Entry engineSpeed="1857.00" torque="-353.69" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1857.00" torque="-253.69" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1857.30" torque="0.00" fuelConsumption="6673.84" />
-                <v2.3:Entry engineSpeed="1857.30" torque="213.40" fuelConsumption="12518.56" />
-                <v2.3:Entry engineSpeed="1857.30" torque="426.80" fuelConsumption="18687.88" />
-                <v2.3:Entry engineSpeed="1857.30" torque="640.20" fuelConsumption="25652.39" />
-                <v2.3:Entry engineSpeed="1857.30" torque="853.60" fuelConsumption="33003.08" />
-                <v2.3:Entry engineSpeed="1857.30" torque="1067.00" fuelConsumption="40438.09" />
-                <v2.3:Entry engineSpeed="1857.30" torque="1280.40" fuelConsumption="48117.52" />
-                <v2.3:Entry engineSpeed="1857.30" torque="1493.80" fuelConsumption="55848.59" />
-                <v2.3:Entry engineSpeed="1857.30" torque="1587.63" fuelConsumption="59434.17" />
-                <v2.3:Entry engineSpeed="1857.00" torque="1801.03" fuelConsumption="67215.39" />
-                <v2.3:Entry engineSpeed="1957.00" torque="-370.69" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1957.00" torque="-270.69" fuelConsumption="0.00" />
-                <v2.3:Entry engineSpeed="1957.30" torque="0.00" fuelConsumption="6673.84" />
-                <v2.3:Entry engineSpeed="1957.30" torque="213.40" fuelConsumption="12518.56" />
-                <v2.3:Entry engineSpeed="1957.30" torque="426.80" fuelConsumption="18687.88" />
-                <v2.3:Entry engineSpeed="1957.30" torque="640.20" fuelConsumption="25652.39" />
-                <v2.3:Entry engineSpeed="1957.30" torque="853.60" fuelConsumption="33003.08" />
-                <v2.3:Entry engineSpeed="1957.30" torque="1067.00" fuelConsumption="40438.09" />
-                <v2.3:Entry engineSpeed="1957.30" torque="1280.40" fuelConsumption="48117.52" />
-                <v2.3:Entry engineSpeed="1957.30" torque="1493.80" fuelConsumption="55848.59" />
-                <v2.3:Entry engineSpeed="1957.30" torque="1587.63" fuelConsumption="59434.17" />
-                <v2.3:Entry engineSpeed="1957.00" torque="1801.03" fuelConsumption="67215.39" />
+                <v2.3:Entry engineSpeed="700.00" torque="-115.58" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="700.00" torque="-15.58" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="700.00" torque="0.00" fuelConsumption="1435.60" />
+                <v2.3:Entry engineSpeed="700.00" torque="239.41" fuelConsumption="6127.98" />
+                <v2.3:Entry engineSpeed="700.00" torque="478.81" fuelConsumption="10820.35" />
+                <v2.3:Entry engineSpeed="700.00" torque="718.22" fuelConsumption="15512.73" />
+                <v2.3:Entry engineSpeed="700.00" torque="957.63" fuelConsumption="20205.11" />
+                <v2.3:Entry engineSpeed="700.00" torque="1197.04" fuelConsumption="24897.49" />
+                <v2.3:Entry engineSpeed="700.00" torque="1436.44" fuelConsumption="29589.86" />
+                <v2.3:Entry engineSpeed="700.00" torque="1675.85" fuelConsumption="34282.24" />
+                <v2.3:Entry engineSpeed="700.00" torque="1915.26" fuelConsumption="38974.62" />
+                <v2.3:Entry engineSpeed="700.00" torque="2059.54" fuelConsumption="41802.58" />
+                <v2.3:Entry engineSpeed="700.00" torque="2154.66" fuelConsumption="43666.97" />
+                <v2.3:Entry engineSpeed="700.00" torque="2394.07" fuelConsumption="48359.35" />
+                <v2.3:Entry engineSpeed="700.00" torque="2633.48" fuelConsumption="53051.73" />
+                <v2.3:Entry engineSpeed="800.00" torque="-115.58" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="800.00" torque="-15.58" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="800.00" torque="0.00" fuelConsumption="1435.60" />
+                <v2.3:Entry engineSpeed="800.00" torque="239.41" fuelConsumption="6127.98" />
+                <v2.3:Entry engineSpeed="800.00" torque="478.81" fuelConsumption="10820.35" />
+                <v2.3:Entry engineSpeed="800.00" torque="718.22" fuelConsumption="15512.73" />
+                <v2.3:Entry engineSpeed="800.00" torque="957.63" fuelConsumption="20205.11" />
+                <v2.3:Entry engineSpeed="800.00" torque="1197.04" fuelConsumption="24897.49" />
+                <v2.3:Entry engineSpeed="800.00" torque="1436.44" fuelConsumption="29589.86" />
+                <v2.3:Entry engineSpeed="800.00" torque="1675.85" fuelConsumption="34282.24" />
+                <v2.3:Entry engineSpeed="800.00" torque="1915.26" fuelConsumption="38974.62" />
+                <v2.3:Entry engineSpeed="800.00" torque="2059.54" fuelConsumption="41802.58" />
+                <v2.3:Entry engineSpeed="800.00" torque="2154.66" fuelConsumption="43666.97" />
+                <v2.3:Entry engineSpeed="800.00" torque="2394.07" fuelConsumption="48359.35" />
+                <v2.3:Entry engineSpeed="800.00" torque="2633.48" fuelConsumption="53051.73" />
+                <v2.3:Entry engineSpeed="927.00" torque="-120.68" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="927.00" torque="-20.68" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="926.46" torque="0.00" fuelConsumption="1637.70" />
+                <v2.3:Entry engineSpeed="926.46" torque="239.41" fuelConsumption="6330.08" />
+                <v2.3:Entry engineSpeed="926.46" torque="478.81" fuelConsumption="11022.45" />
+                <v2.3:Entry engineSpeed="926.46" torque="718.22" fuelConsumption="15714.83" />
+                <v2.3:Entry engineSpeed="926.46" torque="957.63" fuelConsumption="20407.21" />
+                <v2.3:Entry engineSpeed="926.46" torque="1197.04" fuelConsumption="25099.59" />
+                <v2.3:Entry engineSpeed="926.46" torque="1436.44" fuelConsumption="29791.96" />
+                <v2.3:Entry engineSpeed="926.46" torque="1675.85" fuelConsumption="34484.34" />
+                <v2.3:Entry engineSpeed="926.46" torque="1915.26" fuelConsumption="39176.72" />
+                <v2.3:Entry engineSpeed="926.46" torque="2191.39" fuelConsumption="44588.94" />
+                <v2.3:Entry engineSpeed="927.00" torque="2394.07" fuelConsumption="48561.46" />
+                <v2.3:Entry engineSpeed="927.00" torque="2633.48" fuelConsumption="53253.84" />
+                <v2.3:Entry engineSpeed="1054.00" torque="-127.33" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1054.00" torque="-27.33" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1052.91" torque="0.00" fuelConsumption="1840.40" />
+                <v2.3:Entry engineSpeed="1052.91" torque="239.41" fuelConsumption="6532.78" />
+                <v2.3:Entry engineSpeed="1052.91" torque="478.81" fuelConsumption="11225.15" />
+                <v2.3:Entry engineSpeed="1052.91" torque="718.22" fuelConsumption="15917.53" />
+                <v2.3:Entry engineSpeed="1052.91" torque="957.63" fuelConsumption="20609.91" />
+                <v2.3:Entry engineSpeed="1052.91" torque="1197.04" fuelConsumption="25302.29" />
+                <v2.3:Entry engineSpeed="1052.91" torque="1436.44" fuelConsumption="29994.66" />
+                <v2.3:Entry engineSpeed="1052.91" torque="1675.85" fuelConsumption="34687.04" />
+                <v2.3:Entry engineSpeed="1052.91" torque="1915.26" fuelConsumption="39379.42" />
+                <v2.3:Entry engineSpeed="1052.91" torque="2154.66" fuelConsumption="44071.79" />
+                <v2.3:Entry engineSpeed="1052.91" torque="2332.02" fuelConsumption="47547.99" />
+                <v2.3:Entry engineSpeed="1054.00" torque="2394.07" fuelConsumption="48764.22" />
+                <v2.3:Entry engineSpeed="1054.00" torque="2633.48" fuelConsumption="53456.64" />
+                <v2.3:Entry engineSpeed="1181.00" torque="-134.26" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1181.00" torque="-34.26" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1179.37" torque="0.00" fuelConsumption="2291.90" />
+                <v2.3:Entry engineSpeed="1179.37" torque="239.41" fuelConsumption="7299.82" />
+                <v2.3:Entry engineSpeed="1179.37" torque="478.81" fuelConsumption="12307.73" />
+                <v2.3:Entry engineSpeed="1179.37" torque="718.22" fuelConsumption="17315.65" />
+                <v2.3:Entry engineSpeed="1179.37" torque="957.63" fuelConsumption="22323.56" />
+                <v2.3:Entry engineSpeed="1179.37" torque="1197.04" fuelConsumption="27331.48" />
+                <v2.3:Entry engineSpeed="1179.37" torque="1436.44" fuelConsumption="32339.39" />
+                <v2.3:Entry engineSpeed="1179.37" torque="1675.85" fuelConsumption="37347.31" />
+                <v2.3:Entry engineSpeed="1179.37" torque="1915.26" fuelConsumption="42355.23" />
+                <v2.3:Entry engineSpeed="1179.37" torque="2154.66" fuelConsumption="47363.14" />
+                <v2.3:Entry engineSpeed="1179.37" torque="2392.72" fuelConsumption="52342.82" />
+                <v2.3:Entry engineSpeed="1181.00" torque="2394.07" fuelConsumption="52371.09" />
+                <v2.3:Entry engineSpeed="1181.00" torque="2633.48" fuelConsumption="57379.05" />
+                <v2.3:Entry engineSpeed="1316.00" torque="-142.55" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1316.00" torque="-42.55" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1314.57" torque="0.00" fuelConsumption="3089.70" />
+                <v2.3:Entry engineSpeed="1314.57" torque="239.41" fuelConsumption="8643.46" />
+                <v2.3:Entry engineSpeed="1314.57" torque="478.81" fuelConsumption="14197.23" />
+                <v2.3:Entry engineSpeed="1314.57" torque="718.22" fuelConsumption="19750.99" />
+                <v2.3:Entry engineSpeed="1314.57" torque="957.63" fuelConsumption="25304.75" />
+                <v2.3:Entry engineSpeed="1314.57" torque="1197.04" fuelConsumption="30858.52" />
+                <v2.3:Entry engineSpeed="1314.57" torque="1436.44" fuelConsumption="36412.28" />
+                <v2.3:Entry engineSpeed="1314.57" torque="1675.85" fuelConsumption="41966.05" />
+                <v2.3:Entry engineSpeed="1314.57" torque="1915.26" fuelConsumption="47519.81" />
+                <v2.3:Entry engineSpeed="1314.57" torque="2154.66" fuelConsumption="53073.57" />
+                <v2.3:Entry engineSpeed="1314.57" torque="2391.86" fuelConsumption="58576.07" />
+                <v2.3:Entry engineSpeed="1316.00" torque="2394.07" fuelConsumption="58627.38" />
+                <v2.3:Entry engineSpeed="1316.00" torque="2633.48" fuelConsumption="64181.19" />
+                <v2.3:Entry engineSpeed="1420.00" torque="-149.95" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1420.00" torque="-49.95" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1419.65" torque="0.00" fuelConsumption="3846.10" />
+                <v2.3:Entry engineSpeed="1419.65" torque="239.41" fuelConsumption="9761.13" />
+                <v2.3:Entry engineSpeed="1419.65" torque="478.81" fuelConsumption="15676.16" />
+                <v2.3:Entry engineSpeed="1419.65" torque="718.22" fuelConsumption="21591.19" />
+                <v2.3:Entry engineSpeed="1419.65" torque="957.63" fuelConsumption="27506.21" />
+                <v2.3:Entry engineSpeed="1419.65" torque="1197.04" fuelConsumption="33421.24" />
+                <v2.3:Entry engineSpeed="1419.65" torque="1436.44" fuelConsumption="39336.27" />
+                <v2.3:Entry engineSpeed="1419.65" torque="1675.85" fuelConsumption="45251.30" />
+                <v2.3:Entry engineSpeed="1419.65" torque="1915.26" fuelConsumption="51166.33" />
+                <v2.3:Entry engineSpeed="1419.65" torque="2154.66" fuelConsumption="57081.36" />
+                <v2.3:Entry engineSpeed="1419.65" torque="2357.37" fuelConsumption="62089.64" />
+                <v2.3:Entry engineSpeed="1420.00" torque="2394.07" fuelConsumption="62996.44" />
+                <v2.3:Entry engineSpeed="1420.00" torque="2633.48" fuelConsumption="68911.52" />
+                <v2.3:Entry engineSpeed="1524.00" torque="-155.56" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1524.00" torque="-55.56" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1524.74" torque="0.00" fuelConsumption="4552.40" />
+                <v2.3:Entry engineSpeed="1524.74" torque="239.41" fuelConsumption="11407.34" />
+                <v2.3:Entry engineSpeed="1524.74" torque="478.81" fuelConsumption="18262.28" />
+                <v2.3:Entry engineSpeed="1524.74" torque="718.22" fuelConsumption="25117.22" />
+                <v2.3:Entry engineSpeed="1524.74" torque="957.63" fuelConsumption="31972.16" />
+                <v2.3:Entry engineSpeed="1524.74" torque="1197.04" fuelConsumption="38827.10" />
+                <v2.3:Entry engineSpeed="1524.74" torque="1436.44" fuelConsumption="45682.04" />
+                <v2.3:Entry engineSpeed="1524.74" torque="1675.85" fuelConsumption="52536.98" />
+                <v2.3:Entry engineSpeed="1524.74" torque="1915.26" fuelConsumption="59391.93" />
+                <v2.3:Entry engineSpeed="1524.74" torque="2187.14" fuelConsumption="67176.78" />
+                <v2.3:Entry engineSpeed="1524.00" torque="2394.07" fuelConsumption="73101.79" />
+                <v2.3:Entry engineSpeed="1524.00" torque="2633.48" fuelConsumption="79956.75" />
+                <v2.3:Entry engineSpeed="1629.00" torque="-161.02" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1629.00" torque="-61.02" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1629.83" torque="0.00" fuelConsumption="4804.30" />
+                <v2.3:Entry engineSpeed="1629.83" torque="239.41" fuelConsumption="12129.20" />
+                <v2.3:Entry engineSpeed="1629.83" torque="478.81" fuelConsumption="19454.09" />
+                <v2.3:Entry engineSpeed="1629.83" torque="718.22" fuelConsumption="26778.99" />
+                <v2.3:Entry engineSpeed="1629.83" torque="957.63" fuelConsumption="34103.89" />
+                <v2.3:Entry engineSpeed="1629.83" torque="1197.04" fuelConsumption="41428.78" />
+                <v2.3:Entry engineSpeed="1629.83" torque="1436.44" fuelConsumption="48753.68" />
+                <v2.3:Entry engineSpeed="1629.83" torque="1675.85" fuelConsumption="56078.58" />
+                <v2.3:Entry engineSpeed="1629.83" torque="2038.24" fuelConsumption="67166.29" />
+                <v2.3:Entry engineSpeed="1629.00" torque="2154.66" fuelConsumption="70728.34" />
+                <v2.3:Entry engineSpeed="1629.00" torque="2394.07" fuelConsumption="78053.22" />
+                <v2.3:Entry engineSpeed="1629.00" torque="2633.48" fuelConsumption="85378.09" />
+                <v2.3:Entry engineSpeed="1733.00" torque="-166.48" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1733.00" torque="-66.48" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1734.91" torque="0.00" fuelConsumption="5573.00" />
+                <v2.3:Entry engineSpeed="1734.91" torque="239.41" fuelConsumption="13445.18" />
+                <v2.3:Entry engineSpeed="1734.91" torque="478.81" fuelConsumption="21317.36" />
+                <v2.3:Entry engineSpeed="1734.91" torque="718.22" fuelConsumption="29189.54" />
+                <v2.3:Entry engineSpeed="1734.91" torque="957.63" fuelConsumption="37061.72" />
+                <v2.3:Entry engineSpeed="1734.91" torque="1197.04" fuelConsumption="44933.90" />
+                <v2.3:Entry engineSpeed="1734.91" torque="1436.44" fuelConsumption="52806.09" />
+                <v2.3:Entry engineSpeed="1734.91" torque="1675.85" fuelConsumption="60678.27" />
+                <v2.3:Entry engineSpeed="1734.91" torque="1906.21" fuelConsumption="68253.00" />
+                <v2.3:Entry engineSpeed="1733.00" torque="1915.26" fuelConsumption="68550.43" />
+                <v2.3:Entry engineSpeed="1733.00" torque="2154.66" fuelConsumption="76422.57" />
+                <v2.3:Entry engineSpeed="1733.00" torque="2394.07" fuelConsumption="84294.72" />
+                <v2.3:Entry engineSpeed="1733.00" torque="2633.48" fuelConsumption="92166.87" />
+                <v2.3:Entry engineSpeed="1837.00" torque="-170.80" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1837.00" torque="-70.80" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="1840.00" torque="0.00" fuelConsumption="6507.20" />
+                <v2.3:Entry engineSpeed="1840.00" torque="239.41" fuelConsumption="14908.23" />
+                <v2.3:Entry engineSpeed="1840.00" torque="478.81" fuelConsumption="23309.26" />
+                <v2.3:Entry engineSpeed="1840.00" torque="718.22" fuelConsumption="31710.29" />
+                <v2.3:Entry engineSpeed="1840.00" torque="957.63" fuelConsumption="40111.32" />
+                <v2.3:Entry engineSpeed="1840.00" torque="1197.04" fuelConsumption="48512.36" />
+                <v2.3:Entry engineSpeed="1840.00" torque="1436.44" fuelConsumption="56913.39" />
+                <v2.3:Entry engineSpeed="1840.00" torque="1719.63" fuelConsumption="66850.74" />
+                <v2.3:Entry engineSpeed="1837.00" torque="1915.26" fuelConsumption="73715.56" />
+                <v2.3:Entry engineSpeed="1837.00" torque="2154.66" fuelConsumption="82116.67" />
+                <v2.3:Entry engineSpeed="1837.00" torque="2394.07" fuelConsumption="90517.78" />
+                <v2.3:Entry engineSpeed="1837.00" torque="2633.48" fuelConsumption="98918.88" />
+                <v2.3:Entry engineSpeed="2337.00" torque="-170.80" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="2337.00" torque="-70.80" fuelConsumption="0.00" />
+                <v2.3:Entry engineSpeed="2337.41" torque="0.00" fuelConsumption="6507.20" />
+                <v2.3:Entry engineSpeed="2337.41" torque="239.41" fuelConsumption="14908.23" />
+                <v2.3:Entry engineSpeed="2337.41" torque="478.81" fuelConsumption="23309.26" />
+                <v2.3:Entry engineSpeed="2337.41" torque="718.22" fuelConsumption="31710.29" />
+                <v2.3:Entry engineSpeed="2337.41" torque="957.63" fuelConsumption="40111.32" />
+                <v2.3:Entry engineSpeed="2337.41" torque="1197.04" fuelConsumption="48512.36" />
+                <v2.3:Entry engineSpeed="2337.41" torque="1436.44" fuelConsumption="56913.39" />
+                <v2.3:Entry engineSpeed="2337.41" torque="1719.63" fuelConsumption="66850.74" />
+                <v2.3:Entry engineSpeed="2337.00" torque="1915.26" fuelConsumption="73715.56" />
+                <v2.3:Entry engineSpeed="2337.00" torque="2154.66" fuelConsumption="82116.67" />
+                <v2.3:Entry engineSpeed="2337.00" torque="2394.07" fuelConsumption="90517.78" />
+                <v2.3:Entry engineSpeed="2337.00" torque="2633.48" fuelConsumption="98918.88" />
               </v2.3:FuelConsumptionMap>
             </v2.3:Fuel>
           </v2.3:Mode>
         </v2.0:Data>
         <v2.0:Signature>
-          <Reference URI="#ENG-325kW12.7lEngine" xmlns="http://www.w3.org/2000/09/xmldsig#">
+          <Reference URI="#ENG-336kW13.0lEngine" xmlns="http://www.w3.org/2000/09/xmldsig#">
             <Transforms>
-              <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithoutComments" />
               <Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
+              <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
             </Transforms>
             <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-            <DigestValue></DigestValue>
+            <DigestValue>+iKeo1ertHjUftSVwuEUyMQCi8swnj7/ehC7JG6t7HM=</DigestValue>
           </Reference>
         </v2.0:Signature>
       </Engine>
       <Gearbox>
         <v2.0:Data id="GBX-tractor_12gear_example" xsi:type="v1.0:GearboxDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0" xmlns:v1.0="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
-          <v1.0:Manufacturer>TU Graz, IVT</v1.0:Manufacturer>
+          <v1.0:Manufacturer>VECTO_BR</v1.0:Manufacturer>
           <v1.0:Model>tractor_12gear_example</v1.0:Model>
           <v1.0:CertificationNumber>GBX-tractor_12gear_example</v1.0:CertificationNumber>
-          <v1.0:Date>2019-12-03T08:33:49.612971Z</v1.0:Date>
+          <v1.0:Date>2026-12-04T12:00:00.0000000Z</v1.0:Date>
           <v1.0:AppVersion>VectoCore</v1.0:AppVersion>
           <v1.0:TransmissionType>AMT</v1.0:TransmissionType>
           <v1.0:MainCertificationMethod>Standard values</v1.0:MainCertificationMethod>
@@ -3284,20 +3260,20 @@
         <v2.0:Signature>
           <Reference URI="#GBX-tractor_12gear_example" xmlns="http://www.w3.org/2000/09/xmldsig#">
             <Transforms>
-              <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithoutComments" />
               <Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
+              <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
             </Transforms>
             <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-            <DigestValue></DigestValue>
+            <DigestValue>MPjG+yiuxl2vOV2tsWAQFWX/6KDbc0m8VYu9ZqUWJXk=</DigestValue>
           </Reference>
         </v2.0:Signature>
       </Gearbox>
       <Retarder>
         <v2.0:Data id="RET-NA" xsi:type="v1.0:RetarderDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0" xmlns:v1.0="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
-          <v1.0:Manufacturer>TU Graz, IVT</v1.0:Manufacturer>
+          <v1.0:Manufacturer>VECTO_BR</v1.0:Manufacturer>
           <v1.0:Model>N/A</v1.0:Model>
           <v1.0:CertificationNumber>N/A</v1.0:CertificationNumber>
-          <v1.0:Date>2019-12-03T08:33:49.6139684Z</v1.0:Date>
+          <v1.0:Date>2026-12-04T12:00:00.0000000Z</v1.0:Date>
           <v1.0:AppVersion>VectoCore</v1.0:AppVersion>
           <v1.0:CertificationMethod>Standard values</v1.0:CertificationMethod>
           <v1.0:RetarderLossMap>
@@ -3320,22 +3296,22 @@
         <v2.0:Signature>
           <Reference URI="#RET-NA" xmlns="http://www.w3.org/2000/09/xmldsig#">
             <Transforms>
-              <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithoutComments" />
               <Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
+              <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
             </Transforms>
             <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-            <DigestValue></DigestValue>
+            <DigestValue>htYMBGgfW2mXoxzHAMHKWrzfTJA0KLMd2oerKJspsTU=</DigestValue>
           </Reference>
         </v2.0:Signature>
       </Retarder>
       <Axlegear>
         <v2.0:Data id="AXLGEAR-2.640" xsi:type="v1.0:AxlegearDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0" xmlns:v1.0="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
-          <v1.0:Manufacturer>TU Graz, IVT</v1.0:Manufacturer>
+          <v1.0:Manufacturer>VECTO_BR</v1.0:Manufacturer>
           <v1.0:Model>N/A</v1.0:Model>
           <v1.0:CertificationNumber>AXLGEAR-2.640</v1.0:CertificationNumber>
-          <v1.0:Date>2019-12-03T08:33:49.6149658Z</v1.0:Date>
+          <v1.0:Date>2026-12-04T12:00:00.0000000Z</v1.0:Date>
           <v1.0:AppVersion>VectoCore</v1.0:AppVersion>
-          <v1.0:LineType>Single portal axle</v1.0:LineType>
+          <v1.0:LineType>Single reduction axle</v1.0:LineType>
           <v1.0:Ratio>2.640</v1.0:Ratio>
           <v1.0:CertificationMethod>Standard values</v1.0:CertificationMethod>
           <v1.0:TorqueLossMap>
@@ -4177,11 +4153,11 @@
         <v2.0:Signature>
           <Reference URI="#AXLGEAR-2.640" xmlns="http://www.w3.org/2000/09/xmldsig#">
             <Transforms>
-              <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithoutComments" />
               <Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
+              <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
             </Transforms>
             <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-            <DigestValue></DigestValue>
+            <DigestValue>DYB/08/Wfw96UXXZNzCDjJGswXEUE1uJKKU+1XVy3JU=</DigestValue>
           </Reference>
         </v2.0:Signature>
       </Axlegear>
@@ -4193,24 +4169,24 @@
               <v2.0:TwinTyres>false</v2.0:TwinTyres>
               <v2.0:Steered>true</v2.0:Steered>
               <v2.0:Tyre>
-                <v2.0:Data id="TYRE-315_70R22.5" xsi:type="v1.0:TyreDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
-                  <Manufacturer>TU Graz, IVT</Manufacturer>
-                  <Model>315/70 R22.5</Model>
-                  <CertificationNumber>TYRE-315/70 R22.5</CertificationNumber>
-                  <Date>2019-12-03T08:33:49.6319201Z</Date>
+                <v2.0:Data id="TYRE-295_80R22.5" xsi:type="v1.0:TyreDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
+                  <Manufacturer>VECTO_BR</Manufacturer>
+                  <Model>295/80 R22.5</Model>
+                  <CertificationNumber>TYRE-295/80 R22.5</CertificationNumber>
+                  <Date>2026-12-04T12:00:00.0000000Z</Date>
                   <AppVersion>VectoCore</AppVersion>
-                  <Dimension>315/70 R22.5</Dimension>
-                  <RRCDeclared>0.0055</RRCDeclared>
-                  <FzISO>33350</FzISO>
+                  <Dimension>295/80 R22.5</Dimension>
+                  <RRCDeclared>0.0065</RRCDeclared>
+                  <FzISO>30000</FzISO>
                 </v2.0:Data>
                 <v2.0:Signature>
-                  <Reference URI="#TYRE-315_70R22.5" xmlns="http://www.w3.org/2000/09/xmldsig#">
+                  <Reference URI="#TYRE-295_80R22.5" xmlns="http://www.w3.org/2000/09/xmldsig#">
                     <Transforms>
-                      <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithoutComments" />
                       <Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
+                      <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
                     </Transforms>
                     <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-                    <DigestValue></DigestValue>
+                    <DigestValue>2tLiC8DUxlfipW4cyLPC27nTai28JzvhI38c+n0PqOs=</DigestValue>
                   </Reference>
                 </v2.0:Signature>
               </v2.0:Tyre>
@@ -4220,24 +4196,51 @@
               <v2.0:TwinTyres>true</v2.0:TwinTyres>
               <v2.0:Steered>false</v2.0:Steered>
               <v2.0:Tyre>
-                <v2.0:Data id="TYRE-315_70R22.5" xsi:type="v1.0:TyreDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
-                  <Manufacturer>TU Graz, IVT</Manufacturer>
-                  <Model>315/70 R22.5</Model>
-                  <CertificationNumber>TYRE-315/70 R22.5</CertificationNumber>
-                  <Date>2019-12-03T08:33:49.6329175Z</Date>
+                <v2.0:Data id="TYRE-295_80R22.5" xsi:type="v1.0:TyreDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
+                  <Manufacturer>VECTO_BR</Manufacturer>
+                  <Model>295/80 R22.5</Model>
+                  <CertificationNumber>TYRE-295/80 R22.5</CertificationNumber>
+                  <Date>2026-12-04T12:00:00.0000000Z</Date>
                   <AppVersion>VectoCore</AppVersion>
-                  <Dimension>315/70 R22.5</Dimension>
+                  <Dimension>295/80 R22.5</Dimension>
                   <RRCDeclared>0.0065</RRCDeclared>
-                  <FzISO>33350</FzISO>
+                  <FzISO>30000</FzISO>
                 </v2.0:Data>
                 <v2.0:Signature>
-                  <Reference URI="#TYRE-315_70R22.5" xmlns="http://www.w3.org/2000/09/xmldsig#">
+                  <Reference URI="#TYRE-295_80R22.5" xmlns="http://www.w3.org/2000/09/xmldsig#">
                     <Transforms>
-                      <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithoutComments" />
                       <Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
+                      <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
                     </Transforms>
                     <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-                    <DigestValue></DigestValue>
+                    <DigestValue>2tLiC8DUxlfipW4cyLPC27nTai28JzvhI38c+n0PqOs=</DigestValue>
+                  </Reference>
+                </v2.0:Signature>
+              </v2.0:Tyre>
+            </v2.0:Axle>
+            <v2.0:Axle axleNumber="3" xsi:type="AxleDataDeclarationType">
+              <v2.0:AxleType>VehicleNonDriven</v2.0:AxleType>
+              <v2.0:TwinTyres>true</v2.0:TwinTyres>
+              <v2.0:Steered>false</v2.0:Steered>
+              <v2.0:Tyre>
+                <v2.0:Data id="TYRE-295_80R22.5" xsi:type="v1.0:TyreDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
+                  <Manufacturer>VECTO_BR</Manufacturer>
+                  <Model>295/80 R22.5</Model>
+                  <CertificationNumber>TYRE-295/80 R22.5</CertificationNumber>
+                  <Date>2026-12-04T12:00:00.0000000Z</Date>
+                  <AppVersion>VectoCore</AppVersion>
+                  <Dimension>295/80 R22.5</Dimension>
+                  <RRCDeclared>0.0065</RRCDeclared>
+                  <FzISO>30000</FzISO>
+                </v2.0:Data>
+                <v2.0:Signature>
+                  <Reference URI="#TYRE-295_80R22.5" xmlns="http://www.w3.org/2000/09/xmldsig#">
+                    <Transforms>
+                      <Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
+                      <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
+                    </Transforms>
+                    <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
+                    <DigestValue>2tLiC8DUxlfipW4cyLPC27nTai28JzvhI38c+n0PqOs=</DigestValue>
                   </Reference>
                 </v2.0:Signature>
               </v2.0:Tyre>
@@ -4266,23 +4269,23 @@
       </Auxiliaries>
       <AirDrag>
         <v2.0:Data id="Airdrag-NA" xsi:type="v2.0:AirDragDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.0" xmlns:v2.0="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.0">
-          <v2.0:Manufacturer>TU Graz, IVT</v2.0:Manufacturer>
+          <v2.0:Manufacturer>VECTO_BR</v2.0:Manufacturer>
           <v2.0:Model>N/A</v2.0:Model>
           <v2.0:CertificationNumber>N/A</v2.0:CertificationNumber>
-          <v2.0:Date>2019-12-03T08:33:49.6349124Z</v2.0:Date>
+          <v2.0:Date>2026-12-04T12:00:00.0000000Z</v2.0:Date>
           <v2.0:AppVersion>VectoCore</v2.0:AppVersion>
-          <v2.0:CdxA_0>5.30</v2.0:CdxA_0>
-          <v2.0:TransferredCdxA>5.30</v2.0:TransferredCdxA>
-          <v2.0:DeclaredCdxA>5.30</v2.0:DeclaredCdxA>
+          <v2.0:CdxA_0>6.00</v2.0:CdxA_0>
+          <v2.0:TransferredCdxA>6.00</v2.0:TransferredCdxA>
+          <v2.0:DeclaredCdxA>6.00</v2.0:DeclaredCdxA>
         </v2.0:Data>
         <v2.0:Signature>
           <Reference URI="#Airdrag-NA" xmlns="http://www.w3.org/2000/09/xmldsig#">
             <Transforms>
-              <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithoutComments" />
               <Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
+              <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
             </Transforms>
             <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-            <DigestValue></DigestValue>
+            <DigestValue>JDB6rkhVM9QijBvTWY31doVjz8BQjbj4dX9p5OERNm8=</DigestValue>
           </Reference>
         </v2.0:Signature>
       </AirDrag>
