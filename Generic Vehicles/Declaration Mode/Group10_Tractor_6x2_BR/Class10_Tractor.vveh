@@ -27,7 +27,7 @@
           "RRCISO": 0.0065,
           "FzISO": 30000.0,
           "Type": "VehicleNonDriven",
-          "Steered": false
+          "Steered": true
         },
         {
           "Inertia": 15.5,
