@@ -1,0 +1,611 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<VectoMonitoring xmlns="urn:tugraz:ivt:VectoAPI:MonitoringOutput:v1.2" xsi:type="ConventionalLorryDataType" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:di="http://www.w3.org/2000/09/xmldsig#" xmlns:m="urn:tugraz:ivt:VectoAPI:DeclarationOutput:v1.0">
+  <ManufacturerRecord>
+    <Data xsi:type="m:ConventionalLorryManufacturerOutputDataType" id="MRF-058d9baa92f44eefb55f">
+      <m:Vehicle>
+        <m:Manufacturer>VECTO_BR</m:Manufacturer>
+        <m:ManufacturerAddress>N/A</m:ManufacturerAddress>
+        <m:Model>Generic Tractor 6x4 BR</m:Model>
+        <m:VIN>N/A</m:VIN>
+        <m:VehicleCategory>N3</m:VehicleCategory>
+        <m:AxleConfiguration>6x4</m:AxleConfiguration>
+        <m:TechnicalPermissibleMaximumLadenMass unit="kg">74000</m:TechnicalPermissibleMaximumLadenMass>
+        <m:VehicleGroup>12</m:VehicleGroup>
+        <m:VehicleGroupCO2>12</m:VehicleGroupCO2>
+        <m:CorrectedActualMass unit="kg">10000</m:CorrectedActualMass>
+        <m:ZeroEmissionVehicle>false</m:ZeroEmissionVehicle>
+        <m:HybridElectricHDV>false</m:HybridElectricHDV>
+        <m:DualFuelVehicle>false</m:DualFuelVehicle>
+        <m:SleeperCab>true</m:SleeperCab>
+        <m:ADAS>
+          <m:EngineStopStart>false</m:EngineStopStart>
+          <m:EcoRollWithoutEngineStopStart>true</m:EcoRollWithoutEngineStopStart>
+          <m:EcoRollWithEngineStopStart>false</m:EcoRollWithEngineStopStart>
+          <m:PredictiveCruiseControl>true</m:PredictiveCruiseControl>
+        </m:ADAS>
+        <m:SimulationToolLicenseNumber>x</m:SimulationToolLicenseNumber>
+        <m:Components>
+          <m:Engine>
+            <m:Model>336kW 13.0l Engine</m:Model>
+            <m:CertificationNumber>ENG-336kW 13.0l Engine</m:CertificationNumber>
+            <m:DigestValue>+iKeo1ertHjUftSVwuEUyMQCi8swnj7/ehC7JG6t7HM=</m:DigestValue>
+            <m:RatedPower>336</m:RatedPower>
+            <m:IdlingSpeed>600</m:IdlingSpeed>
+            <m:RatedSpeed>1408</m:RatedSpeed>
+            <m:Capacity>13.00</m:Capacity>
+            <m:FuelTypes>
+              <m:FuelType>Diesel CI</m:FuelType>
+            </m:FuelTypes>
+            <m:WasteHeatRecoverySystem>false</m:WasteHeatRecoverySystem>
+          </m:Engine>
+          <m:Transmission>
+            <m:Model>tractor_12gear_example</m:Model>
+            <m:CertificationNumber>GBX-tractor_12gear_example</m:CertificationNumber>
+            <m:DigestValue>MPjG+yiuxl2vOV2tsWAQFWX/6KDbc0m8VYu9ZqUWJXk=</m:DigestValue>
+            <m:CertificationMethod>Standard values</m:CertificationMethod>
+            <m:Type>AMT</m:Type>
+            <m:NrOfGears>12</m:NrOfGears>
+            <m:FinalGearRatio>1.000</m:FinalGearRatio>
+            <m:PowerTakeOff>false</m:PowerTakeOff>
+          </m:Transmission>
+          <m:Retarder>
+            <m:RetarderType>Transmission Output Retarder</m:RetarderType>
+            <m:Model>N/A</m:Model>
+            <m:CertificationNumber>N/A</m:CertificationNumber>
+            <m:DigestValue>htYMBGgfW2mXoxzHAMHKWrzfTJA0KLMd2oerKJspsTU=</m:DigestValue>
+            <m:CertificationMethod>Standard values</m:CertificationMethod>
+          </m:Retarder>
+          <m:Axlegear>
+            <m:Model>N/A</m:Model>
+            <m:CertificationNumber>AXLGEAR-2.640</m:CertificationNumber>
+            <m:DigestValue>DYB/08/Wfw96UXXZNzCDjJGswXEUE1uJKKU+1XVy3JU=</m:DigestValue>
+            <m:CertificationMethod>Standard values</m:CertificationMethod>
+            <m:AxleType>Single reduction axle</m:AxleType>
+            <m:Ratio>2.640</m:Ratio>
+          </m:Axlegear>
+          <m:AxleWheels>
+            <m:Axle axleNumber="1">
+              <m:Tyre>
+                <m:TyreDimension>295/80 R22.5</m:TyreDimension>
+                <m:CertificationNumber>TYRE-295/80 R22.5</m:CertificationNumber>
+                <m:SpecificRRC>0.0065</m:SpecificRRC>
+                <m:DigestValue>2tLiC8DUxlfipW4cyLPC27nTai28JzvhI38c+n0PqOs=</m:DigestValue>
+              </m:Tyre>
+            </m:Axle>
+            <m:Axle axleNumber="2">
+              <m:TwinTyres>true</m:TwinTyres>
+              <m:Tyre>
+                <m:TyreDimension>295/80 R22.5</m:TyreDimension>
+                <m:CertificationNumber>TYRE-295/80 R22.5</m:CertificationNumber>
+                <m:SpecificRRC>0.0065</m:SpecificRRC>
+                <m:DigestValue>2tLiC8DUxlfipW4cyLPC27nTai28JzvhI38c+n0PqOs=</m:DigestValue>
+              </m:Tyre>
+            </m:Axle>
+            <m:Axle axleNumber="3">
+              <m:TwinTyres>true</m:TwinTyres>
+              <m:Tyre>
+                <m:TyreDimension>295/80 R22.5</m:TyreDimension>
+                <m:CertificationNumber>TYRE-295/80 R22.5</m:CertificationNumber>
+                <m:SpecificRRC>0.0065</m:SpecificRRC>
+                <m:DigestValue>2tLiC8DUxlfipW4cyLPC27nTai28JzvhI38c+n0PqOs=</m:DigestValue>
+              </m:Tyre>
+            </m:Axle>
+          </m:AxleWheels>
+          <m:Auxiliaries>
+            <m:CoolingFanTechnology>Belt driven or driven via transm. - Electronically controlled visco clutch</m:CoolingFanTechnology>
+            <m:SteeringPumpTechnology>Fixed displacement with elec. control</m:SteeringPumpTechnology>
+            <m:PneumaticSystem>
+              <m:Technology>Medium Supply 2-stage + ESS + AMS</m:Technology>
+            </m:PneumaticSystem>
+            <m:ElectricSystem>
+              <m:LEDHeadLights>false</m:LEDHeadLights>
+            </m:ElectricSystem>
+          </m:Auxiliaries>
+          <m:AirDrag>
+            <m:Model>N/A</m:Model>
+            <m:CertificationMethod>Measured</m:CertificationMethod>
+            <m:CertificationNumber>N/A</m:CertificationNumber>
+            <m:CdxA>6.00</m:CdxA>
+            <m:DigestValue>JDB6rkhVM9QijBvTWY31doVjz8BQjbj4dX9p5OERNm8=</m:DigestValue>
+          </m:AirDrag>
+        </m:Components>
+      </m:Vehicle>
+      <m:InputDataSignature>
+        <Reference URI="#VEH-Group12_6x4_BR" xmlns="http://www.w3.org/2000/09/xmldsig#">
+          <Transforms>
+            <Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
+            <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
+          </Transforms>
+          <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
+          <DigestValue>dnt3H8MPhO3yXgGmIZG2DOeRYhiHqQ3PvTf3zWDlqgY=</DigestValue>
+        </Reference>
+      </m:InputDataSignature>
+      <m:Results>
+        <m:Status>success</m:Status>
+        <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
+          <m:Mission>Long Haul</m:Mission>
+          <m:Distance unit="km">100.0</m:Distance>
+          <m:SimulationParameters>
+            <m:TotalVehicleMass unit="kg">18600</m:TotalVehicleMass>
+            <m:Payload unit="kg">2600</m:Payload>
+          </m:SimulationParameters>
+          <m:Total>
+            <m:VehiclePerformance>
+              <m:AverageSpeed unit="km/h">65.6</m:AverageSpeed>
+              <m:AverageDrivingSpeed unit="km/h">65.7</m:AverageDrivingSpeed>
+              <m:MinSpeed unit="km/h">0.0</m:MinSpeed>
+              <m:MaxSpeed unit="km/h">85.0</m:MaxSpeed>
+              <m:MaxDeceleration unit="m/s²">1.00</m:MaxDeceleration>
+              <m:MaxAcceleration unit="m/s²">1.00</m:MaxAcceleration>
+              <m:FullLoadDrivingtimePercentage>0.43</m:FullLoadDrivingtimePercentage>
+              <m:GearshiftCount>45</m:GearshiftCount>
+              <m:EngineSpeedDriving>
+                <m:Min unit="rpm">800.0</m:Min>
+                <m:Average unit="rpm">1025.9</m:Average>
+                <m:Max unit="rpm">1757.6</m:Max>
+              </m:EngineSpeedDriving>
+              <m:AverageGearboxEfficiency unit="%">94.86</m:AverageGearboxEfficiency>
+              <m:AverageAxlegearEfficiency unit="%">92.88</m:AverageAxlegearEfficiency>
+            </m:VehiclePerformance>
+            <m:Fuel type="Diesel CI">
+              <m:FuelConsumption unit="g/km">216.7</m:FuelConsumption>
+              <m:FuelConsumption unit="g/t-km">83.33</m:FuelConsumption>
+              <m:FuelConsumption unit="g/m³-km">4.814</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/km">9.251</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/t-km">3.558</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/m³-km">0.2056</m:FuelConsumption>
+              <m:FuelConsumption unit="l/100km">25.92</m:FuelConsumption>
+              <m:FuelConsumption unit="l/t-km">0.09967</m:FuelConsumption>
+              <m:FuelConsumption unit="l/m³-km">0.005759</m:FuelConsumption>
+            </m:Fuel>
+            <m:CO2 unit="g/km">643.5</m:CO2>
+            <m:CO2 unit="g/t-km">247.5</m:CO2>
+            <m:CO2 unit="g/m³-km">14.30</m:CO2>
+          </m:Total>
+        </m:Result>
+        <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
+          <m:Mission>Long Haul</m:Mission>
+          <m:Distance unit="km">100.0</m:Distance>
+          <m:SimulationParameters>
+            <m:TotalVehicleMass unit="kg">35300</m:TotalVehicleMass>
+            <m:Payload unit="kg">19300</m:Payload>
+          </m:SimulationParameters>
+          <m:Total>
+            <m:VehiclePerformance>
+              <m:AverageSpeed unit="km/h">65.4</m:AverageSpeed>
+              <m:AverageDrivingSpeed unit="km/h">65.4</m:AverageDrivingSpeed>
+              <m:MinSpeed unit="km/h">0.0</m:MinSpeed>
+              <m:MaxSpeed unit="km/h">85.0</m:MaxSpeed>
+              <m:MaxDeceleration unit="m/s²">1.00</m:MaxDeceleration>
+              <m:MaxAcceleration unit="m/s²">1.00</m:MaxAcceleration>
+              <m:FullLoadDrivingtimePercentage>9.83</m:FullLoadDrivingtimePercentage>
+              <m:GearshiftCount>70</m:GearshiftCount>
+              <m:EngineSpeedDriving>
+                <m:Min unit="rpm">800.0</m:Min>
+                <m:Average unit="rpm">1073.1</m:Average>
+                <m:Max unit="rpm">1780.9</m:Max>
+              </m:EngineSpeedDriving>
+              <m:AverageGearboxEfficiency unit="%">94.97</m:AverageGearboxEfficiency>
+              <m:AverageAxlegearEfficiency unit="%">95.01</m:AverageAxlegearEfficiency>
+            </m:VehiclePerformance>
+            <m:Fuel type="Diesel CI">
+              <m:FuelConsumption unit="g/km">290.7</m:FuelConsumption>
+              <m:FuelConsumption unit="g/t-km">15.06</m:FuelConsumption>
+              <m:FuelConsumption unit="g/m³-km">6.459</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/km">12.41</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/t-km">0.6431</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/m³-km">0.2758</m:FuelConsumption>
+              <m:FuelConsumption unit="l/100km">34.77</m:FuelConsumption>
+              <m:FuelConsumption unit="l/t-km">0.01802</m:FuelConsumption>
+              <m:FuelConsumption unit="l/m³-km">0.007727</m:FuelConsumption>
+            </m:Fuel>
+            <m:CO2 unit="g/km">863.3</m:CO2>
+            <m:CO2 unit="g/t-km">44.73</m:CO2>
+            <m:CO2 unit="g/m³-km">19.18</m:CO2>
+          </m:Total>
+        </m:Result>
+        <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
+          <m:Mission>Long Haul EMS</m:Mission>
+          <m:Distance unit="km">100.0</m:Distance>
+          <m:SimulationParameters>
+            <m:TotalVehicleMass unit="kg">29900</m:TotalVehicleMass>
+            <m:Payload unit="kg">4900</m:Payload>
+          </m:SimulationParameters>
+          <m:Total>
+            <m:VehiclePerformance>
+              <m:AverageSpeed unit="km/h">65.5</m:AverageSpeed>
+              <m:AverageDrivingSpeed unit="km/h">65.5</m:AverageDrivingSpeed>
+              <m:MinSpeed unit="km/h">0.0</m:MinSpeed>
+              <m:MaxSpeed unit="km/h">85.0</m:MaxSpeed>
+              <m:MaxDeceleration unit="m/s²">1.00</m:MaxDeceleration>
+              <m:MaxAcceleration unit="m/s²">1.00</m:MaxAcceleration>
+              <m:FullLoadDrivingtimePercentage>7.80</m:FullLoadDrivingtimePercentage>
+              <m:GearshiftCount>66</m:GearshiftCount>
+              <m:EngineSpeedDriving>
+                <m:Min unit="rpm">800.0</m:Min>
+                <m:Average unit="rpm">1070.2</m:Average>
+                <m:Max unit="rpm">1775.4</m:Max>
+              </m:EngineSpeedDriving>
+              <m:AverageGearboxEfficiency unit="%">94.96</m:AverageGearboxEfficiency>
+              <m:AverageAxlegearEfficiency unit="%">94.72</m:AverageAxlegearEfficiency>
+            </m:VehiclePerformance>
+            <m:Fuel type="Diesel CI">
+              <m:FuelConsumption unit="g/km">296.6</m:FuelConsumption>
+              <m:FuelConsumption unit="g/t-km">60.52</m:FuelConsumption>
+              <m:FuelConsumption unit="g/m³-km">3.295</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/km">12.66</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/t-km">2.584</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/m³-km">0.1407</m:FuelConsumption>
+              <m:FuelConsumption unit="l/100km">35.47</m:FuelConsumption>
+              <m:FuelConsumption unit="l/t-km">0.07240</m:FuelConsumption>
+              <m:FuelConsumption unit="l/m³-km">0.003942</m:FuelConsumption>
+            </m:Fuel>
+            <m:CO2 unit="g/km">880.8</m:CO2>
+            <m:CO2 unit="g/t-km">179.8</m:CO2>
+            <m:CO2 unit="g/m³-km">9.786</m:CO2>
+          </m:Total>
+        </m:Result>
+        <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
+          <m:Mission>Long Haul EMS</m:Mission>
+          <m:Distance unit="km">100.0</m:Distance>
+          <m:SimulationParameters>
+            <m:TotalVehicleMass unit="kg">69100</m:TotalVehicleMass>
+            <m:Payload unit="kg">44100</m:Payload>
+          </m:SimulationParameters>
+          <m:Total>
+            <m:VehiclePerformance>
+              <m:AverageSpeed unit="km/h">61.6</m:AverageSpeed>
+              <m:AverageDrivingSpeed unit="km/h">61.6</m:AverageDrivingSpeed>
+              <m:MinSpeed unit="km/h">0.0</m:MinSpeed>
+              <m:MaxSpeed unit="km/h">85.0</m:MaxSpeed>
+              <m:MaxDeceleration unit="m/s²">1.00</m:MaxDeceleration>
+              <m:MaxAcceleration unit="m/s²">1.00</m:MaxAcceleration>
+              <m:FullLoadDrivingtimePercentage>36.69</m:FullLoadDrivingtimePercentage>
+              <m:GearshiftCount>94</m:GearshiftCount>
+              <m:EngineSpeedDriving>
+                <m:Min unit="rpm">800.0</m:Min>
+                <m:Average unit="rpm">1197.9</m:Average>
+                <m:Max unit="rpm">1796.1</m:Max>
+              </m:EngineSpeedDriving>
+              <m:AverageGearboxEfficiency unit="%">94.77</m:AverageGearboxEfficiency>
+              <m:AverageAxlegearEfficiency unit="%">96.28</m:AverageAxlegearEfficiency>
+            </m:VehiclePerformance>
+            <m:Fuel type="Diesel CI">
+              <m:FuelConsumption unit="g/km">472.7</m:FuelConsumption>
+              <m:FuelConsumption unit="g/t-km">10.72</m:FuelConsumption>
+              <m:FuelConsumption unit="g/m³-km">5.252</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/km">20.18</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/t-km">0.4576</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/m³-km">0.2242</m:FuelConsumption>
+              <m:FuelConsumption unit="l/100km">56.54</m:FuelConsumption>
+              <m:FuelConsumption unit="l/t-km">0.01282</m:FuelConsumption>
+              <m:FuelConsumption unit="l/m³-km">0.006282</m:FuelConsumption>
+            </m:Fuel>
+            <m:CO2 unit="g/km">1403.8</m:CO2>
+            <m:CO2 unit="g/t-km">31.83</m:CO2>
+            <m:CO2 unit="g/m³-km">15.60</m:CO2>
+          </m:Total>
+        </m:Result>
+        <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
+          <m:Mission>Regional Delivery</m:Mission>
+          <m:Distance unit="km">100.0</m:Distance>
+          <m:SimulationParameters>
+            <m:TotalVehicleMass unit="kg">18600</m:TotalVehicleMass>
+            <m:Payload unit="kg">2600</m:Payload>
+          </m:SimulationParameters>
+          <m:Total>
+            <m:VehiclePerformance>
+              <m:AverageSpeed unit="km/h">60.6</m:AverageSpeed>
+              <m:AverageDrivingSpeed unit="km/h">69.3</m:AverageDrivingSpeed>
+              <m:MinSpeed unit="km/h">0.0</m:MinSpeed>
+              <m:MaxSpeed unit="km/h">89.0</m:MaxSpeed>
+              <m:MaxDeceleration unit="m/s²">1.00</m:MaxDeceleration>
+              <m:MaxAcceleration unit="m/s²">1.00</m:MaxAcceleration>
+              <m:FullLoadDrivingtimePercentage>3.12</m:FullLoadDrivingtimePercentage>
+              <m:GearshiftCount>209</m:GearshiftCount>
+              <m:EngineSpeedDriving>
+                <m:Min unit="rpm">800.0</m:Min>
+                <m:Average unit="rpm">1124.5</m:Average>
+                <m:Max unit="rpm">1826.9</m:Max>
+              </m:EngineSpeedDriving>
+              <m:AverageGearboxEfficiency unit="%">94.96</m:AverageGearboxEfficiency>
+              <m:AverageAxlegearEfficiency unit="%">93.43</m:AverageAxlegearEfficiency>
+            </m:VehiclePerformance>
+            <m:Fuel type="Diesel CI">
+              <m:FuelConsumption unit="g/km">244.7</m:FuelConsumption>
+              <m:FuelConsumption unit="g/t-km">94.11</m:FuelConsumption>
+              <m:FuelConsumption unit="g/m³-km">5.438</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/km">10.45</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/t-km">4.019</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/m³-km">0.2322</m:FuelConsumption>
+              <m:FuelConsumption unit="l/100km">29.27</m:FuelConsumption>
+              <m:FuelConsumption unit="l/t-km">0.1126</m:FuelConsumption>
+              <m:FuelConsumption unit="l/m³-km">0.006504</m:FuelConsumption>
+            </m:Fuel>
+            <m:CO2 unit="g/km">726.7</m:CO2>
+            <m:CO2 unit="g/t-km">279.5</m:CO2>
+            <m:CO2 unit="g/m³-km">16.15</m:CO2>
+          </m:Total>
+        </m:Result>
+        <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
+          <m:Mission>Regional Delivery</m:Mission>
+          <m:Distance unit="km">100.0</m:Distance>
+          <m:SimulationParameters>
+            <m:TotalVehicleMass unit="kg">28900</m:TotalVehicleMass>
+            <m:Payload unit="kg">12900</m:Payload>
+          </m:SimulationParameters>
+          <m:Total>
+            <m:VehiclePerformance>
+              <m:AverageSpeed unit="km/h">60.4</m:AverageSpeed>
+              <m:AverageDrivingSpeed unit="km/h">69.1</m:AverageDrivingSpeed>
+              <m:MinSpeed unit="km/h">0.0</m:MinSpeed>
+              <m:MaxSpeed unit="km/h">90.0</m:MaxSpeed>
+              <m:MaxDeceleration unit="m/s²">1.00</m:MaxDeceleration>
+              <m:MaxAcceleration unit="m/s²">1.00</m:MaxAcceleration>
+              <m:FullLoadDrivingtimePercentage>11.74</m:FullLoadDrivingtimePercentage>
+              <m:GearshiftCount>207</m:GearshiftCount>
+              <m:EngineSpeedDriving>
+                <m:Min unit="rpm">800.0</m:Min>
+                <m:Average unit="rpm">1147.2</m:Average>
+                <m:Max unit="rpm">1793.1</m:Max>
+              </m:EngineSpeedDriving>
+              <m:AverageGearboxEfficiency unit="%">95.37</m:AverageGearboxEfficiency>
+              <m:AverageAxlegearEfficiency unit="%">94.65</m:AverageAxlegearEfficiency>
+            </m:VehiclePerformance>
+            <m:Fuel type="Diesel CI">
+              <m:FuelConsumption unit="g/km">296.3</m:FuelConsumption>
+              <m:FuelConsumption unit="g/t-km">22.97</m:FuelConsumption>
+              <m:FuelConsumption unit="g/m³-km">6.585</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/km">12.65</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/t-km">0.9808</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/m³-km">0.2812</m:FuelConsumption>
+              <m:FuelConsumption unit="l/100km">35.44</m:FuelConsumption>
+              <m:FuelConsumption unit="l/t-km">0.02748</m:FuelConsumption>
+              <m:FuelConsumption unit="l/m³-km">0.007877</m:FuelConsumption>
+            </m:Fuel>
+            <m:CO2 unit="g/km">880.1</m:CO2>
+            <m:CO2 unit="g/t-km">68.22</m:CO2>
+            <m:CO2 unit="g/m³-km">19.56</m:CO2>
+          </m:Total>
+        </m:Result>
+        <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
+          <m:Mission>Regional Delivery EMS</m:Mission>
+          <m:Distance unit="km">100.0</m:Distance>
+          <m:SimulationParameters>
+            <m:TotalVehicleMass unit="kg">28500</m:TotalVehicleMass>
+            <m:Payload unit="kg">3500</m:Payload>
+          </m:SimulationParameters>
+          <m:Total>
+            <m:VehiclePerformance>
+              <m:AverageSpeed unit="km/h">60.4</m:AverageSpeed>
+              <m:AverageDrivingSpeed unit="km/h">69.0</m:AverageDrivingSpeed>
+              <m:MinSpeed unit="km/h">0.0</m:MinSpeed>
+              <m:MaxSpeed unit="km/h">89.0</m:MaxSpeed>
+              <m:MaxDeceleration unit="m/s²">1.00</m:MaxDeceleration>
+              <m:MaxAcceleration unit="m/s²">1.00</m:MaxAcceleration>
+              <m:FullLoadDrivingtimePercentage>13.12</m:FullLoadDrivingtimePercentage>
+              <m:GearshiftCount>211</m:GearshiftCount>
+              <m:EngineSpeedDriving>
+                <m:Min unit="rpm">800.0</m:Min>
+                <m:Average unit="rpm">1153.9</m:Average>
+                <m:Max unit="rpm">1786.8</m:Max>
+              </m:EngineSpeedDriving>
+              <m:AverageGearboxEfficiency unit="%">95.51</m:AverageGearboxEfficiency>
+              <m:AverageAxlegearEfficiency unit="%">94.89</m:AverageAxlegearEfficiency>
+            </m:VehiclePerformance>
+            <m:Fuel type="Diesel CI">
+              <m:FuelConsumption unit="g/km">329.5</m:FuelConsumption>
+              <m:FuelConsumption unit="g/t-km">94.13</m:FuelConsumption>
+              <m:FuelConsumption unit="g/m³-km">3.661</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/km">14.07</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/t-km">4.019</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/m³-km">0.1563</m:FuelConsumption>
+              <m:FuelConsumption unit="l/100km">39.41</m:FuelConsumption>
+              <m:FuelConsumption unit="l/t-km">0.1126</m:FuelConsumption>
+              <m:FuelConsumption unit="l/m³-km">0.004379</m:FuelConsumption>
+            </m:Fuel>
+            <m:CO2 unit="g/km">978.5</m:CO2>
+            <m:CO2 unit="g/t-km">279.6</m:CO2>
+            <m:CO2 unit="g/m³-km">10.87</m:CO2>
+          </m:Total>
+        </m:Result>
+        <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
+          <m:Mission>Regional Delivery EMS</m:Mission>
+          <m:Distance unit="km">100.0</m:Distance>
+          <m:SimulationParameters>
+            <m:TotalVehicleMass unit="kg">42500</m:TotalVehicleMass>
+            <m:Payload unit="kg">17500</m:Payload>
+          </m:SimulationParameters>
+          <m:Total>
+            <m:VehiclePerformance>
+              <m:AverageSpeed unit="km/h">59.3</m:AverageSpeed>
+              <m:AverageDrivingSpeed unit="km/h">67.6</m:AverageDrivingSpeed>
+              <m:MinSpeed unit="km/h">0.0</m:MinSpeed>
+              <m:MaxSpeed unit="km/h">90.0</m:MaxSpeed>
+              <m:MaxDeceleration unit="m/s²">1.00</m:MaxDeceleration>
+              <m:MaxAcceleration unit="m/s²">1.00</m:MaxAcceleration>
+              <m:FullLoadDrivingtimePercentage>22.56</m:FullLoadDrivingtimePercentage>
+              <m:GearshiftCount>222</m:GearshiftCount>
+              <m:EngineSpeedDriving>
+                <m:Min unit="rpm">800.0</m:Min>
+                <m:Average unit="rpm">1210.1</m:Average>
+                <m:Max unit="rpm">1805.7</m:Max>
+              </m:EngineSpeedDriving>
+              <m:AverageGearboxEfficiency unit="%">95.19</m:AverageGearboxEfficiency>
+              <m:AverageAxlegearEfficiency unit="%">95.62</m:AverageAxlegearEfficiency>
+            </m:VehiclePerformance>
+            <m:Fuel type="Diesel CI">
+              <m:FuelConsumption unit="g/km">402.0</m:FuelConsumption>
+              <m:FuelConsumption unit="g/t-km">22.97</m:FuelConsumption>
+              <m:FuelConsumption unit="g/m³-km">4.466</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/km">17.16</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/t-km">0.9808</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/m³-km">0.1907</m:FuelConsumption>
+              <m:FuelConsumption unit="l/100km">48.08</m:FuelConsumption>
+              <m:FuelConsumption unit="l/t-km">0.02748</m:FuelConsumption>
+              <m:FuelConsumption unit="l/m³-km">0.005343</m:FuelConsumption>
+            </m:Fuel>
+            <m:CO2 unit="g/km">1193.9</m:CO2>
+            <m:CO2 unit="g/t-km">68.22</m:CO2>
+            <m:CO2 unit="g/m³-km">13.27</m:CO2>
+          </m:Total>
+        </m:Result>
+        <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
+          <m:Mission>Construction</m:Mission>
+          <m:Distance unit="km">99.9</m:Distance>
+          <m:SimulationParameters>
+            <m:TotalVehicleMass unit="kg">18200</m:TotalVehicleMass>
+            <m:Payload unit="kg">2600</m:Payload>
+          </m:SimulationParameters>
+          <m:Total>
+            <m:VehiclePerformance>
+              <m:AverageSpeed unit="km/h">45.1</m:AverageSpeed>
+              <m:AverageDrivingSpeed unit="km/h">52.1</m:AverageDrivingSpeed>
+              <m:MinSpeed unit="km/h">0.0</m:MinSpeed>
+              <m:MaxSpeed unit="km/h">89.0</m:MaxSpeed>
+              <m:MaxDeceleration unit="m/s²">1.00</m:MaxDeceleration>
+              <m:MaxAcceleration unit="m/s²">1.00</m:MaxAcceleration>
+              <m:FullLoadDrivingtimePercentage>3.20</m:FullLoadDrivingtimePercentage>
+              <m:GearshiftCount>647</m:GearshiftCount>
+              <m:EngineSpeedDriving>
+                <m:Min unit="rpm">800.0</m:Min>
+                <m:Average unit="rpm">1138.6</m:Average>
+                <m:Max unit="rpm">1826.9</m:Max>
+              </m:EngineSpeedDriving>
+              <m:AverageGearboxEfficiency unit="%">93.96</m:AverageGearboxEfficiency>
+              <m:AverageAxlegearEfficiency unit="%">94.23</m:AverageAxlegearEfficiency>
+            </m:VehiclePerformance>
+            <m:Fuel type="Diesel CI">
+              <m:FuelConsumption unit="g/km">302.3</m:FuelConsumption>
+              <m:FuelConsumption unit="g/t-km">116.3</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/km">12.91</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/t-km">4.964</m:FuelConsumption>
+              <m:FuelConsumption unit="l/100km">36.16</m:FuelConsumption>
+              <m:FuelConsumption unit="l/t-km">0.1391</m:FuelConsumption>
+            </m:Fuel>
+            <m:CO2 unit="g/km">897.8</m:CO2>
+            <m:CO2 unit="g/t-km">345.3</m:CO2>
+          </m:Total>
+        </m:Result>
+        <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
+          <m:Mission>Construction</m:Mission>
+          <m:Distance unit="km">99.9</m:Distance>
+          <m:SimulationParameters>
+            <m:TotalVehicleMass unit="kg">28500</m:TotalVehicleMass>
+            <m:Payload unit="kg">12900</m:Payload>
+          </m:SimulationParameters>
+          <m:Total>
+            <m:VehiclePerformance>
+              <m:AverageSpeed unit="km/h">44.9</m:AverageSpeed>
+              <m:AverageDrivingSpeed unit="km/h">51.8</m:AverageDrivingSpeed>
+              <m:MinSpeed unit="km/h">0.0</m:MinSpeed>
+              <m:MaxSpeed unit="km/h">89.2</m:MaxSpeed>
+              <m:MaxDeceleration unit="m/s²">1.00</m:MaxDeceleration>
+              <m:MaxAcceleration unit="m/s²">1.00</m:MaxAcceleration>
+              <m:FullLoadDrivingtimePercentage>10.90</m:FullLoadDrivingtimePercentage>
+              <m:GearshiftCount>657</m:GearshiftCount>
+              <m:EngineSpeedDriving>
+                <m:Min unit="rpm">800.0</m:Min>
+                <m:Average unit="rpm">1173.4</m:Average>
+                <m:Max unit="rpm">1824.0</m:Max>
+              </m:EngineSpeedDriving>
+              <m:AverageGearboxEfficiency unit="%">94.52</m:AverageGearboxEfficiency>
+              <m:AverageAxlegearEfficiency unit="%">95.29</m:AverageAxlegearEfficiency>
+            </m:VehiclePerformance>
+            <m:Fuel type="Diesel CI">
+              <m:FuelConsumption unit="g/km">379.2</m:FuelConsumption>
+              <m:FuelConsumption unit="g/t-km">29.40</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/km">16.19</m:FuelConsumption>
+              <m:FuelConsumption unit="MJ/t-km">1.255</m:FuelConsumption>
+              <m:FuelConsumption unit="l/100km">45.36</m:FuelConsumption>
+              <m:FuelConsumption unit="l/t-km">0.03516</m:FuelConsumption>
+            </m:Fuel>
+            <m:CO2 unit="g/km">1126.3</m:CO2>
+            <m:CO2 unit="g/t-km">87.31</m:CO2>
+          </m:Total>
+        </m:Result>
+      </m:Results>
+      <m:ApplicationInformation>
+        <m:SimulationToolVersion>5.1.3</m:SimulationToolVersion>
+        <m:Date>2026-12-07T15:07:50.0333702Z</m:Date>
+      </m:ApplicationInformation>
+    </Data>
+    <Signature>
+      <di:Reference URI="#MRF-058d9baa92f44eefb55f">
+        <di:Transforms>
+          <di:Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
+          <di:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
+        </di:Transforms>
+        <di:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
+        <di:DigestValue>FJYvlyarW/RXer49N8NnhcIMdBq2yD5lqYX3qILXLQs=</di:DigestValue>
+      </di:Reference>
+    </Signature>
+  </ManufacturerRecord>
+  <AdditionalData>
+    <VectoLicenseNbr>##VECTO_LICENSE_NUMBER##</VectoLicenseNbr>
+    <Vehicle>
+      <Make>##VEHICLE_MAKE##</Make>
+    </Vehicle>
+    <Engine>
+      <Manufacturer>##ENGINE_MANUFACTURER##</Manufacturer>
+      <ManufacturerAddress>##ENGINE_MANUFACTURERADDRESS##</ManufacturerAddress>
+      <Make>##ENGINE_MAKE##</Make>
+      <WHTC>
+        <FuelType>Diesel CI</FuelType>
+        <CO2 unit="g/kWh">NaN</CO2>
+        <FuelConsumption unit="g/kWh">NaN</FuelConsumption>
+      </WHTC>
+      <WHSC>
+        <FuelType>Diesel CI</FuelType>
+        <CO2 unit="g/kWh">NaN</CO2>
+        <FuelConsumption unit="g/kWh">NaN</FuelConsumption>
+      </WHSC>
+      <TypeApprovalNumber>##TYPE_APPROVAL_NUMBER##</TypeApprovalNumber>
+    </Engine>
+    <Gearbox>
+      <Manufacturer>##GEARBOX_MANUFACTURER##</Manufacturer>
+      <ManufacturerAddress>##GEARBOX_MANUFACTURERADDRESS##</ManufacturerAddress>
+      <Make>##GEARBOX_MAKE##</Make>
+    </Gearbox>
+    <Axlegear>
+      <Manufacturer>##AXLEGEAR_MANUFACTURER##</Manufacturer>
+      <ManufacturerAddress>##AXLEGEAR_MANUFACTURERADDRESS##</ManufacturerAddress>
+      <Make>##AXLEGEAR_MAKE##</Make>
+    </Axlegear>
+    <AxleWheels>
+      <Axle axleNumber="1">
+        <Tyre>
+          <Manufacturer>##TYRE_1_MANUFACTURER##</Manufacturer>
+          <ManufacturerAddress>##TYRE_1_MANUFACTURERADDRESS##</ManufacturerAddress>
+          <Make>##TYRE_1_MAKE##</Make>
+        </Tyre>
+      </Axle>
+      <Axle axleNumber="2">
+        <Tyre>
+          <Manufacturer>##TYRE_2_MANUFACTURER##</Manufacturer>
+          <ManufacturerAddress>##TYRE_2_MANUFACTURERADDRESS##</ManufacturerAddress>
+          <Make>##TYRE_2_MAKE##</Make>
+        </Tyre>
+      </Axle>
+      <Axle axleNumber="3">
+        <Tyre>
+          <Manufacturer>##TYRE_3_MANUFACTURER##</Manufacturer>
+          <ManufacturerAddress>##TYRE_3_MANUFACTURERADDRESS##</ManufacturerAddress>
+          <Make>##TYRE_3_MAKE##</Make>
+        </Tyre>
+      </Axle>
+    </AxleWheels>
+    <AdvancedReducingTechnologies>
+      <!--
+<Entry category="advanced aerodynamic measures">##TECHNOLOGY_BRAND_NAME##</Entry>
+<Entry category="advanced rolling resistance measures">##TECHNOLOGY_BRAND_NAME##</Entry>
+<Entry category="advanced drivetrain technologies">##TECHNOLOGY_BRAND_NAME##</Entry>
+<Entry category="advanced engine technologies">##TECHNOLOGY_BRAND_NAME##</Entry>
+<Entry category="advanced auxiliary technologies">##TECHNOLOGY_BRAND_NAME##</Entry>
+<Entry category="additional ADAS technologies">##TECHNOLOGY_BRAND_NAME##</Entry>
+<Entry category="advanced powertrain integration and hybridisation">##TECHNOLOGY_BRAND_NAME##</Entry>
+<Entry category="other">##TECHNOLOGY_BRAND_NAME##</Entry>
+-->
+    </AdvancedReducingTechnologies>
+  </AdditionalData>
+</VectoMonitoring>
