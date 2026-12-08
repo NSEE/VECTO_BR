@@ -44,4 +44,8 @@ Public Class AboutBox
 		Handles LinkLabel2.LinkClicked
 		Process.Start(New ProcessStartInfo("https://joinup.ec.europa.eu/community/eupl/og_page/eupl") With {.UseShellExecute = True})
 	End Sub
+
+	Private Sub Label8_Click(sender As Object, e As EventArgs) Handles Label8.Click
+
+	End Sub
 End Class

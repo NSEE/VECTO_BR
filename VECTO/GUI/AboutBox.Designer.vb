@@ -56,21 +56,21 @@ Partial Class AboutBox
         '
         Me.Label2.AutoSize = true
         Me.Label2.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0,Byte))
-        Me.Label2.Location = New System.Drawing.Point(12, 241)
+        Me.Label2.Location = New System.Drawing.Point(12, 251)
         Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(162, 13)
+        Me.Label2.Size = New System.Drawing.Size(198, 17)
         Me.Label2.TabIndex = 7
         Me.Label2.Text = "Developed on behalf of the"
         '
         'Label8
         '
-        Me.Label8.AutoSize = true
-        Me.Label8.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0,Byte))
+        Me.Label8.AutoSize = True
+        Me.Label8.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label8.ImageAlign = System.Drawing.ContentAlignment.TopLeft
-        Me.Label8.Location = New System.Drawing.Point(32, 264)
+        Me.Label8.Location = New System.Drawing.Point(12, 268)
         Me.Label8.Margin = New System.Windows.Forms.Padding(0)
         Me.Label8.Name = "Label8"
-        Me.Label8.Size = New System.Drawing.Size(198, 13)
+        Me.Label8.Size = New System.Drawing.Size(241, 17)
         Me.Label8.TabIndex = 3
         Me.Label8.Text = "European Commission DG CLIMA"
         '
@@ -81,92 +81,96 @@ Partial Class AboutBox
         Me.PictureBox1.Name = "PictureBox1"
         Me.PictureBox1.Size = New System.Drawing.Size(447, 182)
         Me.PictureBox1.TabIndex = 14
-        Me.PictureBox1.TabStop = false
+        Me.PictureBox1.TabStop = False
         '
         'Label1
         '
-        Me.Label1.AutoSize = true
-        Me.Label1.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0,Byte))
+        Me.Label1.AutoSize = True
+        Me.Label1.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label1.Location = New System.Drawing.Point(12, 362)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(138, 13)
+        Me.Label1.Size = New System.Drawing.Size(168, 17)
         Me.Label1.TabIndex = 7
         Me.Label1.Text = "Support Contact (EU):"
         '
         'LinkLabel1
         '
-        Me.LinkLabel1.AutoSize = true
+        Me.LinkLabel1.AutoSize = True
         Me.LinkLabel1.Location = New System.Drawing.Point(180, 362)
         Me.LinkLabel1.Name = "LinkLabel1"
-        Me.LinkLabel1.Size = New System.Drawing.Size(122, 13)
+        Me.LinkLabel1.Size = New System.Drawing.Size(151, 16)
         Me.LinkLabel1.TabIndex = 17
-        Me.LinkLabel1.TabStop = true
+        Me.LinkLabel1.TabStop = True
         Me.LinkLabel1.Text = "jrc-vecto@ec.europa.eu"
         '
         'LinkLabel2
         '
-        Me.LinkLabel2.AutoSize = true
+        Me.LinkLabel2.AutoSize = True
         Me.LinkLabel2.Font = New System.Drawing.Font("Verdana", 8.25!)
-        Me.LinkLabel2.Location = New System.Drawing.Point(20, 197)
+        Me.LinkLabel2.Location = New System.Drawing.Point(12, 197)
         Me.LinkLabel2.Name = "LinkLabel2"
-        Me.LinkLabel2.Size = New System.Drawing.Size(210, 13)
+        Me.LinkLabel2.Size = New System.Drawing.Size(258, 17)
         Me.LinkLabel2.TabIndex = 18
-        Me.LinkLabel2.TabStop = true
+        Me.LinkLabel2.TabStop = True
         Me.LinkLabel2.Text = "VECTO is licensed under EUPL 1.1+"
         '
         'Label3
         '
-        Me.Label3.AutoSize = true
+        Me.Label3.AutoSize = True
         Me.Label3.Font = New System.Drawing.Font("Verdana", 8.25!)
-        Me.Label3.Location = New System.Drawing.Point(20, 213)
+        Me.Label3.Location = New System.Drawing.Point(12, 214)
         Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(237, 13)
+        Me.Label3.Size = New System.Drawing.Size(297, 17)
         Me.Label3.TabIndex = 19
         Me.Label3.Text = "Copyright © 2012-2019 European Union"
         '
         'PictureBoxJRC
         '
         Me.PictureBoxJRC.Cursor = System.Windows.Forms.Cursors.Hand
-        Me.PictureBoxJRC.Image = CType(resources.GetObject("PictureBoxJRC.Image"),System.Drawing.Image)
-        Me.PictureBoxJRC.Location = New System.Drawing.Point(240, 248)
+        Me.PictureBoxJRC.Image = CType(resources.GetObject("PictureBoxJRC.Image"), System.Drawing.Image)
+        Me.PictureBoxJRC.Location = New System.Drawing.Point(256, 241)
         Me.PictureBoxJRC.Name = "PictureBoxJRC"
-        Me.PictureBoxJRC.Size = New System.Drawing.Size(230, 54)
+        Me.PictureBoxJRC.Size = New System.Drawing.Size(214, 54)
         Me.PictureBoxJRC.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom
         Me.PictureBoxJRC.TabIndex = 15
-        Me.PictureBoxJRC.TabStop = false
+        Me.PictureBoxJRC.TabStop = False
         '
         'LabelBRAdapted
         '
-        Me.LabelBRAdapted.AutoSize = true
-        Me.LabelBRAdapted.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0,Byte))
+        Me.LabelBRAdapted.AutoSize = True
+        Me.LabelBRAdapted.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LabelBRAdapted.Location = New System.Drawing.Point(12, 312)
         Me.LabelBRAdapted.Name = "LabelBRAdapted"
+        Me.LabelBRAdapted.Size = New System.Drawing.Size(405, 17)
         Me.LabelBRAdapted.TabIndex = 20
         Me.LabelBRAdapted.Text = "Adapted for Brazil by Instituto Mauá de Tecnologia"
         '
         'LabelBRBase
         '
-        Me.LabelBRBase.AutoSize = true
-        Me.LabelBRBase.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0,Byte))
+        Me.LabelBRBase.AutoSize = True
+        Me.LabelBRBase.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LabelBRBase.Location = New System.Drawing.Point(12, 330)
         Me.LabelBRBase.Name = "LabelBRBase"
+        Me.LabelBRBase.Size = New System.Drawing.Size(284, 17)
         Me.LabelBRBase.TabIndex = 21
         Me.LabelBRBase.Text = "Based on the European VECTO version"
         '
         'LabelBRSupport
         '
-        Me.LabelBRSupport.AutoSize = true
-        Me.LabelBRSupport.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0,Byte))
+        Me.LabelBRSupport.AutoSize = True
+        Me.LabelBRSupport.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LabelBRSupport.Location = New System.Drawing.Point(12, 380)
         Me.LabelBRSupport.Name = "LabelBRSupport"
+        Me.LabelBRSupport.Size = New System.Drawing.Size(187, 17)
         Me.LabelBRSupport.TabIndex = 22
         Me.LabelBRSupport.Text = "Support Contact (Brazil):"
         '
         'LinkLabelBR
         '
-        Me.LinkLabelBR.AutoSize = true
+        Me.LinkLabelBR.AutoSize = True
         Me.LinkLabelBR.Location = New System.Drawing.Point(180, 380)
         Me.LinkLabelBR.Name = "LinkLabelBR"
+        Me.LinkLabelBR.Size = New System.Drawing.Size(113, 16)
         Me.LinkLabelBR.TabIndex = 23
         Me.LinkLabelBR.TabStop = true
         Me.LinkLabelBR.Text = "clayton@maua.br"
