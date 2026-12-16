@@ -29,6 +29,9 @@
 *   Martin Rexeis, rexeis@ivt.tugraz.at, IVT, Graz University of Technology
 */
 
+using System.Linq;
+using System.Reflection;
+
 namespace TUGraz.VectoCore.Utils
 {
 	public static class VectoSimulationCore
@@ -43,7 +46,19 @@ namespace TUGraz.VectoCore.Utils
 
 		public static string VersionNumber => GetVersionNumber();
 
+		/// <summary>
+		/// VECTO_BR version written to the SimulationToolVersion element of the XML reports.
+		/// The number is defined in Directory.Build.props (VectoBrVersion).
+		/// </summary>
+		public static string ReportToolVersion => $"VECTO_BR_{GetVectoBrVersion()}{SUFFIX}";
+
 		public static string BranchSuffix => SUFFIX;
+
+		private static string GetVectoBrVersion()
+		{
+			return typeof(VectoSimulationCore).Assembly.GetCustomAttributes<AssemblyMetadataAttribute>()
+				.FirstOrDefault(a => a.Key == "VectoBrVersion")?.Value ?? "?";
+		}
 
 		private static string GetVersionNumber()
 		{

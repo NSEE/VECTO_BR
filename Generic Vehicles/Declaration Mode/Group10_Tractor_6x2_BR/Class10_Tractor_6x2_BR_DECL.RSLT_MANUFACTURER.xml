@@ -1,11 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <mrf:VectoOutput xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mrf="urn:tugraz:ivt:VectoAPI:DeclarationOutput" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationOutput:v1.0">
-  <mrf:Data xsi:type="ConventionalLorryManufacturerOutputDataType" id="MRF-6e0e78a31ed94f468a76">
+  <mrf:Data xsi:type="ConventionalLorryManufacturerOutputDataType" id="MRF-8884ac1de3424bf0a6af">
     <Vehicle>
       <Manufacturer>VECTO_BR</Manufacturer>
       <ManufacturerAddress>N/A</ManufacturerAddress>
       <Model>Generic Tractor 6x2 BR</Model>
-      <VIN>N/A</VIN>
+      <VIN>9ZZT6213XVB000001</VIN>
       <VehicleCategory>N3</VehicleCategory>
       <AxleConfiguration>6x2</AxleConfiguration>
       <TechnicalPermissibleMaximumLadenMass unit="kg">48500</TechnicalPermissibleMaximumLadenMass>
@@ -22,12 +22,12 @@
         <EcoRollWithEngineStopStart>false</EcoRollWithEngineStopStart>
         <PredictiveCruiseControl>true</PredictiveCruiseControl>
       </ADAS>
-      <SimulationToolLicenseNumber>x</SimulationToolLicenseNumber>
+      <SimulationToolLicenseNumber>BR*167/2026*167/2026*LICENCE*HL*0001*00</SimulationToolLicenseNumber>
       <Components>
         <Engine>
           <Model>336kW 13.0l Engine</Model>
-          <CertificationNumber>ENG-336kW 13.0l Engine</CertificationNumber>
-          <DigestValue>+iKeo1ertHjUftSVwuEUyMQCi8swnj7/ehC7JG6t7HM=</DigestValue>
+          <CertificationNumber>BR*167/2026*167/2026*E*0000*00</CertificationNumber>
+          <DigestValue>m4glV9NzBrgsZLPauvkd2f5er2/rULISjIZznJn/pOk=</DigestValue>
           <RatedPower>336</RatedPower>
           <IdlingSpeed>600</IdlingSpeed>
           <RatedSpeed>1408</RatedSpeed>
@@ -39,8 +39,8 @@
         </Engine>
         <Transmission>
           <Model>tractor_12gear_example</Model>
-          <CertificationNumber>GBX-tractor_12gear_example</CertificationNumber>
-          <DigestValue>MPjG+yiuxl2vOV2tsWAQFWX/6KDbc0m8VYu9ZqUWJXk=</DigestValue>
+          <CertificationNumber>BR*167/2026*167/2026*G*0000*00</CertificationNumber>
+          <DigestValue>C9mLaM+QYpk7k7Ir/qayYutV9QZEhoKYATInmyeiI1o=</DigestValue>
           <CertificationMethod>Standard values</CertificationMethod>
           <Type>AMT</Type>
           <NrOfGears>12</NrOfGears>
@@ -50,14 +50,14 @@
         <Retarder>
           <RetarderType>Transmission Output Retarder</RetarderType>
           <Model>N/A</Model>
-          <CertificationNumber>N/A</CertificationNumber>
-          <DigestValue>htYMBGgfW2mXoxzHAMHKWrzfTJA0KLMd2oerKJspsTU=</DigestValue>
+          <CertificationNumber>BR*167/2026*167/2026*O*0000*00</CertificationNumber>
+          <DigestValue>0ywjMbNJSn8Goqx7CZREuSvCwkdibEmBnM6+kCg/rIM=</DigestValue>
           <CertificationMethod>Standard values</CertificationMethod>
         </Retarder>
         <Axlegear>
           <Model>N/A</Model>
-          <CertificationNumber>AXLGEAR-2.640</CertificationNumber>
-          <DigestValue>DYB/08/Wfw96UXXZNzCDjJGswXEUE1uJKKU+1XVy3JU=</DigestValue>
+          <CertificationNumber>BR*167/2026*167/2026*L*0000*00</CertificationNumber>
+          <DigestValue>Vlzs0Qg5LtR2iYvNCMWfbstq/PueKelBwTOW//4zHZc=</DigestValue>
           <CertificationMethod>Standard values</CertificationMethod>
           <AxleType>Single reduction axle</AxleType>
           <Ratio>2.640</Ratio>
@@ -66,27 +66,27 @@
           <Axle axleNumber="1">
             <Tyre>
               <TyreDimension>295/80 R22.5</TyreDimension>
-              <CertificationNumber>TYRE-295/80 R22.5</CertificationNumber>
+              <CertificationNumber>BR*167/2026*167/2026*T*0000*00</CertificationNumber>
               <SpecificRRC>0.0065</SpecificRRC>
-              <DigestValue>2tLiC8DUxlfipW4cyLPC27nTai28JzvhI38c+n0PqOs=</DigestValue>
+              <DigestValue>tjGFE/xs2PHFuzHrVmabBYr9uPK3sfdeMk0U2otNnDk=</DigestValue>
             </Tyre>
           </Axle>
           <Axle axleNumber="2">
             <TwinTyres>true</TwinTyres>
             <Tyre>
               <TyreDimension>295/80 R22.5</TyreDimension>
-              <CertificationNumber>TYRE-295/80 R22.5</CertificationNumber>
+              <CertificationNumber>BR*167/2026*167/2026*T*0000*00</CertificationNumber>
               <SpecificRRC>0.0065</SpecificRRC>
-              <DigestValue>2tLiC8DUxlfipW4cyLPC27nTai28JzvhI38c+n0PqOs=</DigestValue>
+              <DigestValue>tjGFE/xs2PHFuzHrVmabBYr9uPK3sfdeMk0U2otNnDk=</DigestValue>
             </Tyre>
           </Axle>
           <Axle axleNumber="3">
             <TwinTyres>true</TwinTyres>
             <Tyre>
               <TyreDimension>295/80 R22.5</TyreDimension>
-              <CertificationNumber>TYRE-295/80 R22.5</CertificationNumber>
+              <CertificationNumber>BR*167/2026*167/2026*T*0000*00</CertificationNumber>
               <SpecificRRC>0.0065</SpecificRRC>
-              <DigestValue>2tLiC8DUxlfipW4cyLPC27nTai28JzvhI38c+n0PqOs=</DigestValue>
+              <DigestValue>tjGFE/xs2PHFuzHrVmabBYr9uPK3sfdeMk0U2otNnDk=</DigestValue>
             </Tyre>
           </Axle>
         </AxleWheels>
@@ -103,9 +103,9 @@
         <AirDrag>
           <Model>N/A</Model>
           <CertificationMethod>Measured</CertificationMethod>
-          <CertificationNumber>N/A</CertificationNumber>
+          <CertificationNumber>BR*167/2026*167/2026*P*0000*00</CertificationNumber>
           <CdxA>6.00</CdxA>
-          <DigestValue>JDB6rkhVM9QijBvTWY31doVjz8BQjbj4dX9p5OERNm8=</DigestValue>
+          <DigestValue>ytwbbaE3eTZY8k7/EnR7JU294JPeE00QVT5kWPlgIvQ=</DigestValue>
         </AirDrag>
       </Components>
     </Vehicle>
@@ -116,7 +116,7 @@
           <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
         </Transforms>
         <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-        <DigestValue>IsyLTAod15gSDFDbPl2nVESEkjsh/z/ImIYHLNFY1A4=</DigestValue>
+        <DigestValue>udZcp2pYr+yJ3NhMR7juQX8DKUsmulDJYtV2MJ4CaLQ=</DigestValue>
       </Reference>
     </InputDataSignature>
     <Results>
@@ -149,17 +149,17 @@
           <Fuel type="Diesel CI">
             <FuelConsumption unit="g/km">244.8</FuelConsumption>
             <FuelConsumption unit="g/t-km">40.80</FuelConsumption>
-            <FuelConsumption unit="g/m³-km">2.186</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">2.246</FuelConsumption>
             <FuelConsumption unit="MJ/km">10.45</FuelConsumption>
             <FuelConsumption unit="MJ/t-km">1.742</FuelConsumption>
-            <FuelConsumption unit="MJ/m³-km">0.09334</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.09591</FuelConsumption>
             <FuelConsumption unit="l/100km">29.28</FuelConsumption>
             <FuelConsumption unit="l/t-km">0.04881</FuelConsumption>
-            <FuelConsumption unit="l/m³-km">0.002615</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.002687</FuelConsumption>
           </Fuel>
           <CO2 unit="g/km">727.1</CO2>
           <CO2 unit="g/t-km">121.2</CO2>
-          <CO2 unit="g/m³-km">6.492</CO2>
+          <CO2 unit="g/m³-km">6.671</CO2>
         </Total>
       </Result>
       <Result status="success" xsi:type="ResultSuccessConventionalType">
@@ -190,17 +190,17 @@
           <Fuel type="Diesel CI">
             <FuelConsumption unit="g/km">318.7</FuelConsumption>
             <FuelConsumption unit="g/t-km">14.16</FuelConsumption>
-            <FuelConsumption unit="g/m³-km">2.846</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">2.924</FuelConsumption>
             <FuelConsumption unit="MJ/km">13.61</FuelConsumption>
             <FuelConsumption unit="MJ/t-km">0.6048</FuelConsumption>
-            <FuelConsumption unit="MJ/m³-km">0.1215</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.1249</FuelConsumption>
             <FuelConsumption unit="l/100km">38.12</FuelConsumption>
             <FuelConsumption unit="l/t-km">0.01694</FuelConsumption>
-            <FuelConsumption unit="l/m³-km">0.003404</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.003498</FuelConsumption>
           </Fuel>
           <CO2 unit="g/km">946.6</CO2>
           <CO2 unit="g/t-km">42.07</CO2>
-          <CO2 unit="g/m³-km">8.452</CO2>
+          <CO2 unit="g/m³-km">8.684</CO2>
         </Total>
       </Result>
       <Result status="success" xsi:type="ResultSuccessConventionalType">
@@ -231,17 +231,17 @@
           <Fuel type="Diesel CI">
             <FuelConsumption unit="g/km">279.5</FuelConsumption>
             <FuelConsumption unit="g/t-km">79.87</FuelConsumption>
-            <FuelConsumption unit="g/m³-km">1.731</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">1.764</FuelConsumption>
             <FuelConsumption unit="MJ/km">11.94</FuelConsumption>
             <FuelConsumption unit="MJ/t-km">3.410</FuelConsumption>
-            <FuelConsumption unit="MJ/m³-km">0.07391</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.07531</FuelConsumption>
             <FuelConsumption unit="l/100km">33.44</FuelConsumption>
             <FuelConsumption unit="l/t-km">0.09553</FuelConsumption>
-            <FuelConsumption unit="l/m³-km">0.002070</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.002110</FuelConsumption>
           </Fuel>
           <CO2 unit="g/km">830.2</CO2>
           <CO2 unit="g/t-km">237.2</CO2>
-          <CO2 unit="g/m³-km">5.141</CO2>
+          <CO2 unit="g/m³-km">5.238</CO2>
         </Total>
       </Result>
       <Result status="success" xsi:type="ResultSuccessConventionalType">
@@ -272,17 +272,17 @@
           <Fuel type="Diesel CI">
             <FuelConsumption unit="g/km">381.2</FuelConsumption>
             <FuelConsumption unit="g/t-km">14.39</FuelConsumption>
-            <FuelConsumption unit="g/m³-km">2.361</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">2.405</FuelConsumption>
             <FuelConsumption unit="MJ/km">16.28</FuelConsumption>
             <FuelConsumption unit="MJ/t-km">0.6143</FuelConsumption>
-            <FuelConsumption unit="MJ/m³-km">0.1008</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.1027</FuelConsumption>
             <FuelConsumption unit="l/100km">45.60</FuelConsumption>
             <FuelConsumption unit="l/t-km">0.01721</FuelConsumption>
-            <FuelConsumption unit="l/m³-km">0.002824</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.002877</FuelConsumption>
           </Fuel>
           <CO2 unit="g/km">1132.2</CO2>
           <CO2 unit="g/t-km">42.73</CO2>
-          <CO2 unit="g/m³-km">7.011</CO2>
+          <CO2 unit="g/m³-km">7.143</CO2>
         </Total>
       </Result>
       <Result status="success" xsi:type="ResultSuccessConventionalType">
@@ -313,17 +313,17 @@
           <Fuel type="Diesel CI">
             <FuelConsumption unit="g/km">259.0</FuelConsumption>
             <FuelConsumption unit="g/t-km">99.62</FuelConsumption>
-            <FuelConsumption unit="g/m³-km">2.313</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">2.376</FuelConsumption>
             <FuelConsumption unit="MJ/km">11.06</FuelConsumption>
             <FuelConsumption unit="MJ/t-km">4.254</FuelConsumption>
-            <FuelConsumption unit="MJ/m³-km">0.09875</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.1015</FuelConsumption>
             <FuelConsumption unit="l/100km">30.98</FuelConsumption>
             <FuelConsumption unit="l/t-km">0.1192</FuelConsumption>
-            <FuelConsumption unit="l/m³-km">0.002766</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.002842</FuelConsumption>
           </Fuel>
           <CO2 unit="g/km">769.3</CO2>
           <CO2 unit="g/t-km">295.9</CO2>
-          <CO2 unit="g/m³-km">6.869</CO2>
+          <CO2 unit="g/m³-km">7.058</CO2>
         </Total>
       </Result>
       <Result status="success" xsi:type="ResultSuccessConventionalType">
@@ -354,17 +354,17 @@
           <Fuel type="Diesel CI">
             <FuelConsumption unit="g/km">312.5</FuelConsumption>
             <FuelConsumption unit="g/t-km">24.23</FuelConsumption>
-            <FuelConsumption unit="g/m³-km">2.790</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">2.867</FuelConsumption>
             <FuelConsumption unit="MJ/km">13.35</FuelConsumption>
             <FuelConsumption unit="MJ/t-km">1.035</FuelConsumption>
-            <FuelConsumption unit="MJ/m³-km">0.1192</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.1224</FuelConsumption>
             <FuelConsumption unit="l/100km">37.38</FuelConsumption>
             <FuelConsumption unit="l/t-km">0.02898</FuelConsumption>
-            <FuelConsumption unit="l/m³-km">0.003338</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.003430</FuelConsumption>
           </Fuel>
           <CO2 unit="g/km">928.2</CO2>
           <CO2 unit="g/t-km">71.96</CO2>
-          <CO2 unit="g/m³-km">8.288</CO2>
+          <CO2 unit="g/m³-km">8.516</CO2>
         </Total>
       </Result>
       <Result status="success" xsi:type="ResultSuccessConventionalType">
@@ -395,17 +395,17 @@
           <Fuel type="Diesel CI">
             <FuelConsumption unit="g/km">316.6</FuelConsumption>
             <FuelConsumption unit="g/t-km">90.46</FuelConsumption>
-            <FuelConsumption unit="g/m³-km">1.960</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">1.998</FuelConsumption>
             <FuelConsumption unit="MJ/km">13.52</FuelConsumption>
             <FuelConsumption unit="MJ/t-km">3.863</FuelConsumption>
-            <FuelConsumption unit="MJ/m³-km">0.08371</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.08529</FuelConsumption>
             <FuelConsumption unit="l/100km">37.87</FuelConsumption>
             <FuelConsumption unit="l/t-km">0.1082</FuelConsumption>
-            <FuelConsumption unit="l/m³-km">0.002345</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.002389</FuelConsumption>
           </Fuel>
           <CO2 unit="g/km">940.3</CO2>
           <CO2 unit="g/t-km">268.7</CO2>
-          <CO2 unit="g/m³-km">5.822</CO2>
+          <CO2 unit="g/m³-km">5.933</CO2>
         </Total>
       </Result>
       <Result status="success" xsi:type="ResultSuccessConventionalType">
@@ -436,17 +436,17 @@
           <Fuel type="Diesel CI">
             <FuelConsumption unit="g/km">390.3</FuelConsumption>
             <FuelConsumption unit="g/t-km">22.31</FuelConsumption>
-            <FuelConsumption unit="g/m³-km">2.417</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">2.463</FuelConsumption>
             <FuelConsumption unit="MJ/km">16.67</FuelConsumption>
             <FuelConsumption unit="MJ/t-km">0.9524</FuelConsumption>
-            <FuelConsumption unit="MJ/m³-km">0.1032</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.1052</FuelConsumption>
             <FuelConsumption unit="l/100km">46.69</FuelConsumption>
             <FuelConsumption unit="l/t-km">0.02668</FuelConsumption>
-            <FuelConsumption unit="l/m³-km">0.002891</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.002946</FuelConsumption>
           </Fuel>
           <CO2 unit="g/km">1159.3</CO2>
           <CO2 unit="g/t-km">66.25</CO2>
-          <CO2 unit="g/m³-km">7.178</CO2>
+          <CO2 unit="g/m³-km">7.314</CO2>
         </Total>
       </Result>
       <Result status="success" xsi:type="ResultSuccessConventionalType">
@@ -525,18 +525,18 @@
       </Result>
     </Results>
     <ApplicationInformation>
-      <SimulationToolVersion>5.1.3</SimulationToolVersion>
-      <Date>2026-12-04T20:43:07.8331061Z</Date>
+      <SimulationToolVersion>VECTO_BR_2.0-DEV !!NOT FOR CERTIFICATION!!</SimulationToolVersion>
+      <Date>2026-12-16T20:19:07.6452835Z</Date>
     </ApplicationInformation>
   </mrf:Data>
   <mrf:Signature>
-    <Reference URI="#MRF-6e0e78a31ed94f468a76" xmlns="http://www.w3.org/2000/09/xmldsig#">
+    <Reference URI="#MRF-8884ac1de3424bf0a6af" xmlns="http://www.w3.org/2000/09/xmldsig#">
       <Transforms>
         <Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
         <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
       </Transforms>
       <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-      <DigestValue>8DwgQfy7VhGg6UQPhLQ/NOA2zIX37JQp1uR+GqrK8yc=</DigestValue>
+      <DigestValue>/jjXFhM24K1eNBHhxYv+DaOztqYcZiRWTV7uz/git3M=</DigestValue>
     </Reference>
   </mrf:Signature>
 </mrf:VectoOutput>

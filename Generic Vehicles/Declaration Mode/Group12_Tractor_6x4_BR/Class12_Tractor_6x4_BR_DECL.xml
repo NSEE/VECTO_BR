@@ -5,9 +5,9 @@
     <Manufacturer>VECTO_BR</Manufacturer>
     <ManufacturerAddress>N/A</ManufacturerAddress>
     <Model>Generic Tractor 6x4 BR</Model>
-    <VIN>N/A</VIN>
+    <VIN>9ZZT64135VB000001</VIN>
     <Date>2026-12-04T12:00:00.0000000Z</Date>
-    <SimulationToolLicenseNumber>x</SimulationToolLicenseNumber>
+    <SimulationToolLicenseNumber>BR*167/2026*167/2026*LICENCE*HL*0001*00</SimulationToolLicenseNumber>
     <LegislativeCategory>N3</LegislativeCategory>
     <ChassisConfiguration>Tractor</ChassisConfiguration>
     <AxleConfiguration>6x4</AxleConfiguration>
@@ -35,7 +35,7 @@
         <v2.0:Data id="ENG-336kW13.0lEngine" xsi:type="v2.3:EngineDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.3" xmlns:v2.3="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.3">
           <v2.3:Manufacturer>VECTO_BR</v2.3:Manufacturer>
           <v2.3:Model>336kW 13.0l Engine</v2.3:Model>
-          <v2.3:CertificationNumber>ENG-336kW 13.0l Engine</v2.3:CertificationNumber>
+          <v2.3:CertificationNumber>BR*167/2026*167/2026*E*0000*00</v2.3:CertificationNumber>
           <v2.3:Date>2026-12-04T12:00:00.0000000Z</v2.3:Date>
           <v2.3:AppVersion>VectoCore</v2.3:AppVersion>
           <v2.3:Displacement>13000</v2.3:Displacement>
@@ -397,7 +397,7 @@
               <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
             </Transforms>
             <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-            <DigestValue>+iKeo1ertHjUftSVwuEUyMQCi8swnj7/ehC7JG6t7HM=</DigestValue>
+            <DigestValue>m4glV9NzBrgsZLPauvkd2f5er2/rULISjIZznJn/pOk=</DigestValue>
           </Reference>
         </v2.0:Signature>
       </Engine>
@@ -405,7 +405,7 @@
         <v2.0:Data id="GBX-tractor_12gear_example" xsi:type="v1.0:GearboxDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0" xmlns:v1.0="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
           <v1.0:Manufacturer>VECTO_BR</v1.0:Manufacturer>
           <v1.0:Model>tractor_12gear_example</v1.0:Model>
-          <v1.0:CertificationNumber>GBX-tractor_12gear_example</v1.0:CertificationNumber>
+          <v1.0:CertificationNumber>BR*167/2026*167/2026*G*0000*00</v1.0:CertificationNumber>
           <v1.0:Date>2026-12-04T12:00:00.0000000Z</v1.0:Date>
           <v1.0:AppVersion>VectoCore</v1.0:AppVersion>
           <v1.0:TransmissionType>AMT</v1.0:TransmissionType>
@@ -3264,7 +3264,7 @@
               <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
             </Transforms>
             <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-            <DigestValue>MPjG+yiuxl2vOV2tsWAQFWX/6KDbc0m8VYu9ZqUWJXk=</DigestValue>
+            <DigestValue>C9mLaM+QYpk7k7Ir/qayYutV9QZEhoKYATInmyeiI1o=</DigestValue>
           </Reference>
         </v2.0:Signature>
       </Gearbox>
@@ -3272,7 +3272,7 @@
         <v2.0:Data id="RET-NA" xsi:type="v1.0:RetarderDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0" xmlns:v1.0="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
           <v1.0:Manufacturer>VECTO_BR</v1.0:Manufacturer>
           <v1.0:Model>N/A</v1.0:Model>
-          <v1.0:CertificationNumber>N/A</v1.0:CertificationNumber>
+          <v1.0:CertificationNumber>BR*167/2026*167/2026*O*0000*00</v1.0:CertificationNumber>
           <v1.0:Date>2026-12-04T12:00:00.0000000Z</v1.0:Date>
           <v1.0:AppVersion>VectoCore</v1.0:AppVersion>
           <v1.0:CertificationMethod>Standard values</v1.0:CertificationMethod>
@@ -3300,7 +3300,7 @@
               <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
             </Transforms>
             <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-            <DigestValue>htYMBGgfW2mXoxzHAMHKWrzfTJA0KLMd2oerKJspsTU=</DigestValue>
+            <DigestValue>0ywjMbNJSn8Goqx7CZREuSvCwkdibEmBnM6+kCg/rIM=</DigestValue>
           </Reference>
         </v2.0:Signature>
       </Retarder>
@@ -3308,7 +3308,7 @@
         <v2.0:Data id="AXLGEAR-2.640" xsi:type="v1.0:AxlegearDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0" xmlns:v1.0="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
           <v1.0:Manufacturer>VECTO_BR</v1.0:Manufacturer>
           <v1.0:Model>N/A</v1.0:Model>
-          <v1.0:CertificationNumber>AXLGEAR-2.640</v1.0:CertificationNumber>
+          <v1.0:CertificationNumber>BR*167/2026*167/2026*L*0000*00</v1.0:CertificationNumber>
           <v1.0:Date>2026-12-04T12:00:00.0000000Z</v1.0:Date>
           <v1.0:AppVersion>VectoCore</v1.0:AppVersion>
           <v1.0:LineType>Single reduction axle</v1.0:LineType>
@@ -4157,7 +4157,7 @@
               <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
             </Transforms>
             <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-            <DigestValue>DYB/08/Wfw96UXXZNzCDjJGswXEUE1uJKKU+1XVy3JU=</DigestValue>
+            <DigestValue>Vlzs0Qg5LtR2iYvNCMWfbstq/PueKelBwTOW//4zHZc=</DigestValue>
           </Reference>
         </v2.0:Signature>
       </Axlegear>
@@ -4172,7 +4172,7 @@
                 <v2.0:Data id="TYRE-295_80R22.5" xsi:type="v1.0:TyreDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
                   <Manufacturer>VECTO_BR</Manufacturer>
                   <Model>295/80 R22.5</Model>
-                  <CertificationNumber>TYRE-295/80 R22.5</CertificationNumber>
+                  <CertificationNumber>BR*167/2026*167/2026*T*0000*00</CertificationNumber>
                   <Date>2026-12-04T12:00:00.0000000Z</Date>
                   <AppVersion>VectoCore</AppVersion>
                   <Dimension>295/80 R22.5</Dimension>
@@ -4186,7 +4186,7 @@
                       <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
                     </Transforms>
                     <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-                    <DigestValue>2tLiC8DUxlfipW4cyLPC27nTai28JzvhI38c+n0PqOs=</DigestValue>
+                    <DigestValue>tjGFE/xs2PHFuzHrVmabBYr9uPK3sfdeMk0U2otNnDk=</DigestValue>
                   </Reference>
                 </v2.0:Signature>
               </v2.0:Tyre>
@@ -4199,7 +4199,7 @@
                 <v2.0:Data id="TYRE-295_80R22.5" xsi:type="v1.0:TyreDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
                   <Manufacturer>VECTO_BR</Manufacturer>
                   <Model>295/80 R22.5</Model>
-                  <CertificationNumber>TYRE-295/80 R22.5</CertificationNumber>
+                  <CertificationNumber>BR*167/2026*167/2026*T*0000*00</CertificationNumber>
                   <Date>2026-12-04T12:00:00.0000000Z</Date>
                   <AppVersion>VectoCore</AppVersion>
                   <Dimension>295/80 R22.5</Dimension>
@@ -4213,7 +4213,7 @@
                       <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
                     </Transforms>
                     <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-                    <DigestValue>2tLiC8DUxlfipW4cyLPC27nTai28JzvhI38c+n0PqOs=</DigestValue>
+                    <DigestValue>tjGFE/xs2PHFuzHrVmabBYr9uPK3sfdeMk0U2otNnDk=</DigestValue>
                   </Reference>
                 </v2.0:Signature>
               </v2.0:Tyre>
@@ -4226,7 +4226,7 @@
                 <v2.0:Data id="TYRE-295_80R22.5" xsi:type="v1.0:TyreDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v1.0">
                   <Manufacturer>VECTO_BR</Manufacturer>
                   <Model>295/80 R22.5</Model>
-                  <CertificationNumber>TYRE-295/80 R22.5</CertificationNumber>
+                  <CertificationNumber>BR*167/2026*167/2026*T*0000*00</CertificationNumber>
                   <Date>2026-12-04T12:00:00.0000000Z</Date>
                   <AppVersion>VectoCore</AppVersion>
                   <Dimension>295/80 R22.5</Dimension>
@@ -4240,7 +4240,7 @@
                       <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
                     </Transforms>
                     <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-                    <DigestValue>2tLiC8DUxlfipW4cyLPC27nTai28JzvhI38c+n0PqOs=</DigestValue>
+                    <DigestValue>tjGFE/xs2PHFuzHrVmabBYr9uPK3sfdeMk0U2otNnDk=</DigestValue>
                   </Reference>
                 </v2.0:Signature>
               </v2.0:Tyre>
@@ -4271,7 +4271,7 @@
         <v2.0:Data id="Airdrag-NA" xsi:type="v2.0:AirDragDataDeclarationType" xmlns="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.0" xmlns:v2.0="urn:tugraz:ivt:VectoAPI:DeclarationDefinitions:v2.0">
           <v2.0:Manufacturer>VECTO_BR</v2.0:Manufacturer>
           <v2.0:Model>N/A</v2.0:Model>
-          <v2.0:CertificationNumber>N/A</v2.0:CertificationNumber>
+          <v2.0:CertificationNumber>BR*167/2026*167/2026*P*0000*00</v2.0:CertificationNumber>
           <v2.0:Date>2026-12-04T12:00:00.0000000Z</v2.0:Date>
           <v2.0:AppVersion>VectoCore</v2.0:AppVersion>
           <v2.0:CdxA_0>6.00</v2.0:CdxA_0>
@@ -4285,10 +4285,66 @@
               <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
             </Transforms>
             <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-            <DigestValue>JDB6rkhVM9QijBvTWY31doVjz8BQjbj4dX9p5OERNm8=</DigestValue>
+            <DigestValue>ytwbbaE3eTZY8k7/EnR7JU294JPeE00QVT5kWPlgIvQ=</DigestValue>
           </Reference>
         </v2.0:Signature>
       </AirDrag>
     </Components>
+    <MonitoringData>
+      <VectoLicenseNbr>BR*167/2026*167/2026*LICENCE*HL*0001*00</VectoLicenseNbr>
+      <Vehicle>
+        <Make>VECTO_BR</Make>
+      </Vehicle>
+      <Engine>
+        <Manufacturer>VECTO_BR</Manufacturer>
+        <ManufacturerAddress>N/A</ManufacturerAddress>
+        <Make>336kW 13.0l Engine</Make>
+        <WHTC>
+          <FuelType>Diesel CI</FuelType>
+          <CO2 unit="g/kWh">NaN</CO2>
+          <FuelConsumption unit="g/kWh">NaN</FuelConsumption>
+        </WHTC>
+        <WHSC>
+          <FuelType>Diesel CI</FuelType>
+          <CO2 unit="g/kWh">NaN</CO2>
+          <FuelConsumption unit="g/kWh">NaN</FuelConsumption>
+        </WHSC>
+        <TypeApprovalNumber>x</TypeApprovalNumber>
+      </Engine>
+      <Gearbox>
+        <Manufacturer>VECTO_BR</Manufacturer>
+        <ManufacturerAddress>N/A</ManufacturerAddress>
+        <Make>tractor_12gear_example</Make>
+      </Gearbox>
+      <Axlegear>
+        <Manufacturer>VECTO_BR</Manufacturer>
+        <ManufacturerAddress>N/A</ManufacturerAddress>
+        <Make>N/A</Make>
+      </Axlegear>
+      <AxleWheels>
+        <Axle axleNumber="1">
+          <Tyre>
+            <Manufacturer>VECTO_BR</Manufacturer>
+            <ManufacturerAddress>N/A</ManufacturerAddress>
+            <Make>295/80 R22.5</Make>
+          </Tyre>
+        </Axle>
+        <Axle axleNumber="2">
+          <Tyre>
+            <Manufacturer>VECTO_BR</Manufacturer>
+            <ManufacturerAddress>N/A</ManufacturerAddress>
+            <Make>295/80 R22.5</Make>
+          </Tyre>
+        </Axle>
+        <Axle axleNumber="3">
+          <Tyre>
+            <Manufacturer>VECTO_BR</Manufacturer>
+            <ManufacturerAddress>N/A</ManufacturerAddress>
+            <Make>295/80 R22.5</Make>
+          </Tyre>
+        </Axle>
+      </AxleWheels>
+      <AdvancedReducingTechnologies />
+    </MonitoringData>
   </Vehicle>
 </tns:VectoInputDeclaration>
