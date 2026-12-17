@@ -262,6 +262,20 @@
 
 
 		<Copy SourceFiles="@(VectoXSD)" DestinationFolder="$(DeployPath)XML\XSD" />
+
+		<!-- VECTO_BR: schemas for the manufacturers (input and results) with a README. Left out: schemas no main schema imports, bus VIF (Multistep) and VTP (VTPReport.0.3.xsd does not compile) -->
+		<ItemGroup>
+			<SchemasMontadoras Include="@(VectoXSD)" />
+			<SchemasMontadoras Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\ParameterDocumentation.xsd" />
+			<SchemasMontadoras Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VectoOutputCustomer.0.4.xsd" />
+			<SchemasMontadoras Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VectoOutputManufacturer.0.4.xsd" />
+			<SchemasMontadoras Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VectoOutputMultistep*.xsd" />
+			<SchemasMontadoras Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VTPReport*.xsd" />
+			<SchemasMontadoras Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VectoVTPReport.xsd" />
+			<SchemasMontadoras Include="$(SolutionDir)Documentation\XML\Schemas Montadoras\README.txt" />
+		</ItemGroup>
+		<Copy SourceFiles="@(SchemasMontadoras)" DestinationFolder="$(DeployPath)Schemas Montadoras" />
+
 		<Copy SourceFiles="@(UserManual)" DestinationFolder="$(DeployPath)User Manual" />
 
 		<Copy SourceFiles="@(ReleaseNotesPdf)" DestinationFiles="$(DeployPath)User Manual\Release Notes Vecto.pdf" />
