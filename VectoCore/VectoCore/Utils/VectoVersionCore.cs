@@ -52,6 +52,12 @@ namespace TUGraz.VectoCore.Utils
 		/// </summary>
 		public static string ReportToolVersion => $"VECTO_BR_{GetVectoBrVersion()}{SUFFIX}";
 
+		/// <summary>
+		/// VECTO_BR version together with the European VECTO version it is based on.
+		/// Shown by vectocmd and written to the header line of the .vsum and .vmod files.
+		/// </summary>
+		public static string FullVersion => $"{ReportToolVersion} (based on VECTO {GetBaseVersion()})";
+
 		public static string BranchSuffix => SUFFIX;
 
 		private static string GetVectoBrVersion()
@@ -62,9 +68,14 @@ namespace TUGraz.VectoCore.Utils
 
 		private static string GetVersionNumber()
 		{
+			return $"{GetBaseVersion()}{SUFFIX}";
+		}
+
+		private static string GetBaseVersion()
+		{
 			var version = typeof(VectoSimulationCore).Assembly.GetName().Version;
 
-			return $"{version.Major}.{version.Minor}.{version.Build}{SUFFIX}";
+			return $"{version.Major}.{version.Minor}.{version.Build}";
 		}
 	}
 }

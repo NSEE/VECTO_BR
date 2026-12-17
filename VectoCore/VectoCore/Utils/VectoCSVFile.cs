@@ -202,7 +202,7 @@ namespace TUGraz.VectoCore.Utils
 			var entries = new List<string>();
 			if (addVersionHeader) {
 				try {
-					entries.Add($"# VECTO{VectoSimulationCore.BranchSuffix} {VectoSimulationCore.VersionNumber} - {DateTime.Now:dd.MM.yyyy HH:mm}");
+					entries.Add($"# {VectoSimulationCore.FullVersion} - {DateTime.Now:dd.MM.yyyy HH:mm}");
 				} catch (Exception) {
 					entries.Add($"# VECTO Unknown - {DateTime.Now:dd.MM.yyyy HH:mm}");
 				}
