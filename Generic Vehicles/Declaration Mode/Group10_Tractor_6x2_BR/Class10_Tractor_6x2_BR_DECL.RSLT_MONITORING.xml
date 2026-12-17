@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <VectoMonitoring xmlns="urn:tugraz:ivt:VectoAPI:MonitoringOutput:v1.2" xsi:type="ConventionalLorryDataType" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:di="http://www.w3.org/2000/09/xmldsig#" xmlns:m="urn:tugraz:ivt:VectoAPI:DeclarationOutput:v1.0">
   <ManufacturerRecord>
-    <Data xsi:type="m:ConventionalLorryManufacturerOutputDataType" id="MRF-8884ac1de3424bf0a6af">
+    <Data xsi:type="m:ConventionalLorryManufacturerOutputDataType" id="MRF-b2a93da65eaf4383b09d">
       <m:Vehicle>
         <m:Manufacturer>VECTO_BR</m:Manufacturer>
         <m:ManufacturerAddress>N/A</m:ManufacturerAddress>
@@ -158,9 +158,9 @@
               <m:FuelConsumption unit="l/t-km">0.04881</m:FuelConsumption>
               <m:FuelConsumption unit="l/m³-km">0.002687</m:FuelConsumption>
             </m:Fuel>
-            <m:CO2 unit="g/km">727.1</m:CO2>
-            <m:CO2 unit="g/t-km">121.2</m:CO2>
-            <m:CO2 unit="g/m³-km">6.671</m:CO2>
+            <m:CO2 unit="g/km">766.3</m:CO2>
+            <m:CO2 unit="g/t-km">127.7</m:CO2>
+            <m:CO2 unit="g/m³-km">7.030</m:CO2>
           </m:Total>
         </m:Result>
         <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
@@ -199,9 +199,9 @@
               <m:FuelConsumption unit="l/t-km">0.01694</m:FuelConsumption>
               <m:FuelConsumption unit="l/m³-km">0.003498</m:FuelConsumption>
             </m:Fuel>
-            <m:CO2 unit="g/km">946.6</m:CO2>
-            <m:CO2 unit="g/t-km">42.07</m:CO2>
-            <m:CO2 unit="g/m³-km">8.684</m:CO2>
+            <m:CO2 unit="g/km">997.6</m:CO2>
+            <m:CO2 unit="g/t-km">44.34</m:CO2>
+            <m:CO2 unit="g/m³-km">9.152</m:CO2>
           </m:Total>
         </m:Result>
         <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
@@ -240,9 +240,9 @@
               <m:FuelConsumption unit="l/t-km">0.09553</m:FuelConsumption>
               <m:FuelConsumption unit="l/m³-km">0.002110</m:FuelConsumption>
             </m:Fuel>
-            <m:CO2 unit="g/km">830.2</m:CO2>
-            <m:CO2 unit="g/t-km">237.2</m:CO2>
-            <m:CO2 unit="g/m³-km">5.238</m:CO2>
+            <m:CO2 unit="g/km">874.9</m:CO2>
+            <m:CO2 unit="g/t-km">250.0</m:CO2>
+            <m:CO2 unit="g/m³-km">5.520</m:CO2>
           </m:Total>
         </m:Result>
         <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
@@ -281,9 +281,9 @@
               <m:FuelConsumption unit="l/t-km">0.01721</m:FuelConsumption>
               <m:FuelConsumption unit="l/m³-km">0.002877</m:FuelConsumption>
             </m:Fuel>
-            <m:CO2 unit="g/km">1132.2</m:CO2>
-            <m:CO2 unit="g/t-km">42.73</m:CO2>
-            <m:CO2 unit="g/m³-km">7.143</m:CO2>
+            <m:CO2 unit="g/km">1193.2</m:CO2>
+            <m:CO2 unit="g/t-km">45.03</m:CO2>
+            <m:CO2 unit="g/m³-km">7.528</m:CO2>
           </m:Total>
         </m:Result>
         <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
@@ -322,9 +322,9 @@
               <m:FuelConsumption unit="l/t-km">0.1192</m:FuelConsumption>
               <m:FuelConsumption unit="l/m³-km">0.002842</m:FuelConsumption>
             </m:Fuel>
-            <m:CO2 unit="g/km">769.3</m:CO2>
-            <m:CO2 unit="g/t-km">295.9</m:CO2>
-            <m:CO2 unit="g/m³-km">7.058</m:CO2>
+            <m:CO2 unit="g/km">810.7</m:CO2>
+            <m:CO2 unit="g/t-km">311.8</m:CO2>
+            <m:CO2 unit="g/m³-km">7.438</m:CO2>
           </m:Total>
         </m:Result>
         <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
@@ -363,9 +363,9 @@
               <m:FuelConsumption unit="l/t-km">0.02898</m:FuelConsumption>
               <m:FuelConsumption unit="l/m³-km">0.003430</m:FuelConsumption>
             </m:Fuel>
-            <m:CO2 unit="g/km">928.2</m:CO2>
-            <m:CO2 unit="g/t-km">71.96</m:CO2>
-            <m:CO2 unit="g/m³-km">8.516</m:CO2>
+            <m:CO2 unit="g/km">978.2</m:CO2>
+            <m:CO2 unit="g/t-km">75.83</m:CO2>
+            <m:CO2 unit="g/m³-km">8.975</m:CO2>
           </m:Total>
         </m:Result>
         <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
@@ -404,9 +404,9 @@
               <m:FuelConsumption unit="l/t-km">0.1082</m:FuelConsumption>
               <m:FuelConsumption unit="l/m³-km">0.002389</m:FuelConsumption>
             </m:Fuel>
-            <m:CO2 unit="g/km">940.3</m:CO2>
-            <m:CO2 unit="g/t-km">268.7</m:CO2>
-            <m:CO2 unit="g/m³-km">5.933</m:CO2>
+            <m:CO2 unit="g/km">991.0</m:CO2>
+            <m:CO2 unit="g/t-km">283.1</m:CO2>
+            <m:CO2 unit="g/m³-km">6.252</m:CO2>
           </m:Total>
         </m:Result>
         <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
@@ -445,9 +445,9 @@
               <m:FuelConsumption unit="l/t-km">0.02668</m:FuelConsumption>
               <m:FuelConsumption unit="l/m³-km">0.002946</m:FuelConsumption>
             </m:Fuel>
-            <m:CO2 unit="g/km">1159.3</m:CO2>
-            <m:CO2 unit="g/t-km">66.25</m:CO2>
-            <m:CO2 unit="g/m³-km">7.314</m:CO2>
+            <m:CO2 unit="g/km">1221.8</m:CO2>
+            <m:CO2 unit="g/t-km">69.81</m:CO2>
+            <m:CO2 unit="g/m³-km">7.708</m:CO2>
           </m:Total>
         </m:Result>
         <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
@@ -483,8 +483,8 @@
               <m:FuelConsumption unit="l/100km">35.78</m:FuelConsumption>
               <m:FuelConsumption unit="l/t-km">0.1376</m:FuelConsumption>
             </m:Fuel>
-            <m:CO2 unit="g/km">888.4</m:CO2>
-            <m:CO2 unit="g/t-km">341.7</m:CO2>
+            <m:CO2 unit="g/km">936.2</m:CO2>
+            <m:CO2 unit="g/t-km">360.1</m:CO2>
           </m:Total>
         </m:Result>
         <m:Result status="success" xsi:type="m:ResultSuccessConventionalType">
@@ -520,24 +520,24 @@
               <m:FuelConsumption unit="l/100km">44.94</m:FuelConsumption>
               <m:FuelConsumption unit="l/t-km">0.03484</m:FuelConsumption>
             </m:Fuel>
-            <m:CO2 unit="g/km">1115.9</m:CO2>
-            <m:CO2 unit="g/t-km">86.50</m:CO2>
+            <m:CO2 unit="g/km">1176.0</m:CO2>
+            <m:CO2 unit="g/t-km">91.16</m:CO2>
           </m:Total>
         </m:Result>
       </m:Results>
       <m:ApplicationInformation>
-        <m:SimulationToolVersion>VECTO_BR_2.0-DEV !!NOT FOR CERTIFICATION!!</m:SimulationToolVersion>
-        <m:Date>2026-12-16T20:19:07.6452835Z</m:Date>
+        <m:SimulationToolVersion>VECTO_BR_2.0</m:SimulationToolVersion>
+        <m:Date>2026-12-17T18:23:14.2527155Z</m:Date>
       </m:ApplicationInformation>
     </Data>
     <Signature>
-      <di:Reference URI="#MRF-8884ac1de3424bf0a6af">
+      <di:Reference URI="#MRF-b2a93da65eaf4383b09d">
         <di:Transforms>
           <di:Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
           <di:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
         </di:Transforms>
         <di:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-        <di:DigestValue>/jjXFhM24K1eNBHhxYv+DaOztqYcZiRWTV7uz/git3M=</di:DigestValue>
+        <di:DigestValue>Z3C9X+aNB9cK3LLtnm2o19pjVjhI41ZS5pQg+Y8s4s0=</di:DigestValue>
       </di:Reference>
     </Signature>
   </ManufacturerRecord>
