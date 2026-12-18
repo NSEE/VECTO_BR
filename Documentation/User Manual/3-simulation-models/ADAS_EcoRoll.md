@@ -113,7 +113,7 @@ Upper Acceleration Limit \[m/s^2\]
 
 
 <div class="declaration">
-  - Minimum speed: 60 km/h
+  - Minimum speed: 40 km/h (VECTO_BR; EU: 60 km/h)
   - Activation delay: 2s
   - Underspeed threshold: 0 km/h
 </div>
@@ -174,7 +174,7 @@ In declaration mode, the whole long-haul cycle is considered as highway. Moreove
 <div class="declaration">
    - Allowed underspeed: 8 km/h
    - Allowed overspeed: 5 km/h
-   - PCC enabling velocity: 80 km/h
+   - PCC enabling velocity: 60 km/h (VECTO_BR; EU: 80 km/h)
    - Minimum speed: 50 km/h
    - Preview distance use case 1: 1500 m
    - Preview distance use case 2: 1000 m

@@ -239,6 +239,8 @@
 			<UserManual Include="$(SolutionDir)Documentation\User Manual\help.html"/>
 			<UserManual Include="$(SolutionDir)Documentation\VectoHashingTool\HashingToolHelp.html"/>
 			<UserManual Include="$(SolutionDir)Documentation\MultiStepTool\MultiStepToolHelp.html"/>
+			<!-- VECTO_BR: European release notes, referenced by the VECTO_BR release notes -->
+			<UserManual Include="$(SolutionDir)Documentation\User Manual\Release Notes Vecto (EU).pdf"/>
 			<!-- <ParameterDocu Include="$(SolutionDir)Documentation\ParameterDocumentation\VectoParameterDocumentation.html"/> -->
 
 			<UserManual Include="$(SolutionDir)Documentation\Cdv_Generator_VECTO3.2.xlsx"/>
@@ -265,16 +267,16 @@
 
 		<!-- VECTO_BR: schemas for the manufacturers (input and results) with a README. Left out: schemas no main schema imports, bus VIF (Multistep) and VTP (VTPReport.0.3.xsd does not compile) -->
 		<ItemGroup>
-			<SchemasMontadoras Include="@(VectoXSD)" />
-			<SchemasMontadoras Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\ParameterDocumentation.xsd" />
-			<SchemasMontadoras Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VectoOutputCustomer.0.4.xsd" />
-			<SchemasMontadoras Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VectoOutputManufacturer.0.4.xsd" />
-			<SchemasMontadoras Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VectoOutputMultistep*.xsd" />
-			<SchemasMontadoras Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VTPReport*.xsd" />
-			<SchemasMontadoras Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VectoVTPReport.xsd" />
-			<SchemasMontadoras Include="$(SolutionDir)Documentation\XML\Schemas Montadoras\README.txt" />
+			<ManufacturerSchemas Include="@(VectoXSD)" />
+			<ManufacturerSchemas Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\ParameterDocumentation.xsd" />
+			<ManufacturerSchemas Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VectoOutputCustomer.0.4.xsd" />
+			<ManufacturerSchemas Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VectoOutputManufacturer.0.4.xsd" />
+			<ManufacturerSchemas Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VectoOutputMultistep*.xsd" />
+			<ManufacturerSchemas Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VTPReport*.xsd" />
+			<ManufacturerSchemas Remove="$(SolutionDir)VectoCore\VectoCore\Resources\XSD\VectoVTPReport.xsd" />
+			<ManufacturerSchemas Include="$(SolutionDir)Documentation\XML\Manufacturer Schemas\README.txt" />
 		</ItemGroup>
-		<Copy SourceFiles="@(SchemasMontadoras)" DestinationFolder="$(DeployPath)Schemas Montadoras" />
+		<Copy SourceFiles="@(ManufacturerSchemas)" DestinationFolder="$(DeployPath)Manufacturer Schemas" />
 
 		<Copy SourceFiles="@(UserManual)" DestinationFolder="$(DeployPath)User Manual" />
 
