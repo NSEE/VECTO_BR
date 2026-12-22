@@ -413,7 +413,7 @@ namespace TUGraz.VectoCore.Utils
 
 		public static XElement GetApplicationInfo(XNamespace ns)
 		{
-			var versionNumber = VectoSimulationCore.VersionNumber;
+			var versionNumber = VectoSimulationCore.ReportToolVersion;
 #if CERTIFICATION_RELEASE
 			// add nothing to version number
 #else

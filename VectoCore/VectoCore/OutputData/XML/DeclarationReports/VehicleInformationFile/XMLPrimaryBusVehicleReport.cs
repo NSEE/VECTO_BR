@@ -118,7 +118,7 @@ namespace TUGraz.VectoCore.OutputData.XML.DeclarationReports.VehicleInformationF
 
 		protected XElement GetApplicationInfo()
 		{
-			var versionNumber = VectoSimulationCore.VersionNumber;
+			var versionNumber = VectoSimulationCore.ReportToolVersion;
 #if CERTIFICATION_RELEASE // add nothing to version number
 #else
 			versionNumber += " !!NOT FOR CERTIFICATION!!";

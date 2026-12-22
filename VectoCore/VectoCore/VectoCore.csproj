@@ -7,7 +7,7 @@
     <RootNamespace>TUGraz.VectoCore</RootNamespace>
     <AssemblyName>VectoCore</AssemblyName>
     <TargetFrameworks>net48;net6.0;net8.0</TargetFrameworks>
-    <DefineConstants>FCOutput</DefineConstants>
+    <DefineConstants>$(DefineConstants);FCOutput</DefineConstants>
     <Description>Provides Vecto Core functionality.</Description>
     <Configurations>Debug;Release;MockupDebug</Configurations>
 	<AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
@@ -176,6 +176,14 @@
       <LastGenOutput>GroupNames.Designer.cs</LastGenOutput>
     </EmbeddedResource>
   </ItemGroup>
+
+	<!-- Embeds VectoBrVersion (from Directory.Build.props) into the assembly; read at runtime by VectoSimulationCore.ReportToolVersion -->
+	<ItemGroup>
+		<AssemblyAttribute Include="System.Reflection.AssemblyMetadataAttribute">
+			<_Parameter1>VectoBrVersion</_Parameter1>
+			<_Parameter2>$(VectoBrVersion)</_Parameter2>
+		</AssemblyAttribute>
+	</ItemGroup>
 
 	<ItemGroup>
       <None Include="README.md" Pack="true" PackagePath="\" />

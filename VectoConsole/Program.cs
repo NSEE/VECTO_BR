@@ -485,6 +485,7 @@ Examples:
 
 		private static void ShowVersionInformation()
 		{
+			WriteLine(VectoSimulationCore.FullVersion);
 			WriteLine($@"VectoConsole: {Assembly.GetExecutingAssembly().GetName().Version}");
 			WriteLine($@"VectoCore: {VectoSimulationCore.VersionNumber}");
 		}

@@ -302,7 +302,7 @@ Public Class MainForm
 
         FB_Initialize()
 
-        Text = "VECTO" & VECTOvers & " / VectoCore" & VectoSimulationCore.BranchSuffix & " " & COREvers
+        Text = "VECTO_BR_" & VECTOBRvers
 
 
         'FileLists
@@ -355,10 +355,10 @@ Public Class MainForm
     Private Sub DeclOnOff()
 
         If Cfg.DeclMode Then
-            Text = "VECTO" & VectoSimulationCore.BranchSuffix & " " & COREvers & " - Declaration Mode"
+            Text = "VECTO_BR_" & VECTOBRvers & " - Declaration Mode"
             Cfg.DeclInit()
         Else
-            Text = "VECTO" & VectoSimulationCore.BranchSuffix & " " & COREvers
+            Text = "VECTO_BR_" & VECTOBRvers
         End If
 
         If Cfg.DeclMode Then

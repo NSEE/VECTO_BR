@@ -1,0 +1,15 @@
+@page { size: A4; margin: 22mm 18mm 20mm 18mm;
+  @top-left { content: "Release Notes VECTO_BR"; font: 8pt "Segoe UI", sans-serif; color: #555; }
+  @top-right { content: "2026-12-18"; font: 8pt "Segoe UI", sans-serif; color: #555; }
+  @bottom-center { content: counter(page); font: 8pt "Segoe UI", sans-serif; color: #555; } }
+html { font-size: 10pt; }
+body { font-family: "Segoe UI", sans-serif; font-size: 10pt; line-height: 1.4; color: #000; margin: 0; padding: 0; max-width: none; }
+h1 { font-weight: 300; font-size: 19pt; border-bottom: 1px solid #999; padding-bottom: 3px; margin: 20pt 0 8pt; break-after: avoid; }
+h2 { font-weight: 400; font-size: 13.5pt; margin: 13pt 0 5pt; break-after: avoid; }
+p { margin: 5pt 0; } ul { margin: 3pt 0; padding-left: 16pt; } li { margin: 2pt 0; }
+p:has(+ ul), p:has(+ table) { break-after: avoid; }
+code { font-family: Consolas, monospace; font-size: 9.5pt; }
+img.logo { display: block; width: 115mm; margin: 4mm auto; }
+table { border-collapse: collapse; width: 100% !important; font-size: 8.5pt; margin: 6pt 0; break-inside: avoid; }
+th, td { border: 1px solid #aaa; padding: 3pt 5pt; text-align: left; vertical-align: top; }
+th { background: #e8f0e8; font-weight: 600; }

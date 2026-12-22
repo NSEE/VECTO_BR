@@ -1,0 +1,357 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<cif:VectoCustomerInformation xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cif="urn:tugraz:ivt:VectoAPI:CustomerOutput" xmlns="urn:tugraz:ivt:VectoAPI:CustomerOutput:v1.0">
+  <cif:Data xsi:type="Conventional_LorryOutputType" id="CIF-78c3fe8e275d4fc285a1">
+    <Vehicle>
+      <VIN>9ZZT6213XVB000001</VIN>
+      <VehicleCategory>N3</VehicleCategory>
+      <AxleConfiguration>6x2</AxleConfiguration>
+      <TechnicalPermissibleMaximumLadenMass unit="kg">48500</TechnicalPermissibleMaximumLadenMass>
+      <TotalPropulsionPower unit="kW">336</TotalPropulsionPower>
+      <VehicleGroup>10</VehicleGroup>
+      <VehicleGroupCO2>10-LH</VehicleGroupCO2>
+      <Manufacturer>VECTO_BR</Manufacturer>
+      <ManufacturerAddress>N/A</ManufacturerAddress>
+      <Model>Generic Tractor 6x2 BR</Model>
+      <CorrectedActualMass unit="kg">9500</CorrectedActualMass>
+      <SleeperCab>true</SleeperCab>
+      <ZeroEmissionVehicle>false</ZeroEmissionVehicle>
+      <HybridElectricHDV>false</HybridElectricHDV>
+      <WasteHeatRecovery>false</WasteHeatRecovery>
+      <DualFuelVehicle>false</DualFuelVehicle>
+      <ADAS>
+        <EngineStopStart>false</EngineStopStart>
+        <EcoRollWithoutEngineStopStart>true</EcoRollWithoutEngineStopStart>
+        <EcoRollWithEngineStopStart>false</EcoRollWithEngineStopStart>
+        <PredictiveCruiseControl>true</PredictiveCruiseControl>
+      </ADAS>
+      <EngineRatedPower unit="kW">336</EngineRatedPower>
+      <EngineCapacity unit="ltr">13.0</EngineCapacity>
+      <FuelTypes>
+        <FuelType>Diesel CI</FuelType>
+      </FuelTypes>
+      <TransmissionValues>Standard values</TransmissionValues>
+      <TransmissionType>AMT</TransmissionType>
+      <NrOfGears>12</NrOfGears>
+      <Retarder>true</Retarder>
+      <AxleRatio>2.640</AxleRatio>
+      <AverageRRC>0.0065</AverageRRC>
+      <Axle axleNumber="1">
+        <TyreDimension>295/80 R22.5</TyreDimension>
+        <FuelEfficiencyClass />
+        <TyreCertificationNumber>BR*167/2026*167/2026*T*0000*00</TyreCertificationNumber>
+      </Axle>
+      <Axle axleNumber="2">
+        <TyreDimension>295/80 R22.5</TyreDimension>
+        <FuelEfficiencyClass />
+        <TyreCertificationNumber>BR*167/2026*167/2026*T*0000*00</TyreCertificationNumber>
+      </Axle>
+      <Axle axleNumber="3">
+        <TyreDimension>295/80 R22.5</TyreDimension>
+        <FuelEfficiencyClass />
+        <TyreCertificationNumber>BR*167/2026*167/2026*T*0000*00</TyreCertificationNumber>
+      </Axle>
+      <SteeringPumpTechnology>Fixed displacement with elec. control</SteeringPumpTechnology>
+    </Vehicle>
+    <InputDataSignature>
+      <Reference URI="#VEH-Group10_6x2_BR" xmlns="http://www.w3.org/2000/09/xmldsig#">
+        <Transforms>
+          <Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
+          <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
+        </Transforms>
+        <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
+        <DigestValue>udZcp2pYr+yJ3NhMR7juQX8DKUsmulDJYtV2MJ4CaLQ=</DigestValue>
+      </Reference>
+    </InputDataSignature>
+    <ManufacturerRecordSignature>
+      <Reference URI="#MRF-b2a93da65eaf4383b09d" xmlns="http://www.w3.org/2000/09/xmldsig#">
+        <Transforms>
+          <Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
+          <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
+        </Transforms>
+        <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
+        <DigestValue>Z3C9X+aNB9cK3LLtnm2o19pjVjhI41ZS5pQg+Y8s4s0=</DigestValue>
+      </Reference>
+    </ManufacturerRecordSignature>
+    <Results>
+      <Status>success</Status>
+      <Result status="success" xsi:type="ResultSuccessConventionalType">
+        <Mission>Long Haul</Mission>
+        <SimulationParameters>
+          <TotalVehicleMass unit="kg">24500</TotalVehicleMass>
+          <Payload unit="kg">6000</Payload>
+        </SimulationParameters>
+        <Total>
+          <AverageSpeed unit="km/h">65.6</AverageSpeed>
+          <Fuel type="Diesel CI">
+            <FuelConsumption unit="g/km">244.8</FuelConsumption>
+            <FuelConsumption unit="g/t-km">40.80</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">2.246</FuelConsumption>
+            <FuelConsumption unit="MJ/km">10.45</FuelConsumption>
+            <FuelConsumption unit="MJ/t-km">1.742</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.09591</FuelConsumption>
+            <FuelConsumption unit="l/100km">29.28</FuelConsumption>
+            <FuelConsumption unit="l/t-km">0.04881</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.002687</FuelConsumption>
+          </Fuel>
+          <CO2 unit="g/km">766.3</CO2>
+          <CO2 unit="g/t-km">127.7</CO2>
+          <CO2 unit="g/m³-km">7.030</CO2>
+        </Total>
+      </Result>
+      <Result status="success" xsi:type="ResultSuccessConventionalType">
+        <Mission>Long Haul</Mission>
+        <SimulationParameters>
+          <TotalVehicleMass unit="kg">41000</TotalVehicleMass>
+          <Payload unit="kg">22500</Payload>
+        </SimulationParameters>
+        <Total>
+          <AverageSpeed unit="km/h">65.0</AverageSpeed>
+          <Fuel type="Diesel CI">
+            <FuelConsumption unit="g/km">318.7</FuelConsumption>
+            <FuelConsumption unit="g/t-km">14.16</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">2.924</FuelConsumption>
+            <FuelConsumption unit="MJ/km">13.61</FuelConsumption>
+            <FuelConsumption unit="MJ/t-km">0.6048</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.1249</FuelConsumption>
+            <FuelConsumption unit="l/100km">38.12</FuelConsumption>
+            <FuelConsumption unit="l/t-km">0.01694</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.003498</FuelConsumption>
+          </Fuel>
+          <CO2 unit="g/km">997.6</CO2>
+          <CO2 unit="g/t-km">44.34</CO2>
+          <CO2 unit="g/m³-km">9.152</CO2>
+        </Total>
+      </Result>
+      <Result status="success" xsi:type="ResultSuccessConventionalType">
+        <Mission>Long Haul EMS</Mission>
+        <SimulationParameters>
+          <TotalVehicleMass unit="kg">27400</TotalVehicleMass>
+          <Payload unit="kg">3500</Payload>
+        </SimulationParameters>
+        <Total>
+          <AverageSpeed unit="km/h">65.6</AverageSpeed>
+          <Fuel type="Diesel CI">
+            <FuelConsumption unit="g/km">279.5</FuelConsumption>
+            <FuelConsumption unit="g/t-km">79.87</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">1.764</FuelConsumption>
+            <FuelConsumption unit="MJ/km">11.94</FuelConsumption>
+            <FuelConsumption unit="MJ/t-km">3.410</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.07531</FuelConsumption>
+            <FuelConsumption unit="l/100km">33.44</FuelConsumption>
+            <FuelConsumption unit="l/t-km">0.09553</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.002110</FuelConsumption>
+          </Fuel>
+          <CO2 unit="g/km">874.9</CO2>
+          <CO2 unit="g/t-km">250.0</CO2>
+          <CO2 unit="g/m³-km">5.520</CO2>
+        </Total>
+      </Result>
+      <Result status="success" xsi:type="ResultSuccessConventionalType">
+        <Mission>Long Haul EMS</Mission>
+        <SimulationParameters>
+          <TotalVehicleMass unit="kg">50400</TotalVehicleMass>
+          <Payload unit="kg">26500</Payload>
+        </SimulationParameters>
+        <Total>
+          <AverageSpeed unit="km/h">64.0</AverageSpeed>
+          <Fuel type="Diesel CI">
+            <FuelConsumption unit="g/km">381.2</FuelConsumption>
+            <FuelConsumption unit="g/t-km">14.39</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">2.405</FuelConsumption>
+            <FuelConsumption unit="MJ/km">16.28</FuelConsumption>
+            <FuelConsumption unit="MJ/t-km">0.6143</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.1027</FuelConsumption>
+            <FuelConsumption unit="l/100km">45.60</FuelConsumption>
+            <FuelConsumption unit="l/t-km">0.01721</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.002877</FuelConsumption>
+          </Fuel>
+          <CO2 unit="g/km">1193.2</CO2>
+          <CO2 unit="g/t-km">45.03</CO2>
+          <CO2 unit="g/m³-km">7.528</CO2>
+        </Total>
+      </Result>
+      <Result status="success" xsi:type="ResultSuccessConventionalType">
+        <Mission>Regional Delivery</Mission>
+        <SimulationParameters>
+          <TotalVehicleMass unit="kg">21100</TotalVehicleMass>
+          <Payload unit="kg">2600</Payload>
+        </SimulationParameters>
+        <Total>
+          <AverageSpeed unit="km/h">60.6</AverageSpeed>
+          <Fuel type="Diesel CI">
+            <FuelConsumption unit="g/km">259.0</FuelConsumption>
+            <FuelConsumption unit="g/t-km">99.62</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">2.376</FuelConsumption>
+            <FuelConsumption unit="MJ/km">11.06</FuelConsumption>
+            <FuelConsumption unit="MJ/t-km">4.254</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.1015</FuelConsumption>
+            <FuelConsumption unit="l/100km">30.98</FuelConsumption>
+            <FuelConsumption unit="l/t-km">0.1192</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.002842</FuelConsumption>
+          </Fuel>
+          <CO2 unit="g/km">810.7</CO2>
+          <CO2 unit="g/t-km">311.8</CO2>
+          <CO2 unit="g/m³-km">7.438</CO2>
+        </Total>
+      </Result>
+      <Result status="success" xsi:type="ResultSuccessConventionalType">
+        <Mission>Regional Delivery</Mission>
+        <SimulationParameters>
+          <TotalVehicleMass unit="kg">31400</TotalVehicleMass>
+          <Payload unit="kg">12900</Payload>
+        </SimulationParameters>
+        <Total>
+          <AverageSpeed unit="km/h">60.3</AverageSpeed>
+          <Fuel type="Diesel CI">
+            <FuelConsumption unit="g/km">312.5</FuelConsumption>
+            <FuelConsumption unit="g/t-km">24.23</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">2.867</FuelConsumption>
+            <FuelConsumption unit="MJ/km">13.35</FuelConsumption>
+            <FuelConsumption unit="MJ/t-km">1.035</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.1224</FuelConsumption>
+            <FuelConsumption unit="l/100km">37.38</FuelConsumption>
+            <FuelConsumption unit="l/t-km">0.02898</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.003430</FuelConsumption>
+          </Fuel>
+          <CO2 unit="g/km">978.2</CO2>
+          <CO2 unit="g/t-km">75.83</CO2>
+          <CO2 unit="g/m³-km">8.975</CO2>
+        </Total>
+      </Result>
+      <Result status="success" xsi:type="ResultSuccessConventionalType">
+        <Mission>Regional Delivery EMS</Mission>
+        <SimulationParameters>
+          <TotalVehicleMass unit="kg">27400</TotalVehicleMass>
+          <Payload unit="kg">3500</Payload>
+        </SimulationParameters>
+        <Total>
+          <AverageSpeed unit="km/h">60.4</AverageSpeed>
+          <Fuel type="Diesel CI">
+            <FuelConsumption unit="g/km">316.6</FuelConsumption>
+            <FuelConsumption unit="g/t-km">90.46</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">1.998</FuelConsumption>
+            <FuelConsumption unit="MJ/km">13.52</FuelConsumption>
+            <FuelConsumption unit="MJ/t-km">3.863</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.08529</FuelConsumption>
+            <FuelConsumption unit="l/100km">37.87</FuelConsumption>
+            <FuelConsumption unit="l/t-km">0.1082</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.002389</FuelConsumption>
+          </Fuel>
+          <CO2 unit="g/km">991.0</CO2>
+          <CO2 unit="g/t-km">283.1</CO2>
+          <CO2 unit="g/m³-km">6.252</CO2>
+        </Total>
+      </Result>
+      <Result status="success" xsi:type="ResultSuccessConventionalType">
+        <Mission>Regional Delivery EMS</Mission>
+        <SimulationParameters>
+          <TotalVehicleMass unit="kg">41400</TotalVehicleMass>
+          <Payload unit="kg">17500</Payload>
+        </SimulationParameters>
+        <Total>
+          <AverageSpeed unit="km/h">59.5</AverageSpeed>
+          <Fuel type="Diesel CI">
+            <FuelConsumption unit="g/km">390.3</FuelConsumption>
+            <FuelConsumption unit="g/t-km">22.31</FuelConsumption>
+            <FuelConsumption unit="g/m³-km">2.463</FuelConsumption>
+            <FuelConsumption unit="MJ/km">16.67</FuelConsumption>
+            <FuelConsumption unit="MJ/t-km">0.9524</FuelConsumption>
+            <FuelConsumption unit="MJ/m³-km">0.1052</FuelConsumption>
+            <FuelConsumption unit="l/100km">46.69</FuelConsumption>
+            <FuelConsumption unit="l/t-km">0.02668</FuelConsumption>
+            <FuelConsumption unit="l/m³-km">0.002946</FuelConsumption>
+          </Fuel>
+          <CO2 unit="g/km">1221.8</CO2>
+          <CO2 unit="g/t-km">69.81</CO2>
+          <CO2 unit="g/m³-km">7.708</CO2>
+        </Total>
+      </Result>
+      <Result status="success" xsi:type="ResultSuccessConventionalType">
+        <Mission>Construction</Mission>
+        <SimulationParameters>
+          <TotalVehicleMass unit="kg">17700</TotalVehicleMass>
+          <Payload unit="kg">2600</Payload>
+        </SimulationParameters>
+        <Total>
+          <AverageSpeed unit="km/h">45.1</AverageSpeed>
+          <Fuel type="Diesel CI">
+            <FuelConsumption unit="g/km">299.1</FuelConsumption>
+            <FuelConsumption unit="g/t-km">115.0</FuelConsumption>
+            <FuelConsumption unit="MJ/km">12.77</FuelConsumption>
+            <FuelConsumption unit="MJ/t-km">4.912</FuelConsumption>
+            <FuelConsumption unit="l/100km">35.78</FuelConsumption>
+            <FuelConsumption unit="l/t-km">0.1376</FuelConsumption>
+          </Fuel>
+          <CO2 unit="g/km">936.2</CO2>
+          <CO2 unit="g/t-km">360.1</CO2>
+        </Total>
+      </Result>
+      <Result status="success" xsi:type="ResultSuccessConventionalType">
+        <Mission>Construction</Mission>
+        <SimulationParameters>
+          <TotalVehicleMass unit="kg">28000</TotalVehicleMass>
+          <Payload unit="kg">12900</Payload>
+        </SimulationParameters>
+        <Total>
+          <AverageSpeed unit="km/h">44.9</AverageSpeed>
+          <Fuel type="Diesel CI">
+            <FuelConsumption unit="g/km">375.7</FuelConsumption>
+            <FuelConsumption unit="g/t-km">29.13</FuelConsumption>
+            <FuelConsumption unit="MJ/km">16.04</FuelConsumption>
+            <FuelConsumption unit="MJ/t-km">1.244</FuelConsumption>
+            <FuelConsumption unit="l/100km">44.94</FuelConsumption>
+            <FuelConsumption unit="l/t-km">0.03484</FuelConsumption>
+          </Fuel>
+          <CO2 unit="g/km">1176.0</CO2>
+          <CO2 unit="g/t-km">91.16</CO2>
+        </Total>
+      </Result>
+      <Summary xsi:type="ResultSummaryConventionalType">
+        <Vocational>false</Vocational>
+        <AveragePayload unit="t">19.200</AveragePayload>
+        <Fuel type="Diesel CI">
+          <FuelConsumption unit="g/km">303.9</FuelConsumption>
+          <FuelConsumption unit="g/t-km">15.83</FuelConsumption>
+          <FuelConsumption unit="g/m³-km">2.788</FuelConsumption>
+          <FuelConsumption unit="MJ/km">12.98</FuelConsumption>
+          <FuelConsumption unit="MJ/t-km">0.6759</FuelConsumption>
+          <FuelConsumption unit="MJ/m³-km">0.1191</FuelConsumption>
+          <FuelConsumption unit="l/100km">36.36</FuelConsumption>
+          <FuelConsumption unit="l/t-km">0.01894</FuelConsumption>
+          <FuelConsumption unit="l/m³-km">0.003335</FuelConsumption>
+        </Fuel>
+        <CO2 unit="g/km">951.3</CO2>
+        <CO2 unit="g/t-km">49.55</CO2>
+        <CO2 unit="g/m³-km">8.728</CO2>
+      </Summary>
+      <Summary xsi:type="ResultSummaryConventionalType">
+        <Vocational>true</Vocational>
+        <AveragePayload unit="t">7.750</AveragePayload>
+        <Fuel type="Diesel CI">
+          <FuelConsumption unit="g/km">337.4</FuelConsumption>
+          <FuelConsumption unit="g/t-km">43.54</FuelConsumption>
+          <FuelConsumption unit="MJ/km">14.41</FuelConsumption>
+          <FuelConsumption unit="MJ/t-km">1.859</FuelConsumption>
+          <FuelConsumption unit="l/100km">40.36</FuelConsumption>
+          <FuelConsumption unit="l/t-km">0.05208</FuelConsumption>
+        </Fuel>
+        <CO2 unit="g/km">1056.1</CO2>
+        <CO2 unit="g/t-km">136.28</CO2>
+      </Summary>
+    </Results>
+    <ApplicationInformation>
+      <SimulationToolVersion>VECTO_BR_2.0</SimulationToolVersion>
+      <Date>2026-12-17T18:23:14.303901Z</Date>
+    </ApplicationInformation>
+  </cif:Data>
+  <cif:Signature>
+    <Reference URI="#CIF-78c3fe8e275d4fc285a1" xmlns="http://www.w3.org/2000/09/xmldsig#">
+      <Transforms>
+        <Transform Algorithm="urn:vecto:xml:2017:canonicalization" />
+        <Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
+      </Transforms>
+      <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
+      <DigestValue>D1YEc6/I2Lz4sicyKrhbUbl1Jrdjibk2IuM+DgaAVAU=</DigestValue>
+    </Reference>
+  </cif:Signature>
+</cif:VectoCustomerInformation>

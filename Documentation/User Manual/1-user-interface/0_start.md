@@ -28,14 +28,16 @@ User Manual
 ====================================
 ![](pics/VECTOlarge.png)\
 \
-Version: VECTO 4.x / VectoCore 4.x / VectoCmd 4.x
+Version: VECTO_BR 2.0 (based on VECTO 5.1.3)
 
 ---
 
 VECTO is a tool for the calculation of energy consumption and CO~2~ emissions of vehicles. It models the components of a heavy-duty vehicle and simulates a virtual drive on a route. The goal is to provide a standardized way of calculating the energy consumption (fuel consumption) and corresponding CO~2~ emissions.
 
 
-This User Manual consists of 4 Parts:
+This is the manual of the European VECTO, extended for the Brazilian version. All differences from the European version are described in the chapter [VECTO_BR: Brazilian Version](#vecto_br-brazilian-version).
+
+This User Manual consists of 5 Parts:
 
 - [Graphical User Interface](#user-interface):
     : Describes the graphical user interface of VECTO with all windows and configuration possibilities.
@@ -45,7 +47,9 @@ This User Manual consists of 4 Parts:
     : This chapter describes the used component models and formulas which are implemented in the software. 
 - [Input and Output](#input-and-output):
     : Describes the input and output file formats.
+- [VECTO_BR: Brazilian Version](#vecto_br-brazilian-version):
+    : Describes the differences between VECTO_BR and the European VECTO.
 
-This user manual describes verson 4.x of VECTO. 
+This user manual describes VECTO_BR 2.0, based on version 5.1.3 of VECTO. 
 
 
